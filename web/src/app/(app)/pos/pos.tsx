@@ -56,7 +56,7 @@ export function Pos({ batches }: { batches: SellableBatch[] }) {
   }
 
   function setQty(batchId: number, quantity: number) {
-    setLines((ls) => ls.map((l) => (l.batch.batch_id === batchId ? { ...l, quantity } : l)));
+    setLines((ls) => ls.map((l) => (l.batch.batch_id === batchId ? { ...l, quantity: Math.min(quantity, l.batch.quantity) } : l)));
   }
 
   function checkout() {
@@ -144,7 +144,7 @@ export function Pos({ batches }: { batches: SellableBatch[] }) {
                     min={1}
                     max={l.batch.quantity}
                     value={l.quantity}
-                    onChange={(e) => setQty(l.batch.batch_id, Math.max(1, Math.floor(Number(e.target.value))))}
+                    onChange={(e) => setQty(l.batch.batch_id, Math.max(1, Math.floor(Number(e.target.value)) || 1))}
                     className={inputClass}
                   />
                 </td>
@@ -178,7 +178,7 @@ export function Pos({ batches }: { batches: SellableBatch[] }) {
         </div>
         <div>
           <label className={labelClass}>Discount (Rs.)</label>
-          <input type="number" min={0} step="0.01" value={discount} onChange={(e) => setDiscount(Math.max(0, Number(e.target.value)))} className={inputClass} />
+          <input type="number" min={0} step="0.01" value={discount} onChange={(e) => setDiscount(Math.max(0, Number(e.target.value) || 0))} className={inputClass} />
         </div>
         <div className="space-y-1 border-t border-slate-200 pt-4 text-sm">
           <p className="flex justify-between"><span>Subtotal</span><span>{money(subtotal)}</span></p>

@@ -82,9 +82,9 @@ export function PurchaseForm({ suppliers, medicines }: { suppliers: Option[]; me
                 <td className="p-1"><input value={l.batch_no} onChange={(e) => update(i, { batch_no: e.target.value })} className={inputClass} /></td>
                 <td className="p-1"><input type="date" value={l.mfg_date} onChange={(e) => update(i, { mfg_date: e.target.value })} className={inputClass} /></td>
                 <td className="p-1"><input type="date" value={l.expiry_date} onChange={(e) => update(i, { expiry_date: e.target.value })} className={inputClass} /></td>
-                <td className="p-1 w-24"><input type="number" min={1} value={l.quantity} onChange={(e) => update(i, { quantity: Number(e.target.value) })} className={inputClass} /></td>
-                <td className="p-1 w-28"><input type="number" min={0} step="0.01" value={l.unit_cost} onChange={(e) => update(i, { unit_cost: Number(e.target.value) })} className={inputClass} /></td>
-                <td className="p-1 w-28"><input type="number" min={0} step="0.01" value={l.sale_price} onChange={(e) => update(i, { sale_price: Number(e.target.value) })} className={inputClass} /></td>
+                <td className="p-1 w-24"><input type="number" min={1} value={l.quantity} onChange={(e) => update(i, { quantity: Number(e.target.value) || 0 })} className={inputClass} /></td>
+                <td className="p-1 w-28"><input type="number" min={0} step="0.01" value={l.unit_cost} onChange={(e) => update(i, { unit_cost: Number(e.target.value) || 0 })} className={inputClass} /></td>
+                <td className="p-1 w-28"><input type="number" min={0} step="0.01" value={l.sale_price} onChange={(e) => update(i, { sale_price: Number(e.target.value) || 0 })} className={inputClass} /></td>
                 <td className="p-1">
                   {lines.length > 1 && (
                     <button type="button" onClick={() => setLines((ls) => ls.filter((_, j) => j !== i))} className={dangerButtonClass}>✕</button>

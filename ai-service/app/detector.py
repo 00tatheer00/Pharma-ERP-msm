@@ -79,9 +79,14 @@ class PackDetector:
         self.session = ort.InferenceSession(model_path, providers=["CPUExecutionProvider"])
         model_input = self.session.get_inputs()[0]
         self.input_name = model_input.name
-        self.size = int(model_input.shape[2])
+        # A model exported with dynamic=True has a symbolic size ("height"); use 640 then.
+        size = model_input.shape[2] if len(model_input.shape) == 4 else None
+        self.size = size if isinstance(size, int) and size > 0 else 640
         meta = self.session.get_modelmeta().custom_metadata_map
-        self.names: dict[int, str] = ast.literal_eval(meta["names"]) if "names" in meta else {}
+        try:
+            self.names: dict[int, str] = ast.literal_eval(meta["names"]) if "names" in meta else {}
+        except (ValueError, SyntaxError):
+            self.names = {}
 
     def detect(self, image_bgr: np.ndarray, min_confidence: float = 0.4) -> list[Detection]:
         canvas, scale, pad = letterbox(image_bgr, self.size)

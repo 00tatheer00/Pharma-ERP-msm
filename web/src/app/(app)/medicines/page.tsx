@@ -15,8 +15,9 @@ export default async function MedicinesPage({ searchParams }: PageProps<"/medici
     .select("id, name, generic_name, strength, dosage_form, reorder_level, categories(name)")
     .order("name");
   if (search) {
-    const s = search.replace(/[%,()]/g, " ");
-    query = query.or(`name.ilike.%${s}%,generic_name.ilike.%${s}%,barcode.eq.${s}`);
+    // Quote the values so commas, brackets or dots in the search can't break the filter.
+    const s = search.replace(/["\\%*]/g, "");
+    query = query.or(`name.ilike."%${s}%",generic_name.ilike."%${s}%",barcode.eq."${s}"`);
   }
   const [{ data: medicines }, { data: stock }] = await Promise.all([
     query,

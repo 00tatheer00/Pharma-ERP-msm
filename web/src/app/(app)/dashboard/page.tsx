@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { requireProfile } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
-import { money, day } from "@/lib/format";
+import { money, day, pkDayStart, pkToday } from "@/lib/format";
 import { EXPIRY_LABELS, type ExpiryStatus } from "@/lib/types";
 import { Badge, Card, Empty, Notice, PageHeader, Stat, expiryColor, tableClass, tdClass, thClass } from "@/components/ui";
 
@@ -10,15 +10,14 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
   const { msg, error } = await searchParams;
   const supabase = await createClient();
 
-  const startOfDay = new Date();
-  startOfDay.setHours(0, 0, 0, 0);
+  const startOfDay = pkDayStart(pkToday());
 
   const [medicines, lowStock, expiring, expired, todaySales, soon] = await Promise.all([
     supabase.from("medicines").select("id", { count: "exact", head: true }),
     supabase.from("medicine_stock").select("medicine_id", { count: "exact", head: true }).eq("low_stock", true),
     supabase.from("batch_expiry").select("batch_id", { count: "exact", head: true }).eq("expiry_status", "within_30_days"),
     supabase.from("batch_expiry").select("batch_id", { count: "exact", head: true }).eq("expiry_status", "expired"),
-    supabase.from("sale_totals").select("total").gte("sold_at", startOfDay.toISOString()),
+    supabase.from("sale_totals").select("total").gte("sold_at", startOfDay),
     supabase
       .from("batch_expiry")
       .select("batch_id, medicine_name, strength, batch_no, expiry_date, quantity, days_left, expiry_status")

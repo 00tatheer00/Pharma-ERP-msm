@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { requireRole } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
-import { day, money } from "@/lib/format";
+import { dateParam, day, money, pkDayEnd, pkDayStart, pkToday } from "@/lib/format";
 import { CAN, EXPIRY_LABELS, type ExpiryStatus } from "@/lib/types";
 import { Card, Empty, PageHeader, Stat, inputClass, secondaryButtonClass, tableClass, tdClass, thClass } from "@/components/ui";
 import { PdfButton, type ReportTable } from "./pdf-button";
@@ -17,10 +17,10 @@ export default async function ReportsPage({ searchParams }: PageProps<"/reports"
   await requireRole(CAN.viewReports);
   const sp = await searchParams;
   const tab = TABS.find((t) => t.key === sp.type)?.key ?? "stock";
-  const today = new Date().toISOString().slice(0, 10);
+  const today = pkToday();
   const monthStart = today.slice(0, 8) + "01";
-  const from = typeof sp.from === "string" && sp.from ? sp.from : monthStart;
-  const to = typeof sp.to === "string" && sp.to ? sp.to : today;
+  const from = dateParam(sp.from) ?? monthStart;
+  const to = dateParam(sp.to) ?? today;
   const supabase = await createClient();
 
   let report: ReportTable;
@@ -90,8 +90,8 @@ export default async function ReportsPage({ searchParams }: PageProps<"/reports"
     const { data } = await supabase
       .from("sale_totals")
       .select("invoice_no, sold_at, customer_name, items, subtotal, discount, total")
-      .gte("sold_at", from)
-      .lte("sold_at", to + "T23:59:59")
+      .gte("sold_at", pkDayStart(from))
+      .lte("sold_at", pkDayEnd(to))
       .order("sold_at");
     const total = (data ?? []).reduce((a, s) => a + Number(s.total), 0);
     report = {

@@ -1,13 +1,14 @@
 import { requireRole } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
 import { CAN } from "@/lib/types";
+import { pkToday } from "@/lib/format";
 import { PageHeader } from "@/components/ui";
 import { Pos, type SellableBatch } from "./pos";
 
 export default async function PosPage() {
   await requireRole(CAN.sell);
   const supabase = await createClient();
-  const today = new Date().toISOString().slice(0, 10);
+  const today = pkToday();
   const { data } = await supabase
     .from("batches")
     .select("id, batch_no, expiry_date, quantity, sale_price, medicines(name, strength, generic_name, barcode)")

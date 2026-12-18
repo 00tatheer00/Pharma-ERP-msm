@@ -8,9 +8,12 @@ createdb spms_test
 psql -d spms_test -f 00_supabase_stub.sql
 psql -d spms_test -f ../migrations/0001_init.sql
 psql -d spms_test -f ../migrations/0002_operations.sql
+psql -d spms_test -f ../migrations/0003_fixes.sql
 psql -d spms_test -f 01_grants.sql
 psql -d spms_test -f scenario.sql
 ```
 
 Expected: the cashier's attempts to add a medicine and record a purchase fail with a
-permission error; the sale succeeds; selling an expired batch or more than the stock fails.
+permission error; the sale succeeds; selling an expired batch or more than the stock fails;
+re-buying a batch number with a different expiry fails; deleting or editing bills and
+purchases directly changes 0 rows.
