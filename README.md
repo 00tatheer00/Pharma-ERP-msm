@@ -37,8 +37,14 @@ You need Node.js 20+, Python 3.10+ and Git.
 ### 1. Database
 
 1. Open your Supabase project, then **SQL Editor**.
-2. Paste the whole of `supabase/migrations/0001_init.sql` and run it once.
-3. In **Authentication > Users**, add a user. Then in **Table Editor > profiles**, set that user's `role` to `admin`.
+2. Paste the whole of `supabase/migrations/0001_init.sql` and run it. Then do the same with `0002_operations.sql`.
+3. In **Authentication > Users**, add a user (email and password).
+4. In **SQL Editor**, make that user the admin:
+   ```sql
+   update profiles set role = 'admin', full_name = 'Your Name'
+   where id = (select id from auth.users where email = 'you@example.com');
+   ```
+5. Sign in to the app with that email. Add other staff the same way and set their role on the **Users and roles** page.
 
 ### 2. Web app
 
@@ -69,9 +75,32 @@ Train the detector in Google Colab (see `ai-service/training/README.md`) and put
 ## Tests
 
 ```bash
-cd ai-service && pytest
+cd ai-service && pytest          # 16 tests: date parsing, detection decoding, OCR request
 cd web && npm run lint && npm run build
 ```
+
+- Database rules: `supabase/tests` (roles, purchases, sales, expired stock)
+- Whole app in a browser: `web/e2e` (28 checks)
+
+## Modules
+
+| Module | Page | Who can use it |
+| --- | --- | --- |
+| Login, roles, sign-out | `/login` | Everyone |
+| Dashboard (stock, low stock, expiry, today's sales) | `/dashboard` | Everyone |
+| Medicines and batches (add, edit, remove, search, low stock) | `/medicines` | Everyone sees; admin and inventory manager edit |
+| Categories, suppliers | `/categories`, `/suppliers` | Everyone sees; admin and inventory manager edit |
+| Purchases (stock in, batches created or topped up) | `/purchases` | Admin, inventory manager |
+| Point of sale, invoice, print | `/pos`, `/sales/[id]` | Admin, pharmacist, cashier |
+| Sales history with date filter | `/sales` | Everyone |
+| Expiry alerts (expired, 30, 60, 90 days) | `/expiry` | Everyone |
+| Prescriptions (recorded at sale) | `/prescriptions` | Admin, pharmacist, cashier |
+| AI shelf scan (YOLOv8) and expiry OCR (RapidOCR) | `/scan` | Admin, inventory manager, pharmacist |
+| Reports with PDF: stock, reorder, expiry, sales | `/reports` | Admin, pharmacist, inventory manager |
+| Users and roles, activity log | `/users`, `/logs` | Admin |
+
+Business rules are enforced in the database, not only in the screens: expired batches cannot be sold,
+a sale cannot exceed the stock, and each role can change only its own data (Row Level Security).
 
 ## Database at a glance
 

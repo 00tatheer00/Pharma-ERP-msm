@@ -1,0 +1,16 @@
+# Database tests
+
+Runs the migrations on a plain PostgreSQL 15+ database and checks the business rules
+(roles, purchases, sales, expired stock, low stock) with three test users.
+
+```bash
+createdb spms_test
+psql -d spms_test -f 00_supabase_stub.sql
+psql -d spms_test -f ../migrations/0001_init.sql
+psql -d spms_test -f ../migrations/0002_operations.sql
+psql -d spms_test -f 01_grants.sql
+psql -d spms_test -f scenario.sql
+```
+
+Expected: the cashier's attempts to add a medicine and record a purchase fail with a
+permission error; the sale succeeds; selling an expired batch or more than the stock fails.
