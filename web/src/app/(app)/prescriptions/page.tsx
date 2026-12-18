@@ -48,7 +48,7 @@ export default async function PrescriptionsPage() {
             </tbody>
           </table>
         ) : (
-          <Empty>No prescriptions yet. Add the doctor's name on the POS screen to record one.</Empty>
+          <Empty>No prescriptions yet. Add the doctor&apos;s name on the POS screen to record one.</Empty>
         )}
       </Card>
     </>
