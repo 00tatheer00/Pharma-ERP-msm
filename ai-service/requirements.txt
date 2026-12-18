@@ -3,10 +3,11 @@ fastapi>=0.115
 uvicorn[standard]>=0.30
 python-multipart>=0.0.9
 
-# AI / OCR
-ultralytics>=8.3
-easyocr>=1.7
+# AI / OCR (no PyTorch needed: models run with ONNX Runtime)
+numpy>=1.26
 opencv-python-headless>=4.10
+onnxruntime>=1.18
+rapidocr_onnxruntime>=1.2
 
 # Tests
 pytest>=8

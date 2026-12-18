@@ -9,10 +9,11 @@ AI-based shelf scanning, automated stock recognition and OCR-driven expiry alert
 | --- | --- |
 | Web app (frontend + backend) | Next.js 16, TypeScript, Tailwind CSS |
 | Database, login, file storage | Supabase (PostgreSQL, Auth with Row Level Security, Storage) |
-| AI service | Python, FastAPI, YOLOv8 (pack detection), EasyOCR (expiry dates), OpenCV |
+| AI service | Python, FastAPI, YOLOv8 (pack detection, run as ONNX), RapidOCR (expiry dates), OpenCV |
+| Model training | Google Colab (GPU), Ultralytics, Roboflow for labelling |
 
 ```
-Next.js web app  ──image──▶  Python AI service (YOLOv8 + EasyOCR)
+Next.js web app  ──image──▶  Python AI service (YOLOv8 + RapidOCR)
       │          ◀─results──
       ▼
    Supabase (PostgreSQL, Auth, Storage)
@@ -24,7 +25,8 @@ Next.js web app  ──image──▶  Python AI service (YOLOv8 + EasyOCR)
 | --- | --- |
 | `web/` | Next.js app: pages, dashboards, Server Actions |
 | `web/src/lib/supabase/` | Supabase clients for the browser, the server and the proxy |
-| `ai-service/` | FastAPI service: `/detect` (YOLOv8) and `/ocr/expiry` (EasyOCR) |
+| `ai-service/` | FastAPI service: `/detect` (YOLOv8 ONNX) and `/ocr/expiry` (RapidOCR) |
+| `ai-service/training/` | How to train the detector in Google Colab |
 | `ai-service/app/dates.py` | Reads MFG and EXP dates from OCR text |
 | `supabase/migrations/` | Database tables, views and security policies |
 
@@ -60,7 +62,9 @@ pip install -r requirements.txt
 uvicorn app.main:app --reload --port 8000
 ```
 
-API docs: http://localhost:8000/docs. Put the trained YOLOv8 weights at `ai-service/models/best.pt`.
+API docs: http://localhost:8000/docs. No PyTorch or GPU is needed: both models run on the CPU with ONNX Runtime.
+
+Train the detector in Google Colab (see `ai-service/training/README.md`) and put the exported model at `ai-service/models/best.onnx`.
 
 ## Tests
 
@@ -94,4 +98,4 @@ Then open a pull request into `main`.
 | --- | --- |
 | Login, roles, inventory (medicines, batches) | _to assign_ |
 | Expiry alert dashboard | _to assign_ |
-| AI service: dataset, YOLOv8 baseline, OCR | _to assign_ |
+| AI service: dataset, YOLOv8 baseline (Colab), OCR | _to assign_ |
