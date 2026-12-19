@@ -40,7 +40,7 @@ export default async function PrescriptionsPage() {
                     <td className={tdClass}>{r.doctor_name}</td>
                     <td className={tdClass}>{r.notes}</td>
                     <td className={tdClass}>
-                      {s && r.sale_id && <Link href={`/sales/${r.sale_id}`} className="text-blue-700 hover:underline">{s.invoice_no}</Link>}
+                      {s && r.sale_id && <Link href={`/sales/${r.sale_id}`} className="font-semibold text-violet-700 transition hover:text-fuchsia-600 hover:underline">{s.invoice_no}</Link>}
                     </td>
                   </tr>
                 );

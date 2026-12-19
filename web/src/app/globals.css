@@ -6,8 +6,28 @@
 }
 
 body {
-  background: #f8fafc;
   color: #0f172a;
+  /* Soft, colourful wash behind every page. */
+  background:
+    radial-gradient(circle at 0% 0%, rgb(196 181 253 / 0.45), transparent 40%),
+    radial-gradient(circle at 100% 0%, rgb(249 168 212 / 0.4), transparent 38%),
+    radial-gradient(circle at 100% 100%, rgb(125 211 252 / 0.35), transparent 40%),
+    radial-gradient(circle at 0% 100%, rgb(110 231 183 / 0.3), transparent 40%),
+    #faf7ff;
+  background-attachment: fixed;
+}
+
+::selection {
+  background: rgb(217 70 239 / 0.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
 }
 
 @media print {
@@ -16,5 +36,8 @@ body {
   }
   body {
     background: white;
+  }
+  main {
+    padding: 0 !important;
   }
 }

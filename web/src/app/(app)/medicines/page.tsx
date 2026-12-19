@@ -65,7 +65,7 @@ export default async function MedicinesPage({ searchParams }: PageProps<"/medici
                 return (
                   <tr key={m.id} className="hover:bg-slate-50">
                     <td className={tdClass}>
-                      <Link href={`/medicines/${m.id}`} className="font-medium text-blue-700 hover:underline">
+                      <Link href={`/medicines/${m.id}`} className="font-semibold text-violet-700 transition hover:text-fuchsia-600 hover:underline">
                         {m.name} {m.strength}
                       </Link>
                     </td>

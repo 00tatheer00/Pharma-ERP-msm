@@ -69,7 +69,7 @@ export default async function SuppliersPage({ searchParams }: PageProps<"/suppli
                   <td className={tdClass}>{s.address}</td>
                   {canEdit && (
                     <td className={`${tdClass} whitespace-nowrap text-right`}>
-                      <Link href={`/suppliers?edit=${s.id}`} className="mr-2 text-sm text-blue-600 hover:underline">Edit</Link>
+                      <Link href={`/suppliers?edit=${s.id}`} className="mr-2 text-sm font-semibold text-violet-600 transition hover:text-fuchsia-600 hover:underline">Edit</Link>
                       <form action={deleteSupplier} className="inline">
                         <input type="hidden" name="id" value={s.id} />
                         <ConfirmButton message={`Remove supplier "${s.name}"?`} className={dangerButtonClass}>Remove</ConfirmButton>

@@ -34,8 +34,10 @@ export async function updateSession(request: NextRequest) {
     },
   );
 
-  // Do not remove: this call refreshes the session token.
-  await supabase.auth.getUser();
+  // Do not remove: this call refreshes the session token when it is about to
+  // expire. getClaims() verifies it locally when it can, so most requests
+  // make no extra call to Supabase here.
+  await supabase.auth.getClaims();
 
   return response;
 }

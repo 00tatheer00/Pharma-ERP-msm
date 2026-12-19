@@ -3,7 +3,7 @@ import { requireRole } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
 import { dateParam, day, money, pkDayEnd, pkDayStart, pkToday } from "@/lib/format";
 import { CAN, EXPIRY_LABELS, type ExpiryStatus } from "@/lib/types";
-import { Card, Empty, PageHeader, Stat, inputClass, secondaryButtonClass, tableClass, tdClass, thClass } from "@/components/ui";
+import { Card, Empty, PageHeader, Stat, inputClass, secondaryButtonClass, tableClass, tdClass, thClass, pillClass } from "@/components/ui";
 import { PdfButton, type ReportTable } from "./pdf-button";
 
 const TABS = [
@@ -121,9 +121,7 @@ export default async function ReportsPage({ searchParams }: PageProps<"/reports"
           <Link
             key={t.key}
             href={`/reports?type=${t.key}`}
-            className={`rounded-full border px-3 py-1 text-sm ${
-              t.key === tab ? "border-blue-600 bg-blue-600 text-white" : "border-slate-300 bg-white text-slate-700"
-            }`}
+            className={pillClass(t.key === tab)}
           >
             {t.label}
           </Link>
@@ -138,7 +136,7 @@ export default async function ReportsPage({ searchParams }: PageProps<"/reports"
         </form>
       )}
       <div className="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
-        {stats.map((s) => <Stat key={s.label} label={s.label} value={s.value} />)}
+        {stats.map((s, i) => <Stat key={s.label} label={s.label} value={s.value} tone={(["gray", "green", "pink", "blue"] as const)[i % 4]} />)}
       </div>
       <Card title={report.title}>
         {report.body.length > 0 ? (

@@ -1,22 +1,35 @@
+import { cache } from "react";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import type { Profile, Role } from "@/lib/types";
 
-/** The signed-in user's profile, or null. */
-export async function getProfile(): Promise<Profile | null> {
+/**
+ * The signed-in user's id and email, from the verified login token.
+ * getClaims() checks the token locally when the project uses asymmetric
+ * signing keys (no network call); otherwise it asks Supabase, like getUser().
+ * cache() makes the layout, the page and server actions share one check per request.
+ */
+export const getUserClaims = cache(async (): Promise<{ id: string; email: string } | null> => {
   const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const { data, error } = await supabase.auth.getClaims();
+  const sub = data?.claims?.sub;
+  if (error || !sub) return null;
+  return { id: sub, email: String(data.claims.email ?? "") };
+});
+
+/** The signed-in user's profile, or null. One lookup per request. */
+export const getProfile = cache(async (): Promise<Profile | null> => {
+  const user = await getUserClaims();
   if (!user) return null;
 
+  const supabase = await createClient();
   const { data } = await supabase
     .from("profiles")
     .select("id, full_name, role")
     .eq("id", user.id)
     .single();
-  return (data as Profile | null) ?? { id: user.id, full_name: user.email ?? "", role: "cashier" };
-}
+  return (data as Profile | null) ?? { id: user.id, full_name: user.email, role: "cashier" };
+});
 
 /** Sends the visitor to /login unless signed in. */
 export async function requireProfile(): Promise<Profile> {

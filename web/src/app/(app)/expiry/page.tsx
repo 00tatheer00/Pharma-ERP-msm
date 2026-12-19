@@ -1,10 +1,12 @@
 import Link from "next/link";
-import { requireProfile } from "@/lib/auth";
+import { hasRole, requireProfile } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
 import { day } from "@/lib/format";
-import { EXPIRY_LABELS, type ExpiryStatus } from "@/lib/types";
-import { Badge, Card, Empty, PageHeader, Stat, expiryColor, tableClass, tdClass, thClass } from "@/components/ui";
+import { CAN, EXPIRY_LABELS, type ExpiryStatus } from "@/lib/types";
+import { Badge, Card, Empty, Notice, PageHeader, dangerButtonClass, Stat, expiryColor, tableClass, tdClass, thClass, pillClass } from "@/components/ui";
 import { PrintButton } from "@/components/print-button";
+import { ConfirmButton } from "@/components/submit-button";
+import { writeOffBatch } from "./actions";
 
 const FILTERS: { key: string; label: string; statuses: ExpiryStatus[] }[] = [
   { key: "all", label: "All alerts", statuses: ["expired", "within_30_days", "within_60_days", "within_90_days"] },
@@ -15,8 +17,9 @@ const FILTERS: { key: string; label: string; statuses: ExpiryStatus[] }[] = [
 ];
 
 export default async function ExpiryPage({ searchParams }: PageProps<"/expiry">) {
-  await requireProfile();
-  const { show } = await searchParams;
+  const profile = await requireProfile();
+  const canWriteOff = hasRole(profile, CAN.editInventory);
+  const { show, msg, error } = await searchParams;
   const filter = FILTERS.find((f) => f.key === show) ?? FILTERS[0];
   const supabase = await createClient();
 
@@ -35,20 +38,19 @@ export default async function ExpiryPage({ searchParams }: PageProps<"/expiry">)
         subtitle="Batches in stock that are expired or will expire within 90 days. Expired batches cannot be sold."
         actions={<PrintButton />}
       />
+      <Notice msg={msg} error={error} />
       <div className="mb-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
         <Stat label="Expired" value={count("expired")} tone="red" />
         <Stat label="Within 30 days" value={count("within_30_days")} tone="orange" />
-        <Stat label="Within 60 days" value={count("within_60_days")} />
-        <Stat label="Within 90 days" value={count("within_90_days")} />
+        <Stat label="Within 60 days" value={count("within_60_days")} tone="pink" />
+        <Stat label="Within 90 days" value={count("within_90_days")} tone="blue" />
       </div>
       <div className="no-print mb-4 flex flex-wrap gap-2">
         {FILTERS.map((f) => (
           <Link
             key={f.key}
             href={`/expiry?show=${f.key}`}
-            className={`rounded-full border px-3 py-1 text-sm ${
-              f.key === filter.key ? "border-blue-600 bg-blue-600 text-white" : "border-slate-300 bg-white text-slate-700"
-            }`}
+            className={pillClass(f.key === filter.key)}
           >
             {f.label}
           </Link>
@@ -65,13 +67,14 @@ export default async function ExpiryPage({ searchParams }: PageProps<"/expiry">)
                 <th className={thClass}>Days left</th>
                 <th className={thClass}>Qty</th>
                 <th className={thClass}>Status</th>
+                {canWriteOff && <th className={`${thClass} no-print`} />}
               </tr>
             </thead>
             <tbody>
               {rows.map((b) => (
                 <tr key={b.batch_id}>
                   <td className={tdClass}>
-                    <Link href={`/medicines/${b.medicine_id}`} className="text-blue-700 hover:underline">
+                    <Link href={`/medicines/${b.medicine_id}`} className="font-semibold text-violet-700 transition hover:text-fuchsia-600 hover:underline">
                       {b.medicine_name} {b.strength}
                     </Link>
                   </td>
@@ -82,6 +85,21 @@ export default async function ExpiryPage({ searchParams }: PageProps<"/expiry">)
                   <td className={tdClass}>
                     <Badge color={expiryColor(b.expiry_status)}>{EXPIRY_LABELS[b.expiry_status as ExpiryStatus]}</Badge>
                   </td>
+                  {canWriteOff && (
+                    <td className={`${tdClass} no-print text-right`}>
+                      {b.expiry_status === "expired" && b.quantity > 0 && (
+                        <form action={writeOffBatch}>
+                          <input type="hidden" name="batch_id" value={b.batch_id} />
+                          <ConfirmButton
+                            className={dangerButtonClass}
+                            message={`Write off ${b.quantity} of ${b.medicine_name} (batch ${b.batch_no})? Do this after the stock is disposed of or returned.`}
+                          >
+                            Write off
+                          </ConfirmButton>
+                        </form>
+                      )}
+                    </td>
+                  )}
                 </tr>
               ))}
             </tbody>

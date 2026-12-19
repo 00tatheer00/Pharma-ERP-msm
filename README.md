@@ -88,13 +88,14 @@ cd web && npm run lint && npm run build
 | Module | Page | Who can use it |
 | --- | --- | --- |
 | Login, roles, sign-out | `/login` | Everyone |
-| Dashboard (stock, low stock, expiry, today's sales) | `/dashboard` | Everyone |
+| Dashboard (stock, low stock, expiry, 7-day sales chart, best sellers, quick actions) | `/dashboard` | Everyone |
+| Demo data (one click: 29 medicines, suppliers, purchases, sales) | `/dashboard` | Admin, while there are fewer than 5 medicines |
 | Medicines and batches (add, edit, remove, search, low stock) | `/medicines` | Everyone sees; admin and inventory manager edit |
 | Categories, suppliers | `/categories`, `/suppliers` | Everyone sees; admin and inventory manager edit |
 | Purchases (stock in, batches created or topped up) | `/purchases` | Admin, inventory manager |
 | Point of sale, invoice, print | `/pos`, `/sales/[id]` | Admin, pharmacist, cashier |
 | Sales history with date filter | `/sales` | Everyone |
-| Expiry alerts (expired, 30, 60, 90 days) | `/expiry` | Everyone |
+| Expiry alerts (expired, 30, 60, 90 days), write off expired stock | `/expiry` | Everyone sees; admin and inventory manager write off |
 | Prescriptions (recorded at sale) | `/prescriptions` | Admin, pharmacist, cashier |
 | AI shelf scan (YOLOv8) and expiry OCR (RapidOCR) | `/scan` | Admin, inventory manager, pharmacist |
 | Reports with PDF: stock, reorder, expiry, sales | `/reports` | Admin, pharmacist, inventory manager |

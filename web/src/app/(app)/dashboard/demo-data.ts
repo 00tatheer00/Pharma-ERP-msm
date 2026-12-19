@@ -1,0 +1,248 @@
+"use server";
+
+import { revalidatePath } from "next/cache";
+import { requireRole } from "@/lib/auth";
+import { createClient } from "@/lib/supabase/server";
+import { logActivity } from "@/lib/log";
+import { pkToday } from "@/lib/format";
+import { done, fail } from "@/lib/redirects";
+import { CAN } from "@/lib/types";
+
+// Sample data so the system can be shown before real stock is entered.
+// Everything goes through the same rules as real work: purchases through
+// create_purchase and sales through create_sale. Demo batches start with "DM-".
+
+const CATEGORIES = [
+  "Analgesics",
+  "Antibiotics",
+  "Antidiabetics",
+  "Cardiovascular",
+  "Gastrointestinal",
+  "Respiratory",
+  "Antihistamines",
+  "Vitamins and supplements",
+  "Dermatology",
+];
+
+const SUPPLIERS = [
+  { name: "Al-Shifa Distributors", phone: "0300-5551201", email: "orders@alshifa.example", address: "Bannu Road, Kohat" },
+  { name: "Indus Medical Supplies", phone: "0321-5552344", email: "sales@indusmed.example", address: "Saddar, Peshawar" },
+  { name: "Crescent Drug Company", phone: "0333-5553677", email: "info@crescentdrug.example", address: "Blue Area, Islamabad" },
+  { name: "MediLink Traders", phone: "0345-5554090", email: "medilink@example.com", address: "Hayatabad, Peshawar" },
+  { name: "Frontier Pharma House", phone: "0312-5555812", email: "fph@example.com", address: "Main Bazaar, Kohat" },
+];
+
+// [name, generic, strength, form, category, reorder level, unit cost, unit price]
+type Med = [string, string, string, string, string, number, number, number];
+const MEDICINES: Med[] = [
+  ["Panadol", "Paracetamol", "500 mg", "Tablet", "Analgesics", 100, 1.6, 2.0],
+  ["Brufen", "Ibuprofen", "400 mg", "Tablet", "Analgesics", 60, 4.5, 5.6],
+  ["Ponstan", "Mefenamic acid", "500 mg", "Tablet", "Analgesics", 40, 5.2, 6.5],
+  ["Disprin", "Aspirin", "300 mg", "Tablet", "Analgesics", 50, 1.0, 1.3],
+  ["Calpol", "Paracetamol", "120 mg/5 ml", "Syrup", "Analgesics", 10, 85, 105],
+  ["Augmentin", "Amoxicillin + Clavulanic acid", "625 mg", "Tablet", "Antibiotics", 30, 38, 46],
+  ["Amoxil", "Amoxicillin", "500 mg", "Capsule", "Antibiotics", 40, 12, 15],
+  ["Flagyl", "Metronidazole", "400 mg", "Tablet", "Antibiotics", 50, 2.8, 3.5],
+  ["Ciproxin", "Ciprofloxacin", "500 mg", "Tablet", "Antibiotics", 30, 24, 30],
+  ["Azomax", "Azithromycin", "500 mg", "Tablet", "Antibiotics", 10, 55, 68],
+  ["Glucophage", "Metformin", "500 mg", "Tablet", "Antidiabetics", 80, 3.2, 4.0],
+  ["Amaryl", "Glimepiride", "2 mg", "Tablet", "Antidiabetics", 20, 12, 15],
+  ["Concor", "Bisoprolol", "5 mg", "Tablet", "Cardiovascular", 30, 13, 16],
+  ["Norvasc", "Amlodipine", "5 mg", "Tablet", "Cardiovascular", 30, 18, 22],
+  ["Lipiget", "Atorvastatin", "10 mg", "Tablet", "Cardiovascular", 30, 14, 18],
+  ["Risek", "Omeprazole", "20 mg", "Capsule", "Gastrointestinal", 40, 16, 20],
+  ["Motilium", "Domperidone", "10 mg", "Tablet", "Gastrointestinal", 40, 4.4, 5.5],
+  ["ORS", "Oral rehydration salts", "20.5 g", "Sachet", "Gastrointestinal", 25, 18, 22],
+  ["Gaviscon", "Sodium alginate + Antacid", "120 ml", "Syrup", "Gastrointestinal", 5, 180, 220],
+  ["Ventolin", "Salbutamol", "100 mcg", "Inhaler", "Respiratory", 5, 380, 450],
+  ["Hydryllin", "Aminophylline + Diphenhydramine", "120 ml", "Syrup", "Respiratory", 10, 95, 115],
+  ["Softin", "Loratadine", "10 mg", "Tablet", "Antihistamines", 30, 9, 11],
+  ["Zyrtec", "Cetirizine", "10 mg", "Tablet", "Antihistamines", 30, 14, 17],
+  ["Avil", "Pheniramine", "25 mg", "Tablet", "Antihistamines", 40, 1.6, 2.0],
+  ["Surbex-Z", "Multivitamin + Zinc", "1 tab", "Tablet", "Vitamins and supplements", 30, 12, 15],
+  ["Caltrate", "Calcium + Vitamin D3", "600 mg", "Tablet", "Vitamins and supplements", 30, 14, 18],
+  ["Neurobion", "Vitamins B1, B6, B12", "1 tab", "Tablet", "Vitamins and supplements", 40, 9, 11],
+  ["Polyfax", "Polymyxin B + Bacitracin", "20 g", "Ointment", "Dermatology", 5, 160, 195],
+  ["Betnovate", "Betamethasone", "0.1%", "Cream", "Dermatology", 5, 95, 115],
+];
+
+// Special stock situations, so every alert and report has something to show.
+// [medicine, days until expiry (negative = already expired), quantity]
+const SPECIAL: [string, number, number][] = [
+  ["Disprin", -20, 45],
+  ["Amoxil", -5, 30],
+  ["Flagyl", 12, 80],
+  ["Calpol", 21, 8],
+  ["Motilium", 27, 60],
+  ["Softin", 45, 90],
+  ["Ponstan", 52, 70],
+  ["Hydryllin", 75, 12],
+  ["Neurobion", 84, 100],
+];
+// Medicines kept below their reorder level (only this much stock).
+const LOW: Record<string, number> = { Ventolin: 4, Azomax: 6, Gaviscon: 3, Amaryl: 8, Polyfax: 2 };
+
+const CUSTOMERS = [
+  ["Ahmed Khan", "0301-5550101"],
+  ["Fatima Bibi", "0333-5550202"],
+  ["Usman Ali", "0345-5550303"],
+  ["Ayesha Noor", "0312-5550404"],
+  ["Bilal Ahmad", "0300-5550505"],
+  ["Sana Gul", "0321-5550606"],
+];
+const PRESCRIPTIONS = [
+  ["Dr. Sadia Afridi", "Fever and sore throat, 5 days"],
+  ["Dr. Kamran Khattak", "Type 2 diabetes, monthly refill"],
+  ["Dr. Naila Yousaf", "Seasonal allergy"],
+];
+
+function addDays(date: string, days: number) {
+  const d = new Date(date + "T00:00:00Z");
+  d.setUTCDate(d.getUTCDate() + days);
+  return d.toISOString().slice(0, 10);
+}
+
+// Small fixed random generator, so every run produces the same data.
+function random(seed: number) {
+  return () => {
+    seed = (seed * 1103515245 + 12345) % 2147483648;
+    return seed / 2147483648;
+  };
+}
+
+export async function loadDemoData() {
+  await requireRole(CAN.admin);
+  const supabase = await createClient();
+  const today = pkToday();
+  const rnd = random(42);
+
+  const { data: already } = await supabase.from("batches").select("id").like("batch_no", "DM-%").limit(1);
+  if (already && already.length > 0) fail("/dashboard", "Demo data is already loaded.");
+
+  // Categories (skip names that exist).
+  {
+    const { error } = await supabase
+      .from("categories")
+      .upsert(CATEGORIES.map((name) => ({ name })), { onConflict: "name", ignoreDuplicates: true });
+    if (error) fail("/dashboard", "Categories: " + error.message);
+  }
+  const { data: cats } = await supabase.from("categories").select("id, name");
+  const catId = new Map((cats ?? []).map((c) => [c.name, c.id]));
+
+  // Suppliers (skip names that exist).
+  const { data: oldSuppliers } = await supabase.from("suppliers").select("id, name");
+  const haveSupplier = new Set((oldSuppliers ?? []).map((s) => s.name));
+  const newSuppliers = SUPPLIERS.filter((s) => !haveSupplier.has(s.name));
+  if (newSuppliers.length > 0) {
+    const { error } = await supabase.from("suppliers").insert(newSuppliers);
+    if (error) fail("/dashboard", "Suppliers: " + error.message);
+  }
+  const { data: sups } = await supabase.from("suppliers").select("id, name");
+  const supplierIds = SUPPLIERS.map((s) => (sups ?? []).find((x) => x.name === s.name)!.id);
+
+  // Medicines (skip ones that exist with the same name, strength and form).
+  const { data: oldMeds } = await supabase.from("medicines").select("id, name, strength, dosage_form");
+  const key = (n: string, s: string | null, f: string | null) => `${n}|${s ?? ""}|${f ?? ""}`.toLowerCase();
+  const haveMed = new Set((oldMeds ?? []).map((m) => key(m.name, m.strength, m.dosage_form)));
+  const newMeds = MEDICINES.filter((m) => !haveMed.has(key(m[0], m[2], m[3]))).map((m) => ({
+    name: m[0],
+    generic_name: m[1],
+    strength: m[2],
+    dosage_form: m[3],
+    category_id: catId.get(m[4]) ?? null,
+    barcode: "896" + String(1000000000 + MEDICINES.indexOf(m) * 7919).padStart(10, "0"),
+    reorder_level: m[5],
+  }));
+  if (newMeds.length > 0) {
+    const { error } = await supabase.from("medicines").insert(newMeds);
+    if (error) fail("/dashboard", "Medicines: " + error.message);
+  }
+  const { data: meds } = await supabase.from("medicines").select("id, name, strength, dosage_form");
+  const medId = new Map(
+    MEDICINES.map((m) => [m[0], (meds ?? []).find((x) => key(x.name, x.strength, x.dosage_form) === key(m[0], m[2], m[3]))!.id]),
+  );
+
+  // Purchases: one invoice per supplier, medicines shared out between them.
+  const perSupplier: Record<string, unknown>[][] = SUPPLIERS.map(() => []);
+  MEDICINES.forEach((m, i) => {
+    const [name, , , form, , reorder, cost, price] = m;
+    const bulk = form === "Tablet" || form === "Capsule";
+    const special = SPECIAL.find((s) => s[0] === name);
+    const quantity = LOW[name] ?? (bulk ? 150 + Math.round(rnd() * 450) : 15 + Math.round(rnd() * 30));
+    const months = 10 + Math.round(rnd() * 20);
+    const expiry = addDays(today, months * 30);
+    perSupplier[i % SUPPLIERS.length].push({
+      medicine_id: medId.get(name),
+      batch_no: `DM-${name.slice(0, 3).toUpperCase()}${String(i + 1).padStart(2, "0")}A`,
+      mfg_date: addDays(expiry, -730),
+      expiry_date: expiry,
+      quantity: Math.max(quantity, LOW[name] ? 1 : reorder + 10),
+      unit_cost: cost,
+      sale_price: price,
+    });
+    if (special) {
+      const exp = addDays(today, special[1]);
+      perSupplier[(i + 2) % SUPPLIERS.length].push({
+        medicine_id: medId.get(name),
+        batch_no: `DM-${name.slice(0, 3).toUpperCase()}${String(i + 1).padStart(2, "0")}B`,
+        mfg_date: addDays(exp, -730),
+        expiry_date: exp,
+        quantity: special[2],
+        unit_cost: cost,
+        sale_price: price,
+      });
+    }
+  });
+  for (const [i, items] of perSupplier.entries()) {
+    if (items.length === 0) continue;
+    const { error } = await supabase.rpc("create_purchase", {
+      p_supplier_id: supplierIds[i],
+      p_items: items,
+      p_invoice_no: `PI-DEMO-${String(i + 1).padStart(3, "0")}`,
+    });
+    if (error) fail("/dashboard", "Purchase: " + error.message);
+  }
+
+  // Sales today, from batches that can be sold.
+  const { data: batches } = await supabase
+    .from("batches")
+    .select("id, medicine_id, quantity, sale_price, expiry_date")
+    .like("batch_no", "DM-%")
+    .gte("expiry_date", today)
+    .gt("quantity", 0);
+  const stock = new Map((batches ?? []).map((b) => [b.id, b.quantity]));
+  const lowIds = new Set(Object.keys(LOW).map((n) => medId.get(n)));
+  const sellable = (batches ?? []).filter((b) => !lowIds.has(b.medicine_id));
+  let sales = 0;
+  for (let s = 0; s < 14; s++) {
+    const lines = new Map<number, { quantity: number; price: number }>();
+    const count = 1 + Math.floor(rnd() * 4);
+    for (let k = 0; k < count; k++) {
+      const b = sellable[Math.floor(rnd() * sellable.length)];
+      const left = stock.get(b.id) ?? 0;
+      const want = Number(b.sale_price) >= 50 ? 1 : 2 + Math.floor(rnd() * 18);
+      const qty = Math.min(want, left - (lines.get(b.id)?.quantity ?? 0));
+      if (qty > 0) lines.set(b.id, { quantity: (lines.get(b.id)?.quantity ?? 0) + qty, price: Number(b.sale_price) });
+    }
+    if (lines.size === 0) continue;
+    const subtotal = [...lines.values()].reduce((sum, l) => sum + l.quantity * l.price, 0);
+    const customer = s % 2 === 0 ? CUSTOMERS[(s / 2) % CUSTOMERS.length] : null;
+    const rx = s % 5 === 0 ? PRESCRIPTIONS[(s / 5) % PRESCRIPTIONS.length] : null;
+    const discount = subtotal > 300 && s % 3 === 0 ? Math.round(subtotal * 0.05) : 0;
+    const { error } = await supabase.rpc("create_sale", {
+      p_items: [...lines].map(([batch_id, l]) => ({ batch_id, quantity: l.quantity })),
+      p_customer_name: customer?.[0] ?? null,
+      p_customer_phone: customer?.[1] ?? null,
+      p_discount: discount,
+      p_doctor_name: rx?.[0] ?? null,
+      p_prescription_notes: rx?.[1] ?? null,
+    });
+    if (error) fail("/dashboard", "Sale: " + error.message);
+    for (const [id, l] of lines) stock.set(id, (stock.get(id) ?? 0) - l.quantity);
+    sales++;
+  }
+
+  await logActivity("demo.load", { medicines: MEDICINES.length, suppliers: SUPPLIERS.length, sales });
+  revalidatePath("/", "layout");
+  done("/dashboard", `Demo data loaded: ${MEDICINES.length} medicines, ${SUPPLIERS.length} suppliers, ${sales} sales.`);
+}

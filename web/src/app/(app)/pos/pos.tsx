@@ -105,7 +105,7 @@ export function Pos({ batches }: { batches: SellableBatch[] }) {
                   <button
                     type="button"
                     onClick={() => add(b)}
-                    className="flex w-full justify-between px-3 py-2 text-left text-sm hover:bg-blue-50"
+                    className="flex w-full justify-between px-3 py-2 text-left text-sm transition hover:bg-violet-50 hover:text-violet-700"
                   >
                     <span>
                       <span className="font-medium">{b.medicine}</span>
@@ -122,14 +122,15 @@ export function Pos({ batches }: { batches: SellableBatch[] }) {
           The batch that expires first is listed first. Expired batches are never shown here.
         </p>
 
-        <table className="w-full text-sm">
+        <div className="overflow-x-auto rounded-2xl bg-white/90 p-3 shadow-sm ring-1 ring-violet-100">
+        <table className="w-full text-sm [&_tbody_tr]:transition-colors [&_tbody_tr:hover]:bg-violet-50/70">
           <thead>
-            <tr className="border-b border-slate-200 text-left text-slate-600">
-              <th className="py-2">Medicine</th>
-              <th className="py-2">Batch</th>
-              <th className="py-2">Price</th>
-              <th className="py-2 w-24">Qty</th>
-              <th className="py-2 text-right">Amount</th>
+            <tr className="bg-violet-50/80 text-left text-xs font-bold uppercase tracking-wide text-violet-900">
+              <th className="px-2 py-2.5">Medicine</th>
+              <th className="px-2 py-2.5">Batch</th>
+              <th className="px-2 py-2.5">Price</th>
+              <th className="w-24 px-2 py-2.5">Qty</th>
+              <th className="px-2 py-2.5 text-right">Amount</th>
               <th></th>
             </tr>
           </thead>
@@ -139,10 +140,10 @@ export function Pos({ batches }: { batches: SellableBatch[] }) {
             )}
             {lines.map((l) => (
               <tr key={l.batch.batch_id} className="border-b border-slate-100">
-                <td className="py-2">{l.batch.medicine}</td>
-                <td className="py-2">{l.batch.batch_no}</td>
-                <td className="py-2">{money(l.batch.sale_price)}</td>
-                <td className="py-2">
+                <td className="px-2 py-2">{l.batch.medicine}</td>
+                <td className="px-2 py-2">{l.batch.batch_no}</td>
+                <td className="px-2 py-2">{money(l.batch.sale_price)}</td>
+                <td className="px-2 py-2">
                   <input
                     type="number"
                     min={1}
@@ -152,14 +153,15 @@ export function Pos({ batches }: { batches: SellableBatch[] }) {
                     className={inputClass}
                   />
                 </td>
-                <td className="py-2 text-right">{money(l.quantity * l.batch.sale_price)}</td>
-                <td className="py-2 text-right">
+                <td className="px-2 py-2 text-right">{money(l.quantity * l.batch.sale_price)}</td>
+                <td className="px-2 py-2 text-right">
                   <button type="button" onClick={() => setLines((ls) => ls.filter((x) => x !== l))} className={dangerButtonClass}>✕</button>
                 </td>
               </tr>
             ))}
           </tbody>
         </table>
+        </div>
       </div>
 
       <div className="space-y-4 rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
@@ -189,7 +191,7 @@ export function Pos({ batches }: { batches: SellableBatch[] }) {
           <p className="flex justify-between"><span>Discount</span><span>− {money(discount)}</span></p>
           <p className="flex justify-between text-lg font-semibold"><span>Total</span><span>{money(total)}</span></p>
         </div>
-        {error && <p className="rounded-md bg-red-50 px-3 py-2 text-sm text-red-800">{error}</p>}
+        {error && <p className="rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-sm font-medium text-rose-800">{error}</p>}
         <button type="button" disabled={pending || lines.length === 0} onClick={checkout} className={`${buttonClass} w-full`}>
           {pending ? "Saving…" : "Complete sale"}
         </button>
