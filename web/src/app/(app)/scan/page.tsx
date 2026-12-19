@@ -23,7 +23,7 @@ export default async function ScanPage() {
 
   return (
     <>
-      <PageHeader title="Shelf scan (AI)" subtitle="Count packs with YOLOv8 and read printed dates with OCR" />
+      <PageHeader title="Shelf scan" subtitle="Count packs on a shelf from a photo and read printed expiry dates" />
       <Scanner batches={options} canEditInventory={hasRole(profile, CAN.editInventory)} />
       <Card title="Recent scans" className="mt-8">
         {scans && scans.length > 0 ? (

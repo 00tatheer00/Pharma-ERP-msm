@@ -125,7 +125,7 @@ export function Pos({ batches }: { batches: SellableBatch[] }) {
         <div className="overflow-x-auto rounded-xl bg-white p-3 shadow-sm ring-1 ring-slate-200">
         <table className="w-full text-sm [&_tbody_tr]:transition-colors [&_tbody_tr:hover]:bg-blue-50/70">
           <thead>
-            <tr className="bg-blue-50/80 text-left text-xs font-bold uppercase tracking-wide text-blue-900">
+            <tr className="bg-slate-50 text-left text-xs font-semibold uppercase tracking-wide text-slate-600">
               <th className="px-2 py-2.5">Medicine</th>
               <th className="px-2 py-2.5">Batch</th>
               <th className="px-2 py-2.5">Price</th>

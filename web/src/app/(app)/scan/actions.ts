@@ -29,10 +29,10 @@ async function callAi(path: string, file: File) {
     if (process.env.AI_SERVICE_KEY) headers["X-API-Key"] = process.env.AI_SERVICE_KEY;
     const res = await fetch(`${AI_URL}${path}`, { method: "POST", body, headers, cache: "no-store" });
     const json = await res.json().catch(() => ({}));
-    if (!res.ok) return { error: json.detail ?? `AI service error (${res.status})` };
+    if (!res.ok) return { error: json.detail ?? `Scanning service error (${res.status})` };
     return { data: json };
   } catch {
-    return { error: `The AI service is not running at ${AI_URL}. Start it from the ai-service folder.` };
+    return { error: `The scanning service is not running at ${AI_URL}. Start it from the ai-service folder.` };
   }
 }
 

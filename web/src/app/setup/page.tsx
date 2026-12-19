@@ -74,7 +74,7 @@ async function runChecks(): Promise<Check[]> {
     aiOk = false;
   }
   checks.push({
-    label: "Python AI service",
+    label: "Scanning service",
     ok: aiOk,
     detail: aiOk ? `Running at ${aiUrl}` : `Not reachable at ${aiUrl}; start it from the ai-service folder`,
   });
@@ -110,7 +110,7 @@ export default function Home() {
           Smart Pharmacy Management System
         </h1>
         <p className="mt-2 text-zinc-600 dark:text-zinc-400">
-          Inventory, sales, AI shelf scanning and OCR expiry alerts.
+          Inventory, sales, shelf scanning and expiry alerts.
         </p>
       </div>
 

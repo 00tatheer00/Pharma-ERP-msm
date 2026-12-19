@@ -2,7 +2,7 @@
 export default function Loading() {
   return (
     <div className="animate-pulse" aria-busy="true" aria-label="Loading">
-      <div className="mb-2 h-8 w-64 rounded-xl bg-blue-200/70" />
+      <div className="mb-2 h-8 w-64 rounded-xl bg-slate-200" />
       <div className="mb-6 h-4 w-80 rounded-lg bg-blue-100" />
       <div className="mb-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
         {[0, 1, 2, 3].map((i) => (
@@ -11,7 +11,7 @@ export default function Loading() {
       </div>
       <div className="space-y-3 rounded-xl bg-white p-5 ring-1 ring-slate-200">
         {[0, 1, 2, 3, 4, 5].map((i) => (
-          <div key={i} className="h-5 rounded-lg bg-blue-100/80" />
+          <div key={i} className="h-5 rounded-lg bg-slate-100" />
         ))}
       </div>
     </div>
