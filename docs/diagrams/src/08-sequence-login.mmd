@@ -1,0 +1,23 @@
+sequenceDiagram
+    autonumber
+    actor U as Staff member
+    participant B as Browser
+    participant N as Next.js (Server Action)
+    participant A as Supabase Auth
+    participant D as PostgreSQL
+    U->>B: Enter email and password, press Sign in
+    B->>N: signIn(form)
+    N->>A: signInWithPassword(email, password)
+    alt Wrong email or password
+        A-->>N: error
+        N-->>B: back to /login with message
+        B-->>U: "Invalid login credentials"
+    else Correct
+        A-->>N: session (JWT in cookie)
+        N-->>B: redirect to /dashboard
+        B->>N: GET /dashboard
+        N->>D: select role from profiles (RLS: own row)
+        D-->>N: role
+        N-->>B: dashboard with only the pages of that role
+        B-->>U: Dashboard
+    end

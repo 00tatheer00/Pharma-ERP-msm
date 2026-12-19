@@ -1,0 +1,35 @@
+sequenceDiagram
+    autonumber
+    actor C as Cashier
+    participant B as POS page (browser)
+    participant N as Next.js (Server Action)
+    participant D as PostgreSQL (create_sale)
+    C->>B: Open New sale (POS)
+    B->>N: GET /pos
+    N->>D: select non-expired batches in stock, earliest expiry first
+    D-->>N: batches
+    N-->>B: POS page with batch list
+    C->>B: Search medicine or scan barcode
+    B->>B: filter list by name, generic name or barcode
+    C->>B: Set quantities, customer, doctor, discount
+    C->>B: Complete sale
+    B->>N: createSale(items, customer, discount)
+    N->>D: rpc create_sale(...)
+    activate D
+    D->>D: check role is admin, pharmacist or cashier
+    loop each bill line
+        D->>D: lock batch (FOR UPDATE)
+        alt expired or not enough stock
+            D-->>N: error, whole sale undone
+            N-->>B: show error
+        else ok
+            D->>D: insert sale_item, reduce batch quantity
+        end
+    end
+    D->>D: check discount is not more than the bill
+    D->>D: save prescription (if given)
+    D-->>N: sale id
+    deactivate D
+    N->>D: insert activity_log (sale.create)
+    N-->>B: redirect to invoice
+    B-->>C: Invoice ready to print

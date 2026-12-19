@@ -1,0 +1,145 @@
+erDiagram
+    profiles {
+        uuid id PK "FK to auth.users"
+        text full_name
+        user_role role "admin, pharmacist, inventory_manager, cashier"
+        timestamptz created_at
+    }
+    categories {
+        bigint id PK
+        text name UK
+    }
+    suppliers {
+        bigint id PK
+        text name
+        text phone
+        text email
+        text address
+        timestamptz created_at
+    }
+    medicines {
+        bigint id PK
+        text name
+        text generic_name
+        text strength
+        text dosage_form
+        bigint category_id FK
+        text barcode UK
+        int reorder_level
+        timestamptz created_at
+    }
+    batches {
+        bigint id PK
+        bigint medicine_id FK
+        bigint supplier_id FK
+        text batch_no "unique per medicine"
+        date mfg_date
+        date expiry_date
+        int quantity "never below 0"
+        numeric purchase_price
+        numeric sale_price
+        timestamptz created_at
+    }
+    purchases {
+        bigint id PK
+        bigint supplier_id FK
+        text invoice_no
+        timestamptz purchased_at
+        uuid created_by FK
+    }
+    purchase_items {
+        bigint id PK
+        bigint purchase_id FK
+        bigint batch_id FK
+        int quantity
+        numeric unit_cost
+    }
+    customers {
+        bigint id PK
+        text name
+        text phone
+    }
+    sales {
+        bigint id PK
+        text invoice_no UK
+        bigint customer_id FK
+        numeric discount
+        timestamptz sold_at
+        uuid cashier_id FK
+    }
+    sale_items {
+        bigint id PK
+        bigint sale_id FK
+        bigint batch_id FK
+        int quantity
+        numeric unit_price
+    }
+    sale_returns {
+        bigint id PK
+        bigint sale_id FK
+        text reason
+        numeric refund
+        timestamptz returned_at
+        uuid returned_by FK
+    }
+    sale_return_items {
+        bigint id PK
+        bigint return_id FK
+        bigint sale_item_id FK
+        int quantity
+        numeric amount
+    }
+    prescriptions {
+        bigint id PK
+        bigint sale_id FK
+        bigint customer_id FK
+        text doctor_name
+        text notes
+        text image_path
+        timestamptz created_at
+    }
+    shelf_scans {
+        bigint id PK
+        text image_path
+        text shelf_label
+        uuid scanned_by FK
+        timestamptz scanned_at
+    }
+    scan_results {
+        bigint id PK
+        bigint scan_id FK
+        bigint medicine_id FK
+        int detected_count
+        int recorded_count
+        real confidence
+        date ocr_expiry_date
+        boolean confirmed
+    }
+    activity_logs {
+        bigint id PK
+        uuid user_id FK
+        text action
+        jsonb details
+        timestamptz created_at
+    }
+    categories |o--o{ medicines : "category_id"
+    medicines ||--o{ batches : "medicine_id"
+    suppliers |o--o{ batches : "supplier_id"
+    suppliers ||--o{ purchases : "supplier_id"
+    profiles |o--o{ purchases : "created_by"
+    purchases ||--|{ purchase_items : "purchase_id"
+    batches ||--o{ purchase_items : "batch_id"
+    customers |o--o{ sales : "customer_id"
+    profiles |o--o{ sales : "cashier_id"
+    sales ||--|{ sale_items : "sale_id"
+    batches ||--o{ sale_items : "batch_id"
+    sales ||--o{ sale_returns : "sale_id"
+    profiles |o--o{ sale_returns : "returned_by"
+    sale_returns ||--|{ sale_return_items : "return_id"
+    sale_items ||--o{ sale_return_items : "sale_item_id"
+    sales |o--o{ prescriptions : "sale_id"
+    customers |o--o{ prescriptions : "customer_id"
+    profiles |o--o{ shelf_scans : "scanned_by"
+    shelf_scans ||--o{ scan_results : "scan_id"
+    medicines |o--o{ scan_results : "medicine_id"
+    profiles |o--o{ activity_logs : "user_id"

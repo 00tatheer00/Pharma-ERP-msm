@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1340" viewBox="0 0 1500 1340">
+<defs>
+ <marker id="gen" viewBox="0 0 20 20" refX="19" refY="10" markerWidth="18" markerHeight="18" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L19,10 L1,19 Z" fill="#fff" stroke="#334155" stroke-width="1.6"/></marker>
+ <marker id="open" viewBox="0 0 20 20" refX="18" refY="10" markerWidth="14" markerHeight="14" orient="auto" markerUnits="userSpaceOnUse"><path d="M2,2 L18,10 L2,18" fill="none" stroke="#334155" stroke-width="1.8"/></marker>
+</defs>
+<rect width="1500" height="1340" fill="#fff"/>
+<rect x="330" y="150" width="840" height="980" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="1.6"/>
+<text x="350" y="1114.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#0f172a">Smart Pharmacy Management System</text>
+<ellipse cx="455" cy="235" rx="92" ry="34" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="455" y="231.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">Log in /</text>
+<text x="455" y="248.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">log out</text>
+<ellipse cx="655" cy="235" rx="92" ry="34" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="655" y="231.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">View</text>
+<text x="655" y="248.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">dashboard</text>
+<ellipse cx="855" cy="235" rx="92" ry="34" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="855" y="231.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">View expiry</text>
+<text x="855" y="248.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">alerts</text>
+<ellipse cx="1055" cy="235" rx="100" ry="34" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="1055" y="231.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">View sales history</text>
+<text x="1055" y="248.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">and invoices</text>
+<ellipse cx="520" cy="430" rx="118" ry="30" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="520" y="434.9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">Make a sale (POS)</text>
+<ellipse cx="520" cy="545" rx="118" ry="30" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="520" y="549.9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">Record prescription</text>
+<ellipse cx="520" cy="660" rx="118" ry="34" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="520" y="656.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">Process return</text>
+<text x="520" y="673.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">and refund</text>
+<ellipse cx="1000" cy="385" rx="118" ry="34" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="1000" y="381.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">Manage medicines</text>
+<text x="1000" y="398.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">and batches</text>
+<ellipse cx="1000" cy="455" rx="118" ry="34" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="1000" y="451.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">Record purchase</text>
+<text x="1000" y="468.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">from supplier</text>
+<ellipse cx="1000" cy="525" rx="118" ry="34" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="1000" y="521.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">Manage suppliers</text>
+<text x="1000" y="538.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">and categories</text>
+<ellipse cx="1000" cy="595" rx="118" ry="32" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="1000" y="591.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">Write off</text>
+<text x="1000" y="608.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">expired stock</text>
+<ellipse cx="750" cy="790" rx="118" ry="34" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="750" y="786.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">Generate reports</text>
+<text x="750" y="803.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">and PDF</text>
+<ellipse cx="700" cy="885" rx="118" ry="34" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="700" y="881.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">Scan shelf to</text>
+<text x="700" y="898.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">count packs</text>
+<ellipse cx="770" cy="985" rx="118" ry="34" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="770" y="981.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">Read expiry date</text>
+<text x="770" y="998.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">from pack photo</text>
+<ellipse cx="1045" cy="1020" rx="118" ry="34" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="1045" y="1016.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">Manage staff</text>
+<text x="1045" y="1033.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">accounts and roles</text>
+<ellipse cx="1045" cy="1090" rx="118" ry="30" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="1045" y="1094.9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#0f172a">View activity log</text>
+<circle cx="755" cy="22" r="13" fill="#fff" stroke="#0f172a" stroke-width="2"/>
+<line x1="755" y1="35" x2="755" y2="72" stroke="#0f172a" stroke-width="2" fill="none"/>
+<line x1="731" y1="49" x2="779" y2="49" stroke="#0f172a" stroke-width="2" fill="none"/>
+<line x1="755" y1="72" x2="735" y2="102" stroke="#0f172a" stroke-width="2" fill="none"/>
+<line x1="755" y1="72" x2="775" y2="102" stroke="#0f172a" stroke-width="2" fill="none"/>
+<text x="825" y="45.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#0f172a">Staff (any role)</text>
+<circle cx="130" cy="400" r="13" fill="#fff" stroke="#0f172a" stroke-width="2"/>
+<line x1="130" y1="413" x2="130" y2="450" stroke="#0f172a" stroke-width="2" fill="none"/>
+<line x1="106" y1="427" x2="154" y2="427" stroke="#0f172a" stroke-width="2" fill="none"/>
+<line x1="130" y1="450" x2="110" y2="480" stroke="#0f172a" stroke-width="2" fill="none"/>
+<line x1="130" y1="450" x2="150" y2="480" stroke="#0f172a" stroke-width="2" fill="none"/>
+<text x="130" y="505.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#0f172a">Cashier</text>
+<circle cx="130" cy="740" r="13" fill="#fff" stroke="#0f172a" stroke-width="2"/>
+<line x1="130" y1="753" x2="130" y2="790" stroke="#0f172a" stroke-width="2" fill="none"/>
+<line x1="106" y1="767" x2="154" y2="767" stroke="#0f172a" stroke-width="2" fill="none"/>
+<line x1="130" y1="790" x2="110" y2="820" stroke="#0f172a" stroke-width="2" fill="none"/>
+<line x1="130" y1="790" x2="150" y2="820" stroke="#0f172a" stroke-width="2" fill="none"/>
+<text x="130" y="845.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#0f172a">Pharmacist</text>
+<circle cx="1370" cy="505" r="13" fill="#fff" stroke="#0f172a" stroke-width="2"/>
+<line x1="1370" y1="518" x2="1370" y2="555" stroke="#0f172a" stroke-width="2" fill="none"/>
+<line x1="1346" y1="532" x2="1394" y2="532" stroke="#0f172a" stroke-width="2" fill="none"/>
+<line x1="1370" y1="555" x2="1350" y2="585" stroke="#0f172a" stroke-width="2" fill="none"/>
+<line x1="1370" y1="555" x2="1390" y2="585" stroke="#0f172a" stroke-width="2" fill="none"/>
+<text x="1370" y="601.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#0f172a">Inventory</text>
+<text x="1370" y="619.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#0f172a">Manager</text>
+<circle cx="1370" cy="1000" r="13" fill="#fff" stroke="#0f172a" stroke-width="2"/>
+<line x1="1370" y1="1013" x2="1370" y2="1050" stroke="#0f172a" stroke-width="2" fill="none"/>
+<line x1="1346" y1="1027" x2="1394" y2="1027" stroke="#0f172a" stroke-width="2" fill="none"/>
+<line x1="1370" y1="1050" x2="1350" y2="1080" stroke="#0f172a" stroke-width="2" fill="none"/>
+<line x1="1370" y1="1050" x2="1390" y2="1080" stroke="#0f172a" stroke-width="2" fill="none"/>
+<text x="1370" y="1105.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#0f172a">Admin / Owner</text>
+<rect x="70" y="1010" width="200" height="62" rx="6" fill="#fff" stroke="#0f172a" stroke-width="1.8"/>
+<text x="170" y="1037.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#0f172a">«system»</text>
+<text x="170" y="1053.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#0f172a">AI Service (YOLOv8, OCR)</text>
+<line x1="755" y1="84" x2="455" y2="201" stroke="#475569" stroke-width="1.4"/>
+<line x1="755" y1="84" x2="655" y2="201" stroke="#475569" stroke-width="1.4"/>
+<line x1="755" y1="84" x2="855" y2="201" stroke="#475569" stroke-width="1.4"/>
+<line x1="755" y1="84" x2="1055" y2="201" stroke="#475569" stroke-width="1.4"/>
+<line x1="156" y1="430" x2="402.0" y2="430.0" stroke="#475569" stroke-width="1.4"/>
+<line x1="156" y1="770" x2="438.6" y2="684.6" stroke="#475569" stroke-width="1.4"/>
+<line x1="156" y1="770" x2="632.8" y2="786.1" stroke="#475569" stroke-width="1.4"/>
+<line x1="156" y1="770" x2="604.9" y2="864.9" stroke="#475569" stroke-width="1.4"/>
+<line x1="156" y1="770" x2="695.0" y2="958.7" stroke="#475569" stroke-width="1.4"/>
+<line x1="1344" y1="535" x2="1065.1" y2="413.4" stroke="#475569" stroke-width="1.4"/>
+<line x1="1344" y1="535" x2="1091.8" y2="476.4" stroke="#475569" stroke-width="1.4"/>
+<line x1="1344" y1="535" x2="1117.4" y2="528.4" stroke="#475569" stroke-width="1.4"/>
+<line x1="1344" y1="535" x2="1099.2" y2="577.7" stroke="#475569" stroke-width="1.4"/>
+<line x1="1344" y1="535" x2="815.8" y2="761.8" stroke="#475569" stroke-width="1.4"/>
+<line x1="1344" y1="535" x2="755.3" y2="855.0" stroke="#475569" stroke-width="1.4"/>
+<line x1="1344" y1="535" x2="810.7" y2="953.1" stroke="#475569" stroke-width="1.4"/>
+<line x1="1344" y1="1030" x2="1162.2" y2="1023.9" stroke="#475569" stroke-width="1.4"/>
+<line x1="1344" y1="1030" x2="1137.6" y2="1071.4" stroke="#475569" stroke-width="1.4"/>
+<line x1="270" y1="1041" x2="626.6" y2="911.6" stroke="#475569" stroke-width="1.4"/>
+<line x1="270" y1="1041" x2="660.0" y2="997.3" stroke="#475569" stroke-width="1.4"/>
+<polyline points="520,515 520,460" fill="none" stroke="#334155" stroke-width="1.6" stroke-dasharray='6 5' marker-end="url(#open)"/>
+<text x="532" y="492.1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="start" fill="#334155">«extend»</text>
+<polyline points="130,380 130,70 705,70" fill="none" stroke="#334155" stroke-width="1.6"  marker-end="url(#gen)"/>
+<polyline points="1370,485 1370,70 805,70" fill="none" stroke="#334155" stroke-width="1.6"  marker-end="url(#gen)"/>
+<polyline points="130,720 130,528" fill="none" stroke="#334155" stroke-width="1.6"  marker-end="url(#gen)"/>
+<polyline points="1370,980 1370,640" fill="none" stroke="#334155" stroke-width="1.6"  marker-end="url(#gen)"/>
+<polyline points="1395,1085 1460,1085 1460,1300 40,1300 40,780 102,780" fill="none" stroke="#334155" stroke-width="1.6"  marker-end="url(#gen)"/>
+<text x="40" y="1329.4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#475569">Hollow arrow = inherits all use cases of the role it points to (Admin can do everything). Dashed arrow = «extend».</text>
+</svg>

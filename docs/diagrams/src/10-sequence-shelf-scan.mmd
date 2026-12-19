@@ -1,0 +1,20 @@
+sequenceDiagram
+    autonumber
+    actor S as Staff member
+    participant B as Scan page (browser)
+    participant N as Next.js (Server Action)
+    participant ST as Supabase Storage
+    participant AI as AI Service (FastAPI)
+    participant D as PostgreSQL
+    S->>B: Choose shelf photo, press Scan shelf
+    B->>B: shrink photo to 1600 px
+    B->>N: scanShelf(photo, shelf name)
+    N->>ST: upload photo (scans bucket)
+    ST-->>N: file path
+    N->>AI: POST /detect (photo, X-API-Key)
+    AI->>AI: YOLOv8 finds packs, groups by medicine
+    AI-->>N: [{class, count, confidence}]
+    N->>D: match classes to medicines, read usable stock
+    N->>D: insert shelf_scan and scan_results
+    N-->>B: detected count vs recorded count
+    B-->>S: Table with differences highlighted

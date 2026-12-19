@@ -1,0 +1,15 @@
+flowchart LR
+    Staff["Pharmacy Staff<br/>(Admin, Pharmacist,<br/>Inventory Manager, Cashier)"]
+    Customer["Customer"]
+    Supplier["Supplier"]
+    AI["AI Service<br/>(YOLOv8 + OCR)"]
+    P0(("0<br/><b>Smart Pharmacy<br/>Management<br/>System</b>"))
+
+    Staff -- "login, medicine and batch details,<br/>purchase details, bill items,<br/>returns, shelf photos" --> P0
+    P0 -- "dashboard, alerts, invoices,<br/>reports (PDF), scan results" --> Staff
+    Customer -- "medicines asked for,<br/>prescription, payment" --> P0
+    P0 -- "printed invoice, refund" --> Customer
+    Supplier -- "supplier invoice and stock" --> P0
+    P0 -- "reorder (low stock) list" --> Supplier
+    P0 -- "shelf / pack photo" --> AI
+    AI -- "pack counts, expiry dates" --> P0

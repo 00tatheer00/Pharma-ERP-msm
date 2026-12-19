@@ -1,0 +1,37 @@
+flowchart LR
+    subgraph Client["Client"]
+        B["Web browser / installed app (PWA)<br/>Chrome, Edge, Safari<br/>desktop and phone"]
+    end
+    subgraph Vercel["Vercel (hosting)"]
+        direction TB
+        PX["Proxy<br/>(session refresh)"]
+        RSC["Next.js 16 App Router<br/>Server Components (pages)"]
+        SA["Server Actions<br/>(forms: sale, purchase, return,<br/>staff, demo data)"]
+        PX --> RSC
+        RSC --- SA
+    end
+    subgraph Supabase["Supabase (cloud)"]
+        direction TB
+        AUTH["Auth<br/>(email + password, JWT)"]
+        REST["PostgREST API"]
+        PG[("PostgreSQL<br/>tables, views,<br/>Row Level Security,<br/>functions: create_sale,<br/>create_purchase, return_sale")]
+        ST[("Storage<br/>shelf photos,<br/>prescriptions")]
+        REST --> PG
+    end
+    subgraph AI["AI Service (FastAPI, Python)"]
+        direction TB
+        DET["/detect<br/>YOLOv8 (ONNX Runtime)"]
+        OCR["/ocr/expiry<br/>RapidOCR + date parser"]
+    end
+    subgraph Train["Model training (offline)"]
+        COLAB["Google Colab GPU<br/>Ultralytics YOLOv8<br/>Roboflow labels"]
+    end
+
+    B -- "HTTPS" --> PX
+    SA -- "SQL over HTTPS (JWT)" --> REST
+    RSC -- "queries" --> REST
+    SA --> AUTH
+    SA -- "upload photo" --> ST
+    SA -- "photo + API key" --> DET
+    SA -- "photo + API key" --> OCR
+    COLAB -- "best.onnx" --> DET

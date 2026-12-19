@@ -29,6 +29,7 @@ Next.js web app  ──image──▶  Python AI service (YOLOv8 + RapidOCR)
 | `ai-service/training/` | How to train the detector in Google Colab |
 | `ai-service/app/dates.py` | Reads MFG and EXP dates from OCR text |
 | `supabase/migrations/` | Database tables, views and security policies |
+| `docs/` | SRS (PDF, Word) and all diagrams (ERD, schema, use case, DFD, class, sequence, activity, state) |
 
 ## Setup
 

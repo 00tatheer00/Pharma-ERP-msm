@@ -1,0 +1,21 @@
+stateDiagram-v2
+    [*] --> InStock : purchase recorded
+    InStock --> Within90 : 90 days or less left
+    Within90 --> Within60 : 60 days or less left
+    Within60 --> Within30 : 30 days or less left
+    Within30 --> Expired : expiry date passed
+    InStock --> OutOfStock : all units sold
+    Within90 --> OutOfStock : all units sold
+    Within60 --> OutOfStock : all units sold
+    Within30 --> OutOfStock : all units sold
+    OutOfStock --> InStock : returned or re-purchased
+    Expired --> WrittenOff : write off
+    WrittenOff --> [*]
+    OutOfStock --> [*]
+    state "In stock (OK)" as InStock
+    state "Within 90 days" as Within90
+    state "Within 60 days" as Within60
+    state "Within 30 days" as Within30
+    state "Expired (cannot be sold)" as Expired
+    state "Out of stock" as OutOfStock
+    state "Written off (quantity 0)" as WrittenOff

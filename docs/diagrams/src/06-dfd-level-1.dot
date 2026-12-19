@@ -1,0 +1,48 @@
+digraph G {
+graph [rankdir=LR nodesep=0.35 ranksep=1.1 splines=true bgcolor=white pad=0.3 fontname="Inter, Segoe UI, Arial" fontsize=13];
+node [fontname="Inter, Segoe UI, Arial" fontsize=13 fontcolor="#0f172a"]; edge [fontname="Inter, Segoe UI, Arial" fontsize=11 color="#475569" fontcolor="#1e293b" arrowsize=0.7];
+"Staff" [shape=box style="filled" fillcolor="#e2e8f0" color="#334155" penwidth=1.4 margin="0.2,0.12" label="Pharmacy Staff"];
+"Customer" [shape=box style="filled" fillcolor="#e2e8f0" color="#334155" penwidth=1.4 margin="0.2,0.12" label="Customer"];
+"Supplier" [shape=box style="filled" fillcolor="#e2e8f0" color="#334155" penwidth=1.4 margin="0.2,0.12" label="Supplier"];
+"AI" [shape=box style="filled" fillcolor="#e2e8f0" color="#334155" penwidth=1.4 margin="0.2,0.12" label="AI Service"];
+"P1" [shape=plain label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="6" style="rounded" color="#2563eb" bgcolor="#eff6ff"><tr><td bgcolor="#dbeafe"><b>1.0</b></td></tr><tr><td>Authenticate user</td></tr></table>>];
+"P8" [shape=plain label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="6" style="rounded" color="#2563eb" bgcolor="#eff6ff"><tr><td bgcolor="#dbeafe"><b>8.0</b></td></tr><tr><td>Manage staff</td></tr></table>>];
+"P2" [shape=plain label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="6" style="rounded" color="#2563eb" bgcolor="#eff6ff"><tr><td bgcolor="#dbeafe"><b>2.0</b></td></tr><tr><td>Manage inventory</td></tr></table>>];
+"P3" [shape=plain label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="6" style="rounded" color="#2563eb" bgcolor="#eff6ff"><tr><td bgcolor="#dbeafe"><b>3.0</b></td></tr><tr><td>Record purchases</td></tr></table>>];
+"P4" [shape=plain label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="6" style="rounded" color="#2563eb" bgcolor="#eff6ff"><tr><td bgcolor="#dbeafe"><b>4.0</b></td></tr><tr><td>Process sales<br/>and returns</td></tr></table>>];
+"P5" [shape=plain label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="6" style="rounded" color="#2563eb" bgcolor="#eff6ff"><tr><td bgcolor="#dbeafe"><b>5.0</b></td></tr><tr><td>Monitor expiry<br/>and stock</td></tr></table>>];
+"P6" [shape=plain label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="6" style="rounded" color="#2563eb" bgcolor="#eff6ff"><tr><td bgcolor="#dbeafe"><b>6.0</b></td></tr><tr><td>Shelf scan<br/>and OCR</td></tr></table>>];
+"P7" [shape=plain label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="6" style="rounded" color="#2563eb" bgcolor="#eff6ff"><tr><td bgcolor="#dbeafe"><b>7.0</b></td></tr><tr><td>Generate reports</td></tr></table>>];
+"D1" [shape=plain label=<<table border="1" sides="tbl" cellborder="0" cellspacing="0" cellpadding="7" color="#475569" bgcolor="#f8fafc"><tr><td border="1" sides="r" color="#475569"><b>D1</b></td><td align="left">Users and roles</td></tr></table>>];
+"D2" [shape=plain label=<<table border="1" sides="tbl" cellborder="0" cellspacing="0" cellpadding="7" color="#475569" bgcolor="#f8fafc"><tr><td border="1" sides="r" color="#475569"><b>D2</b></td><td align="left">Medicines and batches</td></tr></table>>];
+"D3" [shape=plain label=<<table border="1" sides="tbl" cellborder="0" cellspacing="0" cellpadding="7" color="#475569" bgcolor="#f8fafc"><tr><td border="1" sides="r" color="#475569"><b>D3</b></td><td align="left">Suppliers and purchases</td></tr></table>>];
+"D4" [shape=plain label=<<table border="1" sides="tbl" cellborder="0" cellspacing="0" cellpadding="7" color="#475569" bgcolor="#f8fafc"><tr><td border="1" sides="r" color="#475569"><b>D4</b></td><td align="left">Sales, returns, customers</td></tr></table>>];
+"D5" [shape=plain label=<<table border="1" sides="tbl" cellborder="0" cellspacing="0" cellpadding="7" color="#475569" bgcolor="#f8fafc"><tr><td border="1" sides="r" color="#475569"><b>D5</b></td><td align="left">Scans and photos</td></tr></table>>];
+{rank=same; Staff; Supplier; Customer; Staff -> Supplier -> Customer [style=invis]}
+{rank=same; P1; P8; P6; P2; P5; P3; P4; P7; P1->P8->P6->P2->P5->P3->P4->P7 [style=invis]}
+{rank=same; D1; D5; AI; D2; D3; D4; D1->D5->AI->D2->D3->D4 [style=invis]}
+"Staff" -> "P1" [label="email, password"];
+"Staff" -> "P1" [label="session" dir=back];
+"P1" -> "D1" [label="read role"];
+"Staff" -> "P8" [label="new account, role"];
+"P8" -> "D1" [label="profile"];
+"Staff" -> "P6" [label="shelf photo"];
+"P6" -> "D5" [label="scan result"];
+"P6" -> "AI" [label="photo"];
+"P6" -> "AI" [label="counts, dates" dir=back];
+"Staff" -> "P2" [label="medicine, batch details"];
+"P2" -> "D2" [label="records"];
+"Staff" -> "P5" [label="alerts" dir=back];
+"P5" -> "D2" [label="expiry, quantity" dir=back];
+"P5" -> "D2" [label="write off"];
+"Supplier" -> "P3" [label="invoice, stock"];
+"P3" -> "D3" [label="purchase"];
+"P3" -> "D2" [label="new batches"];
+"Customer" -> "P4" [label="bill items, prescription"];
+"Customer" -> "P4" [label="invoice, refund" dir=back];
+"P4" -> "D4" [label="sale, return"];
+"P4" -> "D2" [label="stock out / in"];
+"Staff" -> "P7" [label="PDF reports" dir=back];
+"P7" -> "D4" [label="sales data" dir=back];
+labelloc=b; label="D6 Activity log: processes 2.0, 3.0, 4.0, 5.0 and 8.0 also write one row to D6 for every change (not drawn, to keep the diagram readable).";
+}

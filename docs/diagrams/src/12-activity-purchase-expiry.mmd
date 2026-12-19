@@ -1,0 +1,22 @@
+flowchart TD
+    S((Start)) --> A[Supplier delivers stock]
+    A --> B[Open New purchase,<br/>choose supplier, invoice no]
+    B --> C[Add lines: medicine, batch no,<br/>MFG and expiry date, qty, prices]
+    C --> D{Expiry date<br/>already passed?}
+    D -- Yes --> E[Refuse line] --> C
+    D -- No --> F{Batch no exists<br/>for this medicine?}
+    F -- "Yes, same expiry" --> G[Add quantity to batch]
+    F -- "Yes, other expiry" --> E
+    F -- No --> H[Create new batch]
+    G --> I[Save purchase and items]
+    H --> I
+    I --> J[Daily: expiry view<br/>sorts batches by days left]
+    J --> K{Days left?}
+    K -- "0 or less" --> L[Expired: cannot be sold,<br/>shown in red]
+    K -- "1 to 30" --> M[Alert: within 30 days]
+    K -- "31 to 90" --> N[Alert: within 60 / 90 days]
+    K -- "over 90" --> O[OK]
+    L --> P[Inventory manager<br/>writes off batch] --> Z((End))
+    M --> Z
+    N --> Z
+    O --> Z

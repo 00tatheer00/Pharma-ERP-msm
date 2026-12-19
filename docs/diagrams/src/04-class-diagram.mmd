@@ -1,0 +1,131 @@
+classDiagram
+    direction LR
+    class Profile {
+        +UUID id
+        +String fullName
+        +Role role
+        +currentUserRole() Role
+    }
+    class Role {
+        <<enumeration>>
+        ADMIN
+        PHARMACIST
+        INVENTORY_MANAGER
+        CASHIER
+    }
+    class Category {
+        +long id
+        +String name
+    }
+    class Supplier {
+        +long id
+        +String name
+        +String phone
+        +String email
+        +String address
+    }
+    class Medicine {
+        +long id
+        +String name
+        +String genericName
+        +String strength
+        +String dosageForm
+        +String barcode
+        +int reorderLevel
+        +usableQuantity() int
+        +isLowStock() bool
+    }
+    class Batch {
+        +long id
+        +String batchNo
+        +Date mfgDate
+        +Date expiryDate
+        +int quantity
+        +Money purchasePrice
+        +Money salePrice
+        +daysLeft() int
+        +expiryStatus() ExpiryStatus
+        +writeOff()
+    }
+    class Purchase {
+        +long id
+        +String invoiceNo
+        +DateTime purchasedAt
+        +createPurchase(supplier, items) long
+    }
+    class PurchaseItem {
+        +int quantity
+        +Money unitCost
+    }
+    class Customer {
+        +long id
+        +String name
+        +String phone
+    }
+    class Sale {
+        +long id
+        +String invoiceNo
+        +Money discount
+        +DateTime soldAt
+        +createSale(items, customer, discount) long
+        +total() Money
+        +net() Money
+    }
+    class SaleItem {
+        +int quantity
+        +Money unitPrice
+    }
+    class SaleReturn {
+        +long id
+        +String reason
+        +Money refund
+        +DateTime returnedAt
+        +returnSale(sale, items, reason) long
+    }
+    class SaleReturnItem {
+        +int quantity
+        +Money amount
+    }
+    class Prescription {
+        +String doctorName
+        +String notes
+        +String imagePath
+    }
+    class ShelfScan {
+        +long id
+        +String imagePath
+        +String shelfLabel
+        +DateTime scannedAt
+    }
+    class ScanResult {
+        +int detectedCount
+        +int recordedCount
+        +float confidence
+        +Date ocrExpiryDate
+        +bool confirmed
+    }
+    class ActivityLog {
+        +String action
+        +JSON details
+        +DateTime createdAt
+    }
+    Profile --> Role
+    Category "0..1" o-- "*" Medicine
+    Medicine "1" *-- "*" Batch
+    Supplier "0..1" -- "*" Batch
+    Supplier "1" -- "*" Purchase
+    Purchase "1" *-- "1..*" PurchaseItem
+    PurchaseItem "*" --> "1" Batch
+    Customer "0..1" -- "*" Sale
+    Sale "1" *-- "1..*" SaleItem
+    SaleItem "*" --> "1" Batch
+    Sale "1" -- "*" SaleReturn
+    SaleReturn "1" *-- "1..*" SaleReturnItem
+    SaleReturnItem "*" --> "1" SaleItem
+    Sale "0..1" -- "*" Prescription
+    ShelfScan "1" *-- "*" ScanResult
+    ScanResult "*" --> "0..1" Medicine
+    Profile "1" -- "*" Sale : cashier
+    Profile "1" -- "*" Purchase : records
+    Profile "1" -- "*" ShelfScan : scans
+    Profile "1" -- "*" ActivityLog : performs

@@ -1,0 +1,20 @@
+flowchart TD
+    S((Start)) --> A[Open New sale - POS]
+    A --> B[Search medicine or scan barcode]
+    B --> C{Batch found and<br/>not expired?}
+    C -- No --> B
+    C -- Yes --> D[Add to bill, set quantity]
+    D --> E{More items?}
+    E -- Yes --> B
+    E -- No --> F[Enter customer, doctor<br/>and discount - optional]
+    F --> G{Discount more<br/>than subtotal?}
+    G -- Yes --> F
+    G -- No --> H[Complete sale]
+    H --> I{Enough stock in<br/>every batch?}
+    I -- No --> J[Show error,<br/>nothing is saved] --> D
+    I -- Yes --> K[Save sale and items,<br/>reduce batch stock,<br/>save prescription]
+    K --> L[Write activity log]
+    L --> M[Show invoice]
+    M --> N{Print?}
+    N -- Yes --> O[Print invoice] --> Z((End))
+    N -- No --> Z
