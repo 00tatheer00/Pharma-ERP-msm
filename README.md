@@ -110,7 +110,7 @@ cd web && npm run lint && npm run build
 | --- | --- | --- |
 | Login, roles, sign-out | `/login` | Everyone |
 | Dashboard (stock, low stock, expiry, 7-day sales chart, best sellers, quick actions) | `/dashboard` | Everyone |
-| Demo data (one click: 29 medicines, suppliers, purchases, sales) | `/dashboard` | Admin, while there are fewer than 5 medicines |
+| Demo data (one click: 29 medicines, suppliers, purchases, a week of sales; removable) | `/dashboard` | Admin |
 | Medicines and batches (add, edit, remove, search, low stock) | `/medicines` | Everyone sees; admin and inventory manager edit |
 | Categories, suppliers | `/categories`, `/suppliers` | Everyone sees; admin and inventory manager edit |
 | Purchases (stock in, batches created or topped up) | `/purchases` | Admin, inventory manager |

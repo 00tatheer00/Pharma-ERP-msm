@@ -89,7 +89,6 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
   ].filter((a) => a.show);
 
   const hasDemo = (demo.count ?? 0) > 0;
-  const fewMedicines = (medicines.count ?? 0) < 5;
 
   return (
     <>
@@ -112,7 +111,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
         </div>
       )}
 
-      {isAdmin && fewMedicines && !hasDemo && (
+      {isAdmin && !hasDemo && (
         <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-teal-50 p-5 ring-1 ring-teal-200">
           <div className="flex items-start gap-3">
             <Sparkles className="mt-0.5 h-6 w-6 shrink-0 text-cyan-600" />
