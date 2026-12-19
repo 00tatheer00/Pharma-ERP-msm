@@ -85,9 +85,9 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
   const topMax = Math.max(...topList.map(([, t]) => t.revenue), 1);
 
   const actions = [
-    { href: "/pos", label: "New sale", icon: ShoppingCart, tone: "from-teal-500 to-teal-600", show: hasRole(profile, CAN.sell) },
+    { href: "/pos", label: "New sale", icon: ShoppingCart, tone: "from-blue-500 to-blue-600", show: hasRole(profile, CAN.sell) },
     { href: "/medicines/new", label: "Add medicine", icon: Pill, tone: "from-sky-500 to-blue-600", show: hasRole(profile, CAN.editInventory) },
-    { href: "/purchases/new", label: "Record purchase", icon: PackagePlus, tone: "from-emerald-500 to-teal-600", show: hasRole(profile, CAN.editInventory) },
+    { href: "/purchases/new", label: "Record purchase", icon: PackagePlus, tone: "from-emerald-500 to-emerald-700", show: hasRole(profile, CAN.editInventory) },
     { href: "/scan", label: "Shelf scan", icon: ScanLine, tone: "from-amber-400 to-orange-500", show: hasRole(profile, CAN.scan) },
     { href: "/sales", label: "Sales history", icon: Receipt, tone: "from-indigo-500 to-indigo-600", show: true },
   ].filter((a) => a.show);
@@ -102,9 +102,9 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
       <Notice msg={msg} error={error} />
 
       {!isAdmin && admins === 0 && (
-        <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-teal-50 p-5 ring-1 ring-teal-200">
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-blue-50 p-5 ring-1 ring-blue-200">
           <div className="flex items-start gap-3">
-            <ShieldCheck className="mt-0.5 h-6 w-6 shrink-0 text-teal-600" />
+            <ShieldCheck className="mt-0.5 h-6 w-6 shrink-0 text-blue-600" />
             <div>
               <p className="font-bold text-slate-800">This system has no admin yet</p>
               <p className="text-sm text-slate-600">
@@ -146,9 +146,9 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
       )}
 
       {isAdmin && !hasDemo && (
-        <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-teal-50 p-5 ring-1 ring-teal-200">
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-blue-50 p-5 ring-1 ring-blue-200">
           <div className="flex items-start gap-3">
-            <Sparkles className="mt-0.5 h-6 w-6 shrink-0 text-cyan-600" />
+            <Sparkles className="mt-0.5 h-6 w-6 shrink-0 text-blue-600" />
             <div>
               <p className="font-bold text-slate-800">Try the system with sample data</p>
               <p className="text-sm text-slate-600">
@@ -177,12 +177,12 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
           <Link
             key={href}
             href={href}
-            className="group flex items-center gap-3 rounded-2xl bg-white/90 p-3 shadow-sm ring-1 ring-teal-100 transition duration-200 hover:-translate-y-1 hover:shadow-lg hover:shadow-teal-200/70 hover:ring-teal-300"
+            className="group flex items-center gap-3 rounded-2xl bg-white/90 p-3 shadow-sm ring-1 ring-blue-100 transition duration-200 hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-200/70 hover:ring-blue-300"
           >
             <span className={`rounded-xl bg-gradient-to-br p-2.5 text-white shadow-md transition duration-200 group-hover:rotate-6 group-hover:scale-110 ${tone}`}>
               <Icon className="h-5 w-5" />
             </span>
-            <span className="text-sm font-semibold text-slate-700 group-hover:text-teal-700">{label}</span>
+            <span className="text-sm font-semibold text-slate-700 group-hover:text-blue-700">{label}</span>
           </Link>
         ))}
       </div>
@@ -192,7 +192,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
           className="lg:col-span-3"
           title={
             <span className="flex flex-wrap items-baseline justify-between gap-2">
-              <span className="flex items-center gap-2"><TrendingUp className="h-4 w-4 text-cyan-600" /> Sales, last 7 days</span>
+              <span className="flex items-center gap-2"><TrendingUp className="h-4 w-4 text-blue-600" /> Sales, last 7 days</span>
               <span className="text-sm font-semibold text-slate-500">Total {money(weekTotal)}</span>
             </span>
           }
@@ -202,14 +202,14 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
               const v = byDay.get(d)!;
               const h = v.total > 0 ? Math.max((v.total / max) * 100, 3) : 0;
               return (
-                <div key={d} className="group relative flex h-full flex-1 cursor-default flex-col justify-end rounded-t-lg transition hover:bg-teal-50/70">
+                <div key={d} className="group relative flex h-full flex-1 cursor-default flex-col justify-end rounded-t-lg transition hover:bg-blue-50/70">
                   <div className="pointer-events-none absolute left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-lg bg-slate-900 px-2.5 py-1.5 text-xs text-white opacity-0 shadow-lg transition group-hover:opacity-100" style={{ bottom: `calc(${h}% + 8px)` }}>
                     <p className="font-semibold">{money(v.total)}</p>
                     <p className="text-white/70">{v.bills} bill{v.bills === 1 ? "" : "s"} · {day(d)}</p>
                   </div>
                   <div
                     className={`mx-auto w-full max-w-12 rounded-t transition duration-200 group-hover:brightness-110 ${
-                      d === today ? "bg-teal-800" : "bg-teal-500 group-hover:bg-teal-600"
+                      d === today ? "bg-blue-800" : "bg-blue-500 group-hover:bg-blue-600"
                     }`}
                     style={{ height: `${h}%` }}
                   />
@@ -219,7 +219,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
           </div>
           <div className="mt-2 flex gap-2 sm:gap-4" aria-hidden>
             {days.map((d) => (
-              <p key={d} className={`flex-1 text-center text-xs ${d === today ? "font-bold text-teal-800" : "text-slate-500"}`}>
+              <p key={d} className={`flex-1 text-center text-xs ${d === today ? "font-bold text-blue-800" : "text-slate-500"}`}>
                 {d === today ? "Today" : new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { weekday: "short", timeZone: "UTC" })}
               </p>
             ))}
@@ -242,13 +242,13 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
           {topList.length > 0 ? (
             <ul className="space-y-3">
               {topList.map(([name, t]) => (
-                <li key={name} className="group rounded-lg p-1 transition hover:bg-teal-50">
+                <li key={name} className="group rounded-lg p-1 transition hover:bg-blue-50">
                   <div className="mb-1 flex justify-between gap-2 text-sm">
-                    <span className="truncate font-medium text-slate-700 group-hover:text-teal-700">{name}</span>
+                    <span className="truncate font-medium text-slate-700 group-hover:text-blue-700">{name}</span>
                     <span className="shrink-0 font-semibold text-slate-800">{money(t.revenue)}</span>
                   </div>
-                  <div className="h-2 rounded-full bg-teal-100">
-                    <div className="h-2 rounded-full bg-teal-500 transition-all group-hover:bg-teal-600" style={{ width: `${(t.revenue / topMax) * 100}%` }} />
+                  <div className="h-2 rounded-full bg-blue-100">
+                    <div className="h-2 rounded-full bg-blue-500 transition-all group-hover:bg-blue-600" style={{ width: `${(t.revenue / topMax) * 100}%` }} />
                   </div>
                   <p className="mt-0.5 text-xs text-slate-500">{t.qty} units sold</p>
                 </li>
@@ -302,7 +302,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
                 <li key={m.medicine_id}>
                   <Link
                     href={`/medicines/${m.medicine_id}`}
-                    className="flex items-center justify-between gap-2 rounded-lg px-2 py-2.5 text-sm transition hover:bg-teal-50"
+                    className="flex items-center justify-between gap-2 rounded-lg px-2 py-2.5 text-sm transition hover:bg-blue-50"
                   >
                     <span className="font-medium text-slate-700">{m.name} {m.strength}</span>
                     <span className="flex items-center gap-2">

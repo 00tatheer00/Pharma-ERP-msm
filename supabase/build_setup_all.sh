@@ -24,8 +24,9 @@ HEAD
 -- AFTER RUNNING THIS FILE: sign in to the app with the first user you
 -- create in Authentication > Users, then make them admin:
 --
---    update public.profiles set role = 'admin', full_name = 'Your Name'
---    where id = (select id from auth.users where email = 'you@example.com');
+--    insert into public.profiles (id, full_name, role)
+--    select id, 'Your Name', 'admin' from auth.users where email = 'you@example.com'
+--    on conflict (id) do update set role = 'admin';
 -- =====================================================================
 TAIL
 } > setup_all.sql

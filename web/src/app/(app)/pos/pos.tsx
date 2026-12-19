@@ -105,7 +105,7 @@ export function Pos({ batches }: { batches: SellableBatch[] }) {
                   <button
                     type="button"
                     onClick={() => add(b)}
-                    className="flex w-full justify-between px-3 py-2 text-left text-sm transition hover:bg-teal-50 hover:text-teal-700"
+                    className="flex w-full justify-between px-3 py-2 text-left text-sm transition hover:bg-blue-50 hover:text-blue-700"
                   >
                     <span>
                       <span className="font-medium">{b.medicine}</span>
@@ -122,10 +122,10 @@ export function Pos({ batches }: { batches: SellableBatch[] }) {
           The batch that expires first is listed first. Expired batches are never shown here.
         </p>
 
-        <div className="overflow-x-auto rounded-2xl bg-white/90 p-3 shadow-sm ring-1 ring-teal-100">
-        <table className="w-full text-sm [&_tbody_tr]:transition-colors [&_tbody_tr:hover]:bg-teal-50/70">
+        <div className="overflow-x-auto rounded-2xl bg-white/90 p-3 shadow-sm ring-1 ring-blue-100">
+        <table className="w-full text-sm [&_tbody_tr]:transition-colors [&_tbody_tr:hover]:bg-blue-50/70">
           <thead>
-            <tr className="bg-teal-50/80 text-left text-xs font-bold uppercase tracking-wide text-teal-900">
+            <tr className="bg-blue-50/80 text-left text-xs font-bold uppercase tracking-wide text-blue-900">
               <th className="px-2 py-2.5">Medicine</th>
               <th className="px-2 py-2.5">Batch</th>
               <th className="px-2 py-2.5">Price</th>

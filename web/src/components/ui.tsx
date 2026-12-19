@@ -4,18 +4,18 @@ import type { ReactNode } from "react";
 // smooth hover lifts. Change colours here and every page follows.
 
 export const inputClass =
-  "w-full rounded-xl border border-teal-200 bg-white/90 px-3 py-2 text-sm shadow-sm outline-none transition duration-150 placeholder:text-slate-400 hover:border-teal-400 focus:border-teal-500 focus:ring-4 focus:ring-teal-500/15";
+  "w-full rounded-xl border border-blue-200 bg-white/90 px-3 py-2 text-sm shadow-sm outline-none transition duration-150 placeholder:text-slate-400 hover:border-blue-400 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/15";
 export const labelClass = "mb-1 block text-sm font-semibold text-slate-700";
 export const buttonClass =
-  "inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-600 to-cyan-600 px-4 py-2 text-sm font-semibold text-white shadow-md shadow-teal-500/25 transition duration-150 hover:-translate-y-0.5 hover:from-teal-500 hover:to-cyan-500 hover:shadow-lg hover:shadow-cyan-500/35 active:translate-y-0 disabled:pointer-events-none disabled:from-teal-300 disabled:to-cyan-300 disabled:shadow-none";
+  "inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-blue-700 px-4 py-2 text-sm font-semibold text-white shadow-md shadow-blue-500/25 transition duration-150 hover:-translate-y-0.5 hover:from-blue-500 hover:to-blue-600 hover:shadow-lg hover:shadow-blue-500/35 active:translate-y-0 disabled:pointer-events-none disabled:from-blue-300 disabled:to-blue-300 disabled:shadow-none";
 export const secondaryButtonClass =
-  "inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-teal-200 bg-white px-4 py-2 text-sm font-semibold text-teal-700 shadow-sm transition duration-150 hover:-translate-y-0.5 hover:border-teal-400 hover:bg-teal-50 hover:shadow-md active:translate-y-0";
+  "inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-blue-200 bg-white px-4 py-2 text-sm font-semibold text-blue-700 shadow-sm transition duration-150 hover:-translate-y-0.5 hover:border-blue-400 hover:bg-blue-50 hover:shadow-md active:translate-y-0";
 export const dangerButtonClass =
   "inline-flex cursor-pointer items-center justify-center rounded-lg px-2 py-1 text-sm font-semibold text-rose-600 transition duration-150 hover:bg-rose-50 hover:text-rose-700";
-export const linkClass = "font-semibold text-teal-700 transition hover:text-teal-900 hover:underline";
-export const tableClass = "w-full text-left text-sm [&_tbody_tr]:transition-colors [&_tbody_tr:hover]:bg-teal-50/70";
+export const linkClass = "font-semibold text-blue-700 transition hover:text-blue-900 hover:underline";
+export const tableClass = "w-full text-left text-sm [&_tbody_tr]:transition-colors [&_tbody_tr:hover]:bg-blue-50/70";
 export const thClass =
-  "border-b border-teal-100 bg-teal-50/80 px-3 py-2.5 text-xs font-bold uppercase tracking-wide text-teal-900 first:rounded-tl-xl last:rounded-tr-xl";
+  "border-b border-blue-100 bg-blue-50/80 px-3 py-2.5 text-xs font-bold uppercase tracking-wide text-blue-900 first:rounded-tl-xl last:rounded-tr-xl";
 export const tdClass = "border-b border-slate-100 px-3 py-2.5";
 
 export function PageHeader({
@@ -43,7 +43,7 @@ export function PageHeader({
 export function Card({ title, children, className = "" }: { title?: ReactNode; children: ReactNode; className?: string }) {
   return (
     <section
-      className={`overflow-x-auto rounded-2xl border border-white bg-white/90 p-5 shadow-sm shadow-teal-200/50 ring-1 ring-teal-100 backdrop-blur transition duration-200 hover:shadow-lg hover:shadow-teal-200/60 ${className}`}
+      className={`overflow-x-auto rounded-2xl border border-white bg-white/90 p-5 shadow-sm shadow-blue-200/50 ring-1 ring-blue-100 backdrop-blur transition duration-200 hover:shadow-lg hover:shadow-blue-200/60 ${className}`}
     >
       {title && <h2 className="mb-4 text-base font-bold text-slate-800">{title}</h2>}
       {children}
@@ -90,11 +90,11 @@ export function Empty({ children }: { children: ReactNode }) {
 }
 
 const STAT_TONES = {
-  gray: "from-teal-600 to-teal-700 shadow-teal-600/30",
+  gray: "from-slate-700 to-slate-900 shadow-slate-700/30",
   blue: "from-sky-500 to-blue-600 shadow-sky-500/30",
   red: "from-rose-500 to-red-600 shadow-rose-500/30",
   orange: "from-amber-400 to-orange-500 shadow-orange-500/30",
-  green: "from-emerald-500 to-teal-600 shadow-emerald-500/30",
+  green: "from-emerald-500 to-emerald-700 shadow-emerald-500/30",
   indigo: "from-indigo-500 to-indigo-600 shadow-indigo-500/30",
 };
 
@@ -134,7 +134,7 @@ export function expiryColor(status: string): keyof typeof BADGE_COLORS {
 export function pillClass(active: boolean) {
   return `rounded-full border px-3.5 py-1.5 text-sm font-semibold transition duration-150 ${
     active
-      ? "border-transparent bg-gradient-to-r from-teal-600 to-cyan-600 text-white shadow-md shadow-cyan-500/30"
-      : "border-teal-200 bg-white text-slate-700 hover:-translate-y-0.5 hover:border-teal-400 hover:bg-teal-50 hover:text-teal-700"
+      ? "border-transparent bg-gradient-to-r from-blue-600 to-blue-700 text-white shadow-md shadow-blue-500/30"
+      : "border-blue-200 bg-white text-slate-700 hover:-translate-y-0.5 hover:border-blue-400 hover:bg-blue-50 hover:text-blue-700"
   }`;
 }

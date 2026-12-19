@@ -25,7 +25,10 @@ export async function becomeFirstAdmin() {
   if (!admin) fail("/dashboard", "SUPABASE_SERVICE_ROLE_KEY is not set in Vercel, so the role cannot be changed here.");
   const admins = await countAdmins();
   if (admins !== 0) fail("/dashboard", "An admin already exists. Ask the admin to change your role in Users and roles.");
-  const { error } = await admin.from("profiles").update({ role: "admin" }).eq("id", me.id);
+  // Upsert: accounts made before the database setup have no profile row yet.
+  const { error } = await admin
+    .from("profiles")
+    .upsert({ id: me.id, full_name: me.full_name.includes("@") ? "" : me.full_name, role: "admin" }, { onConflict: "id" });
   if (error) fail("/dashboard", error.message);
   await logActivity("user.first_admin", { id: me.id });
   revalidatePath("/", "layout");

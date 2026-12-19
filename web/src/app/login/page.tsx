@@ -19,9 +19,9 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
 
   return (
     <main className="grid flex-1 lg:grid-cols-2">
-      <section className="relative hidden overflow-hidden bg-gradient-to-br from-slate-900 via-teal-900 to-teal-700 p-12 text-white lg:flex lg:flex-col lg:justify-between">
+      <section className="relative hidden overflow-hidden bg-gradient-to-br from-slate-900 via-blue-900 to-blue-700 p-12 text-white lg:flex lg:flex-col lg:justify-between">
         <div className="absolute -left-20 -top-20 h-72 w-72 rounded-full bg-white/10 blur-2xl" />
-        <div className="absolute -bottom-24 -right-10 h-96 w-96 rounded-full bg-teal-300/20 blur-3xl" />
+        <div className="absolute -bottom-24 -right-10 h-96 w-96 rounded-full bg-blue-300/20 blur-3xl" />
         <div className="relative flex items-center gap-3">
           <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/20 ring-1 ring-white/30">
             <Pill className="h-6 w-6" />
@@ -37,7 +37,7 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
                 key={text}
                 className="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3 ring-1 ring-white/20 backdrop-blur transition hover:translate-x-1 hover:bg-white/20"
               >
-                <Icon className="h-5 w-5 text-teal-200" />
+                <Icon className="h-5 w-5 text-blue-200" />
                 {text}
               </li>
             ))}
@@ -49,7 +49,7 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
       <section className="flex items-center justify-center px-4 py-16">
         <div className="w-full max-w-sm">
           <div className="mb-6 text-center">
-            <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-teal-600 to-cyan-600 text-white shadow-lg shadow-cyan-500/30 lg:hidden">
+            <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-600 to-blue-700 text-white shadow-lg shadow-blue-500/30 lg:hidden">
               <Pill className="h-7 w-7" />
             </div>
             <h2 className="text-3xl font-bold text-slate-900">
@@ -61,7 +61,7 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
           {!hasKeys && <Notice error={"Supabase keys are missing. See the setup page."} />}
           <form
             action={signIn}
-            className="space-y-4 rounded-2xl bg-white/90 p-6 shadow-xl shadow-teal-200/60 ring-1 ring-teal-100 backdrop-blur"
+            className="space-y-4 rounded-2xl bg-white/90 p-6 shadow-xl shadow-blue-200/60 ring-1 ring-blue-100 backdrop-blur"
           >
             <div>
               <label className={labelClass} htmlFor="email">Email</label>
@@ -75,7 +75,7 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
           </form>
           <p className="mt-4 text-center text-xs text-slate-500">
             New staff accounts are created by the admin.{" "}
-            <Link href="/setup" className="font-semibold text-teal-700 hover:text-teal-900 hover:underline">
+            <Link href="/setup" className="font-semibold text-blue-700 hover:text-blue-900 hover:underline">
               Setup status
             </Link>
           </p>

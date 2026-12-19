@@ -39,7 +39,7 @@ You need Node.js 20+, Python 3.10+ and Git.
 1. Open your Supabase project, then **SQL Editor**.
 2. Paste the whole of `supabase/setup_all.sql` and run it (all migrations in one file, for a new project).
    Already set up earlier? Run only the migrations you have not run yet, in order
-   (`0004_review_fixes.sql`, then `0005_returns_and_demo_tools.sql`). The app's `/setup` page shows if 0005 is missing.
+   (`0004_review_fixes.sql`, then `0005_returns_and_demo_tools.sql`, then `0006_missing_profiles.sql`, which gives accounts made before the setup a profile). The app's `/setup` page shows if 0005 is missing.
    After changing a migration, rebuild the one-file version with `supabase/build_setup_all.sh`.
 3. In **Authentication > Users**, add a user (email and password).
 4. In **SQL Editor**, make that user the admin:

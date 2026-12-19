@@ -26,7 +26,7 @@ export default async function UsersPage({ searchParams }: PageProps<"/users">) {
 
       {admin ? (
         <div className="mb-6 grid gap-6 lg:grid-cols-2">
-          <Card title={<span className="flex items-center gap-2"><UserPlus className="h-4 w-4 text-cyan-600" /> Add staff member</span>}>
+          <Card title={<span className="flex items-center gap-2"><UserPlus className="h-4 w-4 text-blue-600" /> Add staff member</span>}>
             <form action={createStaff} className="grid gap-3 sm:grid-cols-2">
               <div className="sm:col-span-2">
                 <label className={labelClass} htmlFor="new-name">Full name</label>
@@ -51,7 +51,7 @@ export default async function UsersPage({ searchParams }: PageProps<"/users">) {
               </div>
             </form>
           </Card>
-          <Card title={<span className="flex items-center gap-2"><KeyRound className="h-4 w-4 text-cyan-600" /> Reset a password</span>}>
+          <Card title={<span className="flex items-center gap-2"><KeyRound className="h-4 w-4 text-blue-600" /> Reset a password</span>}>
             <form action={resetPassword} className="grid gap-3">
               <div>
                 <label className={labelClass} htmlFor="reset-id">Staff member</label>

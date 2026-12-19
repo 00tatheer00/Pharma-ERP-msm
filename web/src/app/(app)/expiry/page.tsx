@@ -74,7 +74,7 @@ export default async function ExpiryPage({ searchParams }: PageProps<"/expiry">)
               {rows.map((b) => (
                 <tr key={b.batch_id}>
                   <td className={tdClass}>
-                    <Link href={`/medicines/${b.medicine_id}`} className="font-semibold text-teal-700 transition hover:text-teal-900 hover:underline">
+                    <Link href={`/medicines/${b.medicine_id}`} className="font-semibold text-blue-700 transition hover:text-blue-900 hover:underline">
                       {b.medicine_name} {b.strength}
                     </Link>
                   </td>

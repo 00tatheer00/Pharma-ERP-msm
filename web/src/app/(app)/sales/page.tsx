@@ -47,7 +47,7 @@ export default async function SalesPage({ searchParams }: PageProps<"/sales">) {
               {sales.map((s) => (
                 <tr key={s.sale_id}>
                   <td className={tdClass}>
-                    <Link href={`/sales/${s.sale_id}`} className="font-semibold text-teal-700 transition hover:text-teal-900 hover:underline">{s.invoice_no}</Link>
+                    <Link href={`/sales/${s.sale_id}`} className="font-semibold text-blue-700 transition hover:text-blue-900 hover:underline">{s.invoice_no}</Link>
                   </td>
                   <td className={tdClass}>{dateTime(s.sold_at)}</td>
                   <td className={tdClass}>{s.customer_name ?? "Walk-in"}</td>
