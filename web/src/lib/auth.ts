@@ -31,7 +31,9 @@ export const getProfile = cache(async (): Promise<Profile | null> => {
   if (data) return data as Profile;
   // No profile: treated as Cashier, with the reason shown on every page.
   const problem = error
-    ? `The app cannot read the profiles table (${error.message}). The database tables are probably not set up in this project.`
+    ? /permission denied/i.test(error.message)
+      ? `The app is not allowed to read the tables (${error.message}). Run supabase/migrations/0007_grants.sql in this project.`
+      : `The app cannot read the profiles table (${error.message}). The database tables are probably not set up in this project.`
     : `The account ${user.email} has no row in the profiles table.`;
   return { id: user.id, full_name: user.email, role: "cashier", problem };
 });
