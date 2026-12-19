@@ -70,7 +70,8 @@ export async function scanShelf(form: FormData): Promise<ShelfResult> {
 
   // Keep the photo in Supabase Storage and the result in the database.
   const path = `shelf/${Date.now()}-${(file.name || "photo.jpg").replace(/[^\w.-]/g, "_")}`;
-  await supabase.storage.from("scans").upload(path, file, { contentType: file.type || "image/jpeg" });
+  const upload = await supabase.storage.from("scans").upload(path, file, { contentType: file.type || "image/jpeg" });
+  if (upload.error) return { error: `Could not save the photo: ${upload.error.message}`, rows };
   const { data: scan, error } = await supabase
     .from("shelf_scans")
     .insert({ image_path: path, shelf_label: shelfLabel, scanned_by: profile.id })

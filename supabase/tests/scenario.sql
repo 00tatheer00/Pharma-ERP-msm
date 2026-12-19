@@ -33,6 +33,11 @@ select doctor_name, notes from public.prescriptions;
 delete from public.sales;                                  -- cashier may not delete bills: 0 rows
 update public.sale_items set quantity = 1;                 -- nor edit them: 0 rows
 select count(*) as sales_still_there from public.sales;
+select public.create_sale('[{"batch_id":1,"quantity":1}]', null, null, 9999);  -- discount above the bill: should fail
+update public.prescriptions set doctor_name = 'Changed';    -- cashier may not edit prescriptions: 0 rows
+delete from public.prescriptions;                          -- nor delete them: 0 rows
+delete from public.customers;                              -- nor customers: 0 rows
+select count(*) as prescriptions_still_there from public.prescriptions;
 select count(*) as logs_visible_to_cashier from public.activity_logs;
 select set_config('request.jwt.claim.sub','11111111-1111-1111-1111-111111111111',false);
 select action from public.activity_logs order by id;

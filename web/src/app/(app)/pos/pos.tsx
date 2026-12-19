@@ -66,6 +66,10 @@ export function Pos({ batches }: { batches: SellableBatch[] }) {
       setError(`Only ${over.batch.quantity} left of ${over.batch.medicine} (batch ${over.batch.batch_no}).`);
       return;
     }
+    if (discount > subtotal) {
+      setError("Discount cannot be more than the bill.");
+      return;
+    }
     startTransition(async () => {
       const result = await createSale({
         items: lines.map((l) => ({ batch_id: l.batch.batch_id, quantity: l.quantity })),
