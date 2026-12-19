@@ -10,7 +10,7 @@ const NAV: (NavItem & { roles?: Role[] })[] = [
   { href: "/sales", label: "Sales history", icon: "sales" },
   { href: "/medicines", label: "Medicines and stock", icon: "medicines" },
   { href: "/expiry", label: "Expiry alerts", icon: "expiry" },
-  { href: "/scan", label: "Shelf scan (AI)", icon: "scan", roles: CAN.scan },
+  { href: "/scan", label: "Shelf scan", icon: "scan", roles: CAN.scan },
   { href: "/purchases", label: "Purchases", icon: "purchases", roles: CAN.editInventory },
   { href: "/suppliers", label: "Suppliers", icon: "suppliers" },
   { href: "/categories", label: "Categories", icon: "categories" },
@@ -30,9 +30,9 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   const initials = (profile.full_name || "S").split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
 
   const footer = (
-    <div className="rounded-xl bg-white/5 p-3 ring-1 ring-white/10">
+    <div className="rounded-lg bg-white/5 p-3 ring-1 ring-white/10">
       <div className="flex items-center gap-3">
-        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-blue-300 to-blue-300 text-sm font-bold text-slate-900">
+        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-blue-100 text-sm font-bold text-blue-800">
           {initials}
         </div>
         <div className="min-w-0">
@@ -55,7 +55,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   return (
     <AppShell items={items} footer={footer}>
       {profile.problem && (
-        <div role="alert" className="mb-6 rounded-2xl bg-red-50 p-5 text-sm text-red-900 ring-1 ring-red-200">
+        <div role="alert" className="mb-6 rounded-xl bg-red-50 p-5 text-sm text-red-900 ring-1 ring-red-200">
           <p className="font-bold">Database problem: you are shown as Cashier because your profile could not be loaded.</p>
           <p className="mt-1">{profile.problem}</p>
           <p className="mt-2">

@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 
 const title = "Smart Pharmacy Management System";
 const description =
-  "Pharmacy stock, point of sale, expiry alerts, reports and AI shelf scanning in one place.";
+  "Pharmacy stock, point of sale, purchases, expiry alerts and reports in one place.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(

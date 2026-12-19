@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AlertTriangle, ShieldCheck, Trash2, Boxes, CalendarClock, PackagePlus, Pill, Receipt, ScanLine, ShoppingCart, Sparkles, TrendingUp, Wallet } from "lucide-react";
+import { AlertTriangle, ShieldCheck, Trash2, Boxes, CalendarClock, PackagePlus, Pill, Receipt, ScanLine, ShoppingCart, Database, TrendingUp, Wallet } from "lucide-react";
 import { hasRole, requireProfile } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
 import { money, day, pkDayStart, pkToday } from "@/lib/format";
@@ -85,11 +85,11 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
   const topMax = Math.max(...topList.map(([, t]) => t.revenue), 1);
 
   const actions = [
-    { href: "/pos", label: "New sale", icon: ShoppingCart, tone: "from-blue-500 to-blue-600", show: hasRole(profile, CAN.sell) },
-    { href: "/medicines/new", label: "Add medicine", icon: Pill, tone: "from-sky-500 to-blue-600", show: hasRole(profile, CAN.editInventory) },
-    { href: "/purchases/new", label: "Record purchase", icon: PackagePlus, tone: "from-emerald-500 to-emerald-700", show: hasRole(profile, CAN.editInventory) },
-    { href: "/scan", label: "Shelf scan", icon: ScanLine, tone: "from-amber-400 to-orange-500", show: hasRole(profile, CAN.scan) },
-    { href: "/sales", label: "Sales history", icon: Receipt, tone: "from-indigo-500 to-indigo-600", show: true },
+    { href: "/pos", label: "New sale", icon: ShoppingCart, tone: "bg-blue-50 text-blue-700", show: hasRole(profile, CAN.sell) },
+    { href: "/medicines/new", label: "Add medicine", icon: Pill, tone: "bg-sky-50 text-sky-700", show: hasRole(profile, CAN.editInventory) },
+    { href: "/purchases/new", label: "Record purchase", icon: PackagePlus, tone: "bg-emerald-50 text-emerald-700", show: hasRole(profile, CAN.editInventory) },
+    { href: "/scan", label: "Shelf scan", icon: ScanLine, tone: "bg-amber-50 text-amber-700", show: hasRole(profile, CAN.scan) },
+    { href: "/sales", label: "Sales history", icon: Receipt, tone: "bg-slate-100 text-slate-700", show: true },
   ].filter((a) => a.show);
 
   const hasDemo = (demo.count ?? 0) > 0;
@@ -98,11 +98,11 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
 
   return (
     <>
-      <PageHeader title={`Welcome, ${profile.full_name || "staff"} 👋`} subtitle={`Today at a glance · ${day(today)}`} />
+      <PageHeader title="Dashboard" subtitle={`${profile.full_name || "Staff"} · ${day(today)}`} />
       <Notice msg={msg} error={error} />
 
       {!isAdmin && !profile.problem && admins === 0 && (
-        <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-blue-50 p-5 ring-1 ring-blue-200">
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-xl border border-blue-200 bg-blue-50 p-4">
           <div className="flex items-start gap-3">
             <ShieldCheck className="mt-0.5 h-6 w-6 shrink-0 text-blue-600" />
             <div>
@@ -121,7 +121,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
       )}
 
       {!isAdmin && !profile.problem && admins !== 0 && (
-        <p className="mb-6 rounded-2xl bg-white/80 px-5 py-3 text-sm text-slate-600 ring-1 ring-slate-200">
+        <p className="mb-6 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-600">
           You are signed in as <b>{profile.role.replace("_", " ")}</b>. Demo data and staff settings are for admins:{" "}
           {admins === null
             ? "ask an admin to change your role in Users and roles (or set it in Supabase, SQL Editor)."
@@ -130,9 +130,9 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
       )}
 
       {isAdmin && hasDemo && (
-        <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-white/80 px-5 py-3 text-sm ring-1 ring-amber-200">
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm">
           <p className="flex items-center gap-2 text-slate-700">
-            <Sparkles className="h-4 w-4 text-amber-500" /> Demo data is loaded. Remove it before using the system for real.
+            <Database className="h-4 w-4 text-amber-600" /> Demo data is loaded. Remove it before using the system for real.
           </p>
           <form action={removeDemoData}>
             <ConfirmButton
@@ -146,11 +146,11 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
       )}
 
       {isAdmin && !hasDemo && (
-        <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-blue-50 p-5 ring-1 ring-blue-200">
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-xl border border-blue-200 bg-blue-50 p-4">
           <div className="flex items-start gap-3">
-            <Sparkles className="mt-0.5 h-6 w-6 shrink-0 text-blue-600" />
+            <Database className="mt-0.5 h-5 w-5 shrink-0 text-blue-700" />
             <div>
-              <p className="font-bold text-slate-800">Try the system with sample data</p>
+              <p className="font-semibold text-slate-800">Sample data</p>
               <p className="text-sm text-slate-600">
                 Adds 29 medicines, 9 categories, 5 suppliers, purchases with expiry alerts and low stock, and a week of sales. You can remove it all later with one click.
               </p>
@@ -158,7 +158,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
           </div>
           <form action={loadDemoData}>
             <SubmitButton className={buttonClass}>
-              <Sparkles className="h-4 w-4" /> Load demo data
+              Load demo data
             </SubmitButton>
           </form>
         </div>
@@ -177,9 +177,9 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
           <Link
             key={href}
             href={href}
-            className="group flex items-center gap-3 rounded-2xl bg-white/90 p-3 shadow-sm ring-1 ring-blue-100 transition duration-200 hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-200/70 hover:ring-blue-300"
+            className="group flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-3 shadow-sm transition-colors hover:border-blue-300 hover:bg-blue-50/50"
           >
-            <span className={`rounded-xl bg-gradient-to-br p-2.5 text-white shadow-md transition duration-200 group-hover:rotate-6 group-hover:scale-110 ${tone}`}>
+            <span className={`rounded-lg p-2 ${tone}`}>
               <Icon className="h-5 w-5" />
             </span>
             <span className="text-sm font-semibold text-slate-700 group-hover:text-blue-700">{label}</span>

@@ -54,14 +54,14 @@ export function AppShell({ items, footer, children }: { items: NavItem[]; footer
             key={item.href}
             href={item.href}
             onClick={() => setOpen(false)}
-            className={`group flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium transition duration-150 ${
+            className={`group flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors duration-150 ${
               active
-                ? "bg-blue-600 text-white shadow-lg shadow-blue-900/40"
-                : "text-white/85 hover:translate-x-1 hover:bg-white/15 hover:text-white"
+                ? "bg-blue-600 text-white"
+                : "text-slate-300 hover:bg-white/10 hover:text-white"
             }`}
           >
             <Icon
-              className={`h-4 w-4 shrink-0 transition duration-150 group-hover:scale-110 ${active ? "text-white" : "text-blue-300"}`}
+              className={`h-4 w-4 shrink-0 ${active ? "text-white" : "text-slate-400 group-hover:text-white"}`}
             />
             {item.label}
           </Link>
@@ -72,7 +72,7 @@ export function AppShell({ items, footer, children }: { items: NavItem[]; footer
 
   const brand = (
     <div className="mb-6 flex items-center gap-3 px-2">
-      <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-500 shadow-inner ring-1 ring-blue-300/40">
+      <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-600">
         <Pill className="h-5 w-5 text-white" />
       </div>
       <div>
@@ -83,7 +83,7 @@ export function AppShell({ items, footer, children }: { items: NavItem[]; footer
   );
 
   const asideClass =
-    "flex flex-col overflow-y-auto bg-gradient-to-b from-slate-900 via-slate-900 to-blue-950 p-4 text-white";
+    "no-scrollbar flex flex-col overflow-y-auto bg-slate-900 p-4 text-white";
 
   return (
     <div className="flex min-h-screen flex-1">
@@ -95,7 +95,7 @@ export function AppShell({ items, footer, children }: { items: NavItem[]; footer
       </aside>
 
       {/* Phone: top bar and slide-out menu */}
-      <div className="no-print fixed inset-x-0 top-0 z-30 flex items-center justify-between bg-gradient-to-r from-slate-900 to-blue-900 px-4 py-3 text-white shadow-lg md:hidden">
+      <div className="no-print fixed inset-x-0 top-0 z-30 flex items-center justify-between bg-slate-900 px-4 py-3 text-white shadow md:hidden">
         <span className="flex items-center gap-2 font-extrabold">
           <Pill className="h-5 w-5" /> Smart Pharmacy
         </span>
@@ -113,7 +113,7 @@ export function AppShell({ items, footer, children }: { items: NavItem[]; footer
           <button
             type="button"
             aria-label="Close menu"
-            className="absolute inset-0 bg-slate-900/50 backdrop-blur-sm"
+            className="absolute inset-0 bg-slate-900/50"
             onClick={() => setOpen(false)}
           />
           <aside className={`absolute inset-y-0 left-0 w-72 shadow-2xl ${asideClass}`}>

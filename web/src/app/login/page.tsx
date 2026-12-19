@@ -9,7 +9,7 @@ import { SubmitButton } from "@/components/submit-button";
 const FEATURES = [
   { icon: ShoppingCart, text: "Fast point of sale with printed invoices" },
   { icon: CalendarClock, text: "Expiry alerts at 30, 60 and 90 days" },
-  { icon: ScanLine, text: "AI shelf scanning and expiry-date OCR" },
+  { icon: ScanLine, text: "Shelf photo scanning and expiry-date reading" },
 ];
 
 export default async function LoginPage({ searchParams }: PageProps<"/login">) {
@@ -19,25 +19,23 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
 
   return (
     <main className="grid flex-1 lg:grid-cols-2">
-      <section className="relative hidden overflow-hidden bg-gradient-to-br from-slate-900 via-blue-900 to-blue-700 p-12 text-white lg:flex lg:flex-col lg:justify-between">
-        <div className="absolute -left-20 -top-20 h-72 w-72 rounded-full bg-white/10 blur-2xl" />
-        <div className="absolute -bottom-24 -right-10 h-96 w-96 rounded-full bg-blue-300/20 blur-3xl" />
+      <section className="relative hidden overflow-hidden bg-slate-900 p-12 text-white lg:flex lg:flex-col lg:justify-between">
         <div className="relative flex items-center gap-3">
-          <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/20 ring-1 ring-white/30">
+          <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-blue-600">
             <Pill className="h-6 w-6" />
           </div>
           <p className="text-xl font-extrabold">Smart Pharmacy</p>
         </div>
         <div className="relative">
-          <h1 className="text-4xl font-extrabold leading-tight">Run your pharmacy smarter.</h1>
-          <p className="mt-3 max-w-md text-white/85">Stock, sales, expiry and AI scanning in one place.</p>
+          <h1 className="text-4xl font-bold leading-tight">Smart Pharmacy Management System</h1>
+          <p className="mt-3 max-w-md text-slate-300">Stock, sales, purchases, expiry tracking and reports for a retail pharmacy.</p>
           <ul className="mt-8 space-y-3">
             {FEATURES.map(({ icon: Icon, text }) => (
               <li
                 key={text}
-                className="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3 ring-1 ring-white/20 backdrop-blur transition hover:translate-x-1 hover:bg-white/20"
+                className="flex items-center gap-3 text-slate-200"
               >
-                <Icon className="h-5 w-5 text-blue-200" />
+                <Icon className="h-5 w-5 text-blue-400" />
                 {text}
               </li>
             ))}
@@ -49,19 +47,17 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
       <section className="flex items-center justify-center px-4 py-16">
         <div className="w-full max-w-sm">
           <div className="mb-6 text-center">
-            <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-600 to-blue-700 text-white shadow-lg shadow-blue-500/30 lg:hidden">
+            <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-lg bg-blue-600 text-white lg:hidden">
               <Pill className="h-7 w-7" />
             </div>
-            <h2 className="text-3xl font-bold text-slate-900">
-              Welcome back
-            </h2>
-            <p className="mt-1 text-sm text-slate-600">Sign in to continue</p>
+            <h2 className="text-2xl font-bold text-slate-900">Sign in</h2>
+            <p className="mt-1 text-sm text-slate-600">Use the account given to you by the admin.</p>
           </div>
           <Notice error={error} />
           {!hasKeys && <Notice error={"Supabase keys are missing. See the setup page."} />}
           <form
             action={signIn}
-            className="space-y-4 rounded-2xl bg-white/90 p-6 shadow-xl shadow-blue-200/60 ring-1 ring-blue-100 backdrop-blur"
+            className="space-y-4 rounded-xl border border-slate-200 bg-white p-6 shadow-sm"
           >
             <div>
               <label className={labelClass} htmlFor="email">Email</label>

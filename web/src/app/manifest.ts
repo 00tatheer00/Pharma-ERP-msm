@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Smart Pharmacy Management System",
     short_name: "Smart Pharmacy",
-    description: "Pharmacy stock, point of sale, expiry alerts, reports and AI shelf scanning.",
+    description: "Pharmacy stock, point of sale, purchases, expiry alerts and reports.",
     id: "/",
     start_url: "/dashboard",
     scope: "/",

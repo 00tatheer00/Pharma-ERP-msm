@@ -68,7 +68,7 @@ export default async function InvoicePage({ params, searchParams }: PageProps<"/
         }
       />
       <Notice msg={msg} error={error} />
-      <div className="mx-auto max-w-2xl rounded-2xl bg-white p-8 shadow-lg shadow-blue-200/60 ring-1 ring-blue-100 print:shadow-none print:ring-0">
+      <div className="mx-auto max-w-2xl rounded-xl bg-white p-8 shadow-sm ring-1 ring-slate-200 print:shadow-none print:ring-0">
         <div className="mb-6 flex justify-between gap-4">
           <div>
             <p className="text-xl font-bold text-blue-800 print:text-black">

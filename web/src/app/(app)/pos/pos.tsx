@@ -122,7 +122,7 @@ export function Pos({ batches }: { batches: SellableBatch[] }) {
           The batch that expires first is listed first. Expired batches are never shown here.
         </p>
 
-        <div className="overflow-x-auto rounded-2xl bg-white/90 p-3 shadow-sm ring-1 ring-blue-100">
+        <div className="overflow-x-auto rounded-xl bg-white p-3 shadow-sm ring-1 ring-slate-200">
         <table className="w-full text-sm [&_tbody_tr]:transition-colors [&_tbody_tr:hover]:bg-blue-50/70">
           <thead>
             <tr className="bg-blue-50/80 text-left text-xs font-bold uppercase tracking-wide text-blue-900">

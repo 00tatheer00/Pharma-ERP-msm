@@ -1,1 +1,1 @@
-Smart Pharmacy Management System: stock, sales, expiry alerts and AI shelf scanning
+Smart Pharmacy Management System: stock, sales, purchases and expiry tracking

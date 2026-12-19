@@ -7,14 +7,15 @@
 
 body {
   color: #0f172a;
-  /* Soft, colourful wash behind every page. */
-  background:
-    radial-gradient(circle at 0% 0%, rgb(191 219 254 / 0.35), transparent 40%),
-    radial-gradient(circle at 100% 0%, rgb(219 234 254 / 0.35), transparent 38%),
-    radial-gradient(circle at 100% 100%, rgb(224 231 255 / 0.25), transparent 40%),
-    radial-gradient(circle at 0% 100%, rgb(226 232 240 / 0.5), transparent 40%),
-    #f6f8fa;
-  background-attachment: fixed;
+  background: #f4f6f9;
+}
+
+/* Scrolls, but without a visible scrollbar (sidebar). */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
 ::selection {
