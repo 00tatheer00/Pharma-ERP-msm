@@ -23,12 +23,17 @@ export const getProfile = cache(async (): Promise<Profile | null> => {
   if (!user) return null;
 
   const supabase = await createClient();
-  const { data } = await supabase
+  const { data, error } = await supabase
     .from("profiles")
     .select("id, full_name, role")
     .eq("id", user.id)
-    .single();
-  return (data as Profile | null) ?? { id: user.id, full_name: user.email, role: "cashier" };
+    .maybeSingle();
+  if (data) return data as Profile;
+  // No profile: treated as Cashier, with the reason shown on every page.
+  const problem = error
+    ? `The app cannot read the profiles table (${error.message}). The database tables are probably not set up in this project.`
+    : `The account ${user.email} has no row in the profiles table.`;
+  return { id: user.id, full_name: user.email, role: "cashier", problem };
 });
 
 /** Sends the visitor to /login unless signed in. */

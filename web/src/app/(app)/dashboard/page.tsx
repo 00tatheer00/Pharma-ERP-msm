@@ -101,7 +101,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
       <PageHeader title={`Welcome, ${profile.full_name || "staff"} 👋`} subtitle={`Today at a glance · ${day(today)}`} />
       <Notice msg={msg} error={error} />
 
-      {!isAdmin && admins === 0 && (
+      {!isAdmin && !profile.problem && admins === 0 && (
         <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-blue-50 p-5 ring-1 ring-blue-200">
           <div className="flex items-start gap-3">
             <ShieldCheck className="mt-0.5 h-6 w-6 shrink-0 text-blue-600" />
@@ -120,11 +120,11 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
         </div>
       )}
 
-      {!isAdmin && admins !== 0 && (
+      {!isAdmin && !profile.problem && admins !== 0 && (
         <p className="mb-6 rounded-2xl bg-white/80 px-5 py-3 text-sm text-slate-600 ring-1 ring-slate-200">
           You are signed in as <b>{profile.role.replace("_", " ")}</b>. Demo data and staff settings are for admins:{" "}
           {admins === null
-            ? "in Supabase, open SQL Editor and run: update profiles set role = 'admin' where id = (select id from auth.users where email = 'your email');"
+            ? "ask an admin to change your role in Users and roles (or set it in Supabase, SQL Editor)."
             : "ask an admin to change your role in Users and roles."}
         </p>
       )}

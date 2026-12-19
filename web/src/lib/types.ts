@@ -19,7 +19,13 @@ export const CAN = {
   admin: ["admin"] as Role[],
 };
 
-export type Profile = { id: string; full_name: string; role: Role };
+export type Profile = {
+  id: string;
+  full_name: string;
+  role: Role;
+  /** Set when the profile could not be read; the app then treats the user as Cashier. */
+  problem?: string;
+};
 
 export type ExpiryStatus =
   | "expired"

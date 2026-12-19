@@ -49,8 +49,22 @@ export default async function AppLayout({ children }: { children: React.ReactNod
     </div>
   );
 
+  // Which Supabase project the app talks to, so SQL is run in the right one.
+  const project = (process.env.NEXT_PUBLIC_SUPABASE_URL ?? "").replace(/^https?:\/\//, "").split(".")[0];
+
   return (
     <AppShell items={items} footer={footer}>
+      {profile.problem && (
+        <div role="alert" className="mb-6 rounded-2xl bg-red-50 p-5 text-sm text-red-900 ring-1 ring-red-200">
+          <p className="font-bold">Database problem: you are shown as Cashier because your profile could not be loaded.</p>
+          <p className="mt-1">{profile.problem}</p>
+          <p className="mt-2">
+            This app is connected to the Supabase project <b className="rounded bg-red-100 px-1.5 py-0.5 font-mono">{project}</b>.
+            Run the SQL in <b>that</b> project (Supabase dashboard, pick the project with this ID in its URL, then SQL Editor).
+            Check <a href="/setup" className="font-semibold underline">Setup status</a> to see which tables are missing.
+          </p>
+        </div>
+      )}
       {children}
     </AppShell>
   );
