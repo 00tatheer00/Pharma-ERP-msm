@@ -3,6 +3,7 @@
 | File | What it is |
 | --- | --- |
 | `SRS-Smart-Pharmacy.pdf` / `.docx` | Software Requirements Specification (IEEE 830), with all diagrams |
+| `Smart-Pharmacy-Diagrams.pdf` | All 13 diagrams in one PDF, one per page with a heading and a short description |
 | `SRS.md` | Same SRS as Markdown |
 | `diagrams/` | Every diagram as PNG (for Word / slides) and SVG (sharp at any size) |
 | `diagrams/src/` | Diagram sources (Graphviz `.dot`, Mermaid `.mmd`) |
