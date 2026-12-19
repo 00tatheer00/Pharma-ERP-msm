@@ -2,6 +2,7 @@ import { requireProfile } from "@/lib/auth";
 import { CAN, ROLE_LABELS, type Role } from "@/lib/types";
 import { AppShell, type NavItem } from "@/components/sidebar";
 import { signOut } from "@/app/login/actions";
+import { InstallButton } from "@/components/pwa";
 
 const NAV: (NavItem & { roles?: Role[] })[] = [
   { href: "/dashboard", label: "Dashboard", icon: "dashboard" },
@@ -39,7 +40,8 @@ export default async function AppLayout({ children }: { children: React.ReactNod
           <p className="text-xs text-white/70">{ROLE_LABELS[profile.role]}</p>
         </div>
       </div>
-      <form action={signOut} className="mt-3">
+      <InstallButton className="mt-3 flex w-full cursor-pointer items-center justify-center gap-1.5 rounded-lg bg-teal-500 px-3 py-1.5 text-sm font-semibold text-white transition hover:bg-teal-400" />
+      <form action={signOut} className="mt-2">
         <button className="w-full cursor-pointer rounded-lg bg-white/15 px-3 py-1.5 text-sm font-medium transition hover:bg-rose-500 hover:shadow-md">
           Sign out
         </button>

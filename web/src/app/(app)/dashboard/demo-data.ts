@@ -140,7 +140,8 @@ export async function loadDemoData() {
     if (error) fail("/dashboard", "Suppliers: " + error.message);
   }
   const { data: sups } = await supabase.from("suppliers").select("id, name");
-  const supplierIds = SUPPLIERS.map((s) => (sups ?? []).find((x) => x.name === s.name)!.id);
+  const supplierIds = SUPPLIERS.map((s) => (sups ?? []).find((x) => x.name === s.name)?.id);
+  if (supplierIds.some((id) => !id)) fail("/dashboard", "Suppliers could not be saved. Check that you are signed in as an admin.");
 
   // Medicines (skip ones that exist with the same name, strength and form).
   const { data: oldMeds } = await supabase.from("medicines").select("id, name, strength, dosage_form");
@@ -161,8 +162,9 @@ export async function loadDemoData() {
   }
   const { data: meds } = await supabase.from("medicines").select("id, name, strength, dosage_form");
   const medId = new Map(
-    MEDICINES.map((m) => [m[0], (meds ?? []).find((x) => key(x.name, x.strength, x.dosage_form) === key(m[0], m[2], m[3]))!.id]),
+    MEDICINES.map((m) => [m[0], (meds ?? []).find((x) => key(x.name, x.strength, x.dosage_form) === key(m[0], m[2], m[3]))?.id]),
   );
+  if ([...medId.values()].some((id) => !id)) fail("/dashboard", "Medicines could not be saved. Check that you are signed in as an admin.");
 
   // Purchases: one invoice per supplier, medicines shared out between them.
   const perSupplier: Record<string, unknown>[][] = SUPPLIERS.map(() => []);
@@ -218,22 +220,36 @@ export async function loadDemoData() {
     if (error) canBackdate = false;
   };
 
-  for (const [i, items] of perSupplier.entries()) {
-    if (items.length === 0) continue;
-    const { data: purchaseId, error } = await supabase.rpc("create_purchase", {
-      p_supplier_id: supplierIds[i],
-      p_items: items,
-      p_invoice_no: `PI-DEMO-${String(i + 1).padStart(3, "0")}`,
-    });
-    if (error) fail("/dashboard", "Purchase: " + error.message);
-    await backdate("demo_backdate_purchase", { p_purchase_id: purchaseId, p_days: 20 - i * 3 });
+  // Purchases, all at once (one invoice per supplier).
+  const purchases = await Promise.all(
+    perSupplier.map(async (items, i) => {
+      if (items.length === 0) return null;
+      const { data, error } = await supabase.rpc("create_purchase", {
+        p_supplier_id: supplierIds[i],
+        p_items: items,
+        p_invoice_no: `PI-DEMO-${String(i + 1).padStart(3, "0")}`,
+      });
+      return { i, id: data as number | null, error };
+    }),
+  );
+  const badPurchase = purchases.find((p) => p?.error);
+  if (badPurchase?.error) fail("/dashboard", "Purchase: " + badPurchase.error.message);
+  const firstPurchase = purchases.find((p) => p?.id);
+  if (firstPurchase) {
+    // Tells us whether the history tools of migration 0005 are installed.
+    await backdate("demo_backdate_purchase", { p_purchase_id: firstPurchase.id, p_days: 20 - firstPurchase.i * 3 });
+    await Promise.all(
+      purchases
+        .filter((p) => p && p !== firstPurchase)
+        .map((p) => backdate("demo_backdate_purchase", { p_purchase_id: p!.id, p_days: 20 - p!.i * 3 })),
+    );
   }
   if (expiredBatches.length > 0) {
     const { error } = await supabase.from("batches").insert(expiredBatches);
     if (error) fail("/dashboard", "Expired batches: " + error.message);
   }
 
-  // Sales today, from batches that can be sold.
+  // Sales, from batches that can be sold.
   const { data: batches } = await supabase
     .from("batches")
     .select("id, medicine_id, quantity, sale_price, expiry_date")
@@ -243,10 +259,15 @@ export async function loadDemoData() {
   const stock = new Map((batches ?? []).map((b) => [b.id, b.quantity]));
   const lowIds = new Set(Object.keys(LOW).map((n) => medId.get(n)));
   const sellable = (batches ?? []).filter((b) => !lowIds.has(b.medicine_id));
-  let sales = 0;
+  if (sellable.length === 0) fail("/dashboard", "Demo stock was not saved, so no sales could be made. Please try again.");
+
   // 14 sales today, and 4 to 8 a day for the 6 days before (when 0005 is installed).
   const plan: number[] = Array(14).fill(0);
   for (let d = 1; d <= 6; d++) for (let k = 0, n = 4 + Math.floor(rnd() * 5); k < n; k++) plan.push(d);
+
+  // Work out every bill first (stock is tracked here), then send them in small groups.
+  type Bill = { daysAgo: number; args: Record<string, unknown> };
+  const bills: Bill[] = [];
   for (let s = 0; s < plan.length; s++) {
     if (plan[s] > 0 && !canBackdate) continue; // no history tools: only today's sales
     const lines = new Map<number, { quantity: number; price: number }>();
@@ -259,24 +280,38 @@ export async function loadDemoData() {
       if (qty > 0) lines.set(b.id, { quantity: (lines.get(b.id)?.quantity ?? 0) + qty, price: Number(b.sale_price) });
     }
     if (lines.size === 0) continue;
+    for (const [id, l] of lines) stock.set(id, (stock.get(id) ?? 0) - l.quantity);
     const subtotal = [...lines.values()].reduce((sum, l) => sum + l.quantity * l.price, 0);
     const customer = s % 2 === 0 ? CUSTOMERS[(s / 2) % CUSTOMERS.length] : null;
     const rx = s % 5 === 0 ? PRESCRIPTIONS[(s / 5) % PRESCRIPTIONS.length] : null;
     const discount = subtotal > 300 && s % 3 === 0 ? Math.round(subtotal * 0.05) : 0;
-    const { data: saleId, error } = await supabase.rpc("create_sale", {
-      p_items: [...lines].map(([batch_id, l]) => ({ batch_id, quantity: l.quantity })),
-      p_customer_name: customer?.[0] ?? null,
-      p_customer_phone: customer?.[1] ?? null,
-      p_discount: discount,
-      p_doctor_name: rx?.[0] ?? null,
-      p_prescription_notes: rx?.[1] ?? null,
+    bills.push({
+      daysAgo: plan[s],
+      args: {
+        // Same batch order in every bill, so bills sent together never wait on each other.
+        p_items: [...lines].sort((a, b) => a[0] - b[0]).map(([batch_id, l]) => ({ batch_id, quantity: l.quantity })),
+        p_customer_name: customer?.[0] ?? null,
+        p_customer_phone: customer?.[1] ?? null,
+        p_discount: discount,
+        p_doctor_name: rx?.[0] ?? null,
+        p_prescription_notes: rx?.[1] ?? null,
+      },
     });
-    if (error) fail("/dashboard", "Sale: " + error.message);
-    if (plan[s] > 0) {
-      await backdate("demo_backdate_sale", { p_sale_id: saleId, p_days: plan[s] });
-    }
-    for (const [id, l] of lines) stock.set(id, (stock.get(id) ?? 0) - l.quantity);
-    sales++;
+  }
+
+  let sales = 0;
+  for (let g = 0; g < bills.length; g += 6) {
+    const results = await Promise.all(
+      bills.slice(g, g + 6).map(async (bill) => {
+        const { data: saleId, error } = await supabase.rpc("create_sale", bill.args);
+        if (error) return error.message;
+        if (bill.daysAgo > 0) await backdate("demo_backdate_sale", { p_sale_id: saleId, p_days: bill.daysAgo });
+        return null;
+      }),
+    );
+    const problem = results.find((r) => r);
+    if (problem) fail("/dashboard", `Sale: ${problem} (${sales} sales were saved; remove demo data and load it again).`);
+    sales += results.length;
   }
 
   await logActivity("demo.load", { medicines: MEDICINES.length, suppliers: SUPPLIERS.length, sales });

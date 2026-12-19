@@ -9,6 +9,9 @@ import { SubmitButton } from "@/components/submit-button";
 import { loadDemoData, removeDemoData } from "./demo-data";
 import { ConfirmButton } from "@/components/submit-button";
 
+// Loading demo data makes about 60 database calls; give it room on slow links.
+export const maxDuration = 60;
+
 function addDays(date: string, days: number) {
   const d = new Date(date + "T00:00:00Z");
   d.setUTCDate(d.getUTCDate() + days);
