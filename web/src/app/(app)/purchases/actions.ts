@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { requireRole } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
 import { CAN } from "@/lib/types";
+import { pkToday } from "@/lib/format";
 
 export type PurchaseLine = {
   medicine_id: number;
@@ -28,6 +29,7 @@ export async function createPurchase(input: {
     if (!l.medicine_id) return { error: row + "choose a medicine." };
     if (!l.batch_no.trim()) return { error: row + "enter the batch number." };
     if (!l.expiry_date) return { error: row + "enter the expiry date." };
+    if (l.expiry_date < pkToday()) return { error: row + "this batch has already expired; expired stock cannot be purchased." };
     if (l.mfg_date && l.mfg_date >= l.expiry_date) return { error: row + "manufacturing date must be before expiry." };
     if (!(l.quantity > 0)) return { error: row + "quantity must be more than 0." };
     if (l.unit_cost < 0 || l.sale_price < 0) return { error: row + "prices cannot be negative." };

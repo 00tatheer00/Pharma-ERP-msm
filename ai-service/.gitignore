@@ -6,5 +6,7 @@ venv/
 .env
 models/*.pt
 models/*.onnx
+# The trained detector is small (YOLOv8n: about 12 MB): commit it so deployments include it.
+!models/best.onnx
 datasets/
 runs/

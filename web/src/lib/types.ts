@@ -15,6 +15,7 @@ export const CAN = {
   sell: ["admin", "pharmacist", "cashier"] as Role[],
   scan: ["admin", "inventory_manager", "pharmacist"] as Role[],
   viewReports: ["admin", "pharmacist", "inventory_manager"] as Role[],
+  returns: ["admin", "pharmacist"] as Role[],
   admin: ["admin"] as Role[],
 };
 

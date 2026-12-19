@@ -45,3 +45,14 @@ select count(*) as profiles_visible_to_admin from public.profiles;
 delete from public.purchases;                              -- even admin: purchases only via create_purchase, 0 rows
 select count(*) as purchases_still_there from public.purchases;
 select public.pk_today() between current_date - 1 and current_date + 1 as pk_today_ok;
+
+-- Returns (0005): admin takes back 2 of the first bill's items
+select public.return_sale(1, (select jsonb_agg(jsonb_build_object('sale_item_id', id, 'quantity', 2)) from public.sale_items where sale_id = 1 and quantity >= 2), 'Wrong medicine') as return_id;
+select invoice_no, total, refunded, net from public.sale_totals where sale_id = 1;
+select public.return_sale(1, (select jsonb_agg(jsonb_build_object('sale_item_id', id, 'quantity', 999)) from public.sale_items where sale_id = 1)); -- more than sold: should fail
+select public.create_purchase(1, '[{"medicine_id":1,"batch_no":"EXP1","expiry_date":"2020-01-01","quantity":5}]'); -- expired stock: should fail
+select public.remove_demo_data() as removed_nothing;
+select public.demo_backdate_sale(1, 3); -- real sale: should fail
+select set_config('request.jwt.claim.sub','22222222-2222-2222-2222-222222222222',false);
+select public.return_sale(1, '[{"sale_item_id":1,"quantity":1}]'); -- cashier: should fail
+select public.remove_demo_data(); -- cashier: should fail

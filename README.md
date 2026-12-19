@@ -37,15 +37,18 @@ You need Node.js 20+, Python 3.10+ and Git.
 ### 1. Database
 
 1. Open your Supabase project, then **SQL Editor**.
-2. Paste the whole of `supabase/setup_all.sql` and run it (all four migrations in one file, for a new project).
-   Already ran `0001` to `0003` earlier? Then run only `supabase/migrations/0004_review_fixes.sql`.
+2. Paste the whole of `supabase/setup_all.sql` and run it (all migrations in one file, for a new project).
+   Already set up earlier? Run only the migrations you have not run yet, in order
+   (`0004_review_fixes.sql`, then `0005_returns_and_demo_tools.sql`). The app's `/setup` page shows if 0005 is missing.
+   After changing a migration, rebuild the one-file version with `supabase/build_setup_all.sh`.
 3. In **Authentication > Users**, add a user (email and password).
 4. In **SQL Editor**, make that user the admin:
    ```sql
    update profiles set role = 'admin', full_name = 'Your Name'
    where id = (select id from auth.users where email = 'you@example.com');
    ```
-5. Sign in to the app with that email. Add other staff the same way and set their role on the **Users and roles** page.
+5. Sign in to the app with that email. Add other staff on the **Users and roles** page
+   (needs `SUPABASE_SERVICE_ROLE_KEY`, below), or in Supabase the same way as step 3.
 
 ### 2. Web app
 
@@ -56,7 +59,20 @@ cp .env.example .env.local   # then put your Supabase URL and anon key in .env.l
 npm run dev
 ```
 
-Open http://localhost:3000. The home page shows whether Supabase, the database and the AI service are connected.
+Open http://localhost:3000. The `/setup` page shows whether Supabase, the database and the AI service are connected,
+and how fast the database answers.
+
+Environment variables (`.env.local` locally, **Settings > Environment Variables** on Vercel):
+
+| Variable | Needed for |
+| --- | --- |
+| `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Everything |
+| `SUPABASE_SERVICE_ROLE_KEY` | Creating staff accounts and resetting passwords from the Users page (server only; never prefix it with `NEXT_PUBLIC_`) |
+| `AI_SERVICE_URL` | Shelf scan and expiry OCR (the AI service's address) |
+| `AI_SERVICE_KEY` | Optional: the same secret as on the AI service, so only this app can use it |
+
+On Vercel, set **Settings > Functions > Function Region** to the region of your Supabase project: every page waits
+on the database, so this is the biggest speed setting.
 
 ### 3. AI service
 
@@ -71,12 +87,17 @@ uvicorn app.main:app --reload --port 8000
 
 API docs: http://localhost:8000/docs. No PyTorch or GPU is needed: both models run on the CPU with ONNX Runtime.
 
-Train the detector in Google Colab (see `ai-service/training/README.md`) and put the exported model at `ai-service/models/best.onnx`.
+Train the detector in Google Colab (see `ai-service/training/README.md`), put the exported model at
+`ai-service/models/best.onnx` and commit it (`git add -f ai-service/models/best.onnx`). Expiry OCR works without it.
+
+**Putting the AI service online (Vercel):** import the same repository again as a second project with Root Directory
+`ai-service` (Vercel detects FastAPI). Give it an `AI_SERVICE_KEY` and `ALLOWED_ORIGINS` (the web app's address). Then
+in the web project set `AI_SERVICE_URL` to the AI project's address and `AI_SERVICE_KEY` to the same secret, and redeploy.
 
 ## Tests
 
 ```bash
-cd ai-service && pytest          # 16 tests: date parsing, detection decoding, OCR request
+cd ai-service && pip install -r requirements-dev.txt && pytest   # 17 tests: dates, detection, OCR, API key
 cd web && npm run lint && npm run build
 ```
 
@@ -95,11 +116,12 @@ cd web && npm run lint && npm run build
 | Purchases (stock in, batches created or topped up) | `/purchases` | Admin, inventory manager |
 | Point of sale, invoice, print | `/pos`, `/sales/[id]` | Admin, pharmacist, cashier |
 | Sales history with date filter | `/sales` | Everyone |
+| Returns and refunds (stock goes back, refund follows the bill's discount) | `/sales/[id]` | Admin, pharmacist |
 | Expiry alerts (expired, 30, 60, 90 days), write off expired stock | `/expiry` | Everyone sees; admin and inventory manager write off |
 | Prescriptions (recorded at sale) | `/prescriptions` | Admin, pharmacist, cashier |
 | AI shelf scan (YOLOv8) and expiry OCR (RapidOCR) | `/scan` | Admin, inventory manager, pharmacist |
 | Reports with PDF: stock, reorder, expiry, sales | `/reports` | Admin, pharmacist, inventory manager |
-| Users and roles, activity log | `/users`, `/logs` | Admin |
+| Users and roles (add staff, reset passwords), activity log | `/users`, `/logs` | Admin |
 
 Business rules are enforced in the database, not only in the screens: expired batches cannot be sold,
 a sale cannot exceed the stock, and each role can change only its own data (Row Level Security).
@@ -108,7 +130,7 @@ a sale cannot exceed the stock, and each role can change only its own data (Row 
 
 - `profiles` (role: admin, pharmacist, inventory_manager, cashier)
 - `categories`, `suppliers`, `medicines`, `batches` (stock and expiry are kept per batch)
-- `purchases`, `purchase_items`, `customers`, `sales`, `sale_items`, `prescriptions`
+- `purchases`, `purchase_items`, `customers`, `sales`, `sale_items`, `prescriptions`, `sale_returns`, `sale_return_items`
 - `shelf_scans`, `scan_results` (AI scan results), `activity_logs`
 - Views: `batch_expiry` (days left and 30/60/90-day status), `medicine_stock` (usable stock and low-stock flag)
 

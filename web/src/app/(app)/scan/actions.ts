@@ -25,7 +25,9 @@ async function callAi(path: string, file: File) {
   const body = new FormData();
   body.append("file", file, file.name || "photo.jpg");
   try {
-    const res = await fetch(`${AI_URL}${path}`, { method: "POST", body, cache: "no-store" });
+    const headers: Record<string, string> = {};
+    if (process.env.AI_SERVICE_KEY) headers["X-API-Key"] = process.env.AI_SERVICE_KEY;
+    const res = await fetch(`${AI_URL}${path}`, { method: "POST", body, headers, cache: "no-store" });
     const json = await res.json().catch(() => ({}));
     if (!res.ok) return { error: json.detail ?? `AI service error (${res.status})` };
     return { data: json };

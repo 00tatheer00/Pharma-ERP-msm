@@ -1,12 +1,13 @@
 import Link from "next/link";
-import { AlertTriangle, Boxes, CalendarClock, PackagePlus, Pill, Receipt, ScanLine, ShoppingCart, Sparkles, TrendingUp, Wallet } from "lucide-react";
+import { AlertTriangle, Trash2, Boxes, CalendarClock, PackagePlus, Pill, Receipt, ScanLine, ShoppingCart, Sparkles, TrendingUp, Wallet } from "lucide-react";
 import { hasRole, requireProfile } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
 import { money, day, pkDayStart, pkToday } from "@/lib/format";
 import { CAN, EXPIRY_LABELS, type ExpiryStatus } from "@/lib/types";
 import { Badge, Card, Empty, Notice, PageHeader, Stat, buttonClass, expiryColor, linkClass, tableClass, tdClass, thClass } from "@/components/ui";
 import { SubmitButton } from "@/components/submit-button";
-import { loadDemoData } from "./demo-data";
+import { loadDemoData, removeDemoData } from "./demo-data";
+import { ConfirmButton } from "@/components/submit-button";
 
 function addDays(date: string, days: number) {
   const d = new Date(date + "T00:00:00Z");
@@ -23,12 +24,14 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
   const today = pkToday();
   const weekStart = addDays(today, -6);
 
-  const [medicines, lowStock, expiring, expired, weekSales, soon, lowList, topItems] = await Promise.all([
+  const isAdmin = hasRole(profile, CAN.admin);
+  const [medicines, lowStock, expiring, expired, weekSales, soon, lowList, topItems, demo] = await Promise.all([
     supabase.from("medicines").select("id", { count: "exact", head: true }),
     supabase.from("medicine_stock").select("medicine_id", { count: "exact", head: true }).eq("low_stock", true),
     supabase.from("batch_expiry").select("batch_id", { count: "exact", head: true }).eq("expiry_status", "within_30_days"),
     supabase.from("batch_expiry").select("batch_id", { count: "exact", head: true }).eq("expiry_status", "expired"),
-    supabase.from("sale_totals").select("sold_at, total").gte("sold_at", pkDayStart(weekStart)),
+    // "*" so this works before and after migration 0005 (which adds "net": total minus refunds).
+    supabase.from("sale_totals").select("*").gte("sold_at", pkDayStart(weekStart)),
     supabase
       .from("batch_expiry")
       .select("batch_id, medicine_id, medicine_name, strength, batch_no, expiry_date, quantity, days_left, expiry_status")
@@ -45,6 +48,9 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
       .from("sale_items")
       .select("quantity, unit_price, sales!inner(sold_at), batches(medicines(name, strength))")
       .gte("sales.sold_at", pkDayStart(weekStart)),
+    isAdmin
+      ? supabase.from("batches").select("id", { count: "exact", head: true }).like("batch_no", "DM-%")
+      : Promise.resolve({ count: 0 }),
   ]);
 
   // Sales per day for the last 7 days (Pakistan dates).
@@ -53,7 +59,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
   for (const s of weekSales.data ?? []) {
     const d = byDay.get(pkDate(s.sold_at));
     if (d) {
-      d.total += Number(s.total);
+      d.total += Number(s.net ?? s.total);
       d.bills += 1;
     }
   }
@@ -82,7 +88,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
     { href: "/sales", label: "Sales history", icon: Receipt, tone: "from-pink-500 to-rose-500", show: true },
   ].filter((a) => a.show);
 
-  const isAdmin = hasRole(profile, CAN.admin);
+  const hasDemo = (demo.count ?? 0) > 0;
   const fewMedicines = (medicines.count ?? 0) < 5;
 
   return (
@@ -90,14 +96,30 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
       <PageHeader title={`Welcome, ${profile.full_name || "staff"} 👋`} subtitle={`Today at a glance · ${day(today)}`} />
       <Notice msg={msg} error={error} />
 
-      {isAdmin && fewMedicines && (
+      {isAdmin && hasDemo && (
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-white/80 px-5 py-3 text-sm ring-1 ring-amber-200">
+          <p className="flex items-center gap-2 text-slate-700">
+            <Sparkles className="h-4 w-4 text-amber-500" /> Demo data is loaded. Remove it before using the system for real.
+          </p>
+          <form action={removeDemoData}>
+            <ConfirmButton
+              message="Remove all demo medicines, batches, purchases and sales? Real records are not touched."
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl px-3 py-1.5 font-semibold text-rose-600 transition hover:bg-rose-50 hover:text-rose-700"
+            >
+              <Trash2 className="h-4 w-4" /> Remove demo data
+            </ConfirmButton>
+          </form>
+        </div>
+      )}
+
+      {isAdmin && fewMedicines && !hasDemo && (
         <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-gradient-to-r from-amber-100 via-pink-100 to-violet-100 p-5 ring-1 ring-fuchsia-200">
           <div className="flex items-start gap-3">
             <Sparkles className="mt-0.5 h-6 w-6 shrink-0 text-fuchsia-600" />
             <div>
               <p className="font-bold text-slate-800">Try the system with sample data</p>
               <p className="text-sm text-slate-600">
-                Adds 29 medicines, 9 categories, 5 suppliers, purchases with expiry alerts and low stock, and today&apos;s sales.
+                Adds 29 medicines, 9 categories, 5 suppliers, purchases with expiry alerts and low stock, and a week of sales. You can remove it all later with one click.
               </p>
             </div>
           </div>

@@ -89,23 +89,26 @@ export default async function ReportsPage({ searchParams }: PageProps<"/reports"
   } else {
     const { data } = await supabase
       .from("sale_totals")
-      .select("invoice_no, sold_at, customer_name, items, subtotal, discount, total")
+      .select("*") // "refunded" and "net" come with migration 0005
       .gte("sold_at", pkDayStart(from))
       .lte("sold_at", pkDayEnd(to))
       .order("sold_at");
     const total = (data ?? []).reduce((a, s) => a + Number(s.total), 0);
+    const refunds = (data ?? []).reduce((a, s) => a + Number(s.refunded ?? 0), 0);
     report = {
       title: "Sales report",
       subtitle: `${day(from)} to ${day(to)}`,
-      head: ["Invoice", "Date", "Customer", "Packs", "Subtotal", "Discount", "Total"],
+      head: ["Invoice", "Date", "Customer", "Packs", "Subtotal", "Discount", "Total", "Refunded", "Net"],
       body: (data ?? []).map((s) => [
         s.invoice_no, day(s.sold_at), s.customer_name ?? "Walk-in", s.items, money(s.subtotal), money(s.discount), money(s.total),
+        money(s.refunded ?? 0), money(s.net ?? s.total),
       ]),
     };
     stats = [
       { label: "Bills", value: String(data?.length ?? 0) },
       { label: "Total sales", value: money(total) },
-      { label: "Average bill", value: money(data?.length ? total / data.length : 0) },
+      { label: "Refunds", value: money(refunds) },
+      { label: "Net sales", value: money(total - refunds) },
     ];
   }
 
@@ -135,7 +138,7 @@ export default async function ReportsPage({ searchParams }: PageProps<"/reports"
           <button className={secondaryButtonClass}>Show</button>
         </form>
       )}
-      <div className="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+      <div className={`mb-6 grid grid-cols-1 gap-4 sm:grid-cols-2 ${stats.length > 3 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
         {stats.map((s, i) => <Stat key={s.label} label={s.label} value={s.value} tone={(["gray", "green", "pink", "blue"] as const)[i % 4]} />)}
       </div>
       <Card title={report.title}>

@@ -15,15 +15,24 @@ from functools import lru_cache
 
 import cv2
 import numpy as np
-from fastapi import FastAPI, File, HTTPException, UploadFile
+import hmac
+
+from fastapi import Depends, FastAPI, File, Header, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.dates import parse_pack_dates
 from app.detector import PackDetector
 from app.ocr import PackReader
 
-MODEL_PATH = os.getenv("MODEL_PATH", "models/best.onnx")
+# Found next to the code, whatever folder the server is started from.
+MODEL_PATH = os.getenv(
+    "MODEL_PATH", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "models", "best.onnx")
+)
 ALLOWED_ORIGINS = os.getenv("ALLOWED_ORIGINS", "http://localhost:3000").split(",")
+# When set, /detect and /ocr/expiry need the same value in the X-API-Key header.
+# Set it on a public deployment so only the web app can use the service.
+API_KEY = os.getenv("AI_SERVICE_KEY", "")
+MAX_UPLOAD_BYTES = 8 * 1024 * 1024
 
 app = FastAPI(title="SPMS AI Service", version="0.2.0")
 app.add_middleware(
@@ -49,8 +58,15 @@ def get_reader() -> PackReader:
     return PackReader()
 
 
+def check_key(x_api_key: str | None = Header(default=None)) -> None:
+    if API_KEY and not hmac.compare_digest(x_api_key or "", API_KEY):
+        raise HTTPException(status_code=401, detail="Wrong or missing AI service key.")
+
+
 async def read_image(file: UploadFile) -> np.ndarray:
-    data = await file.read()
+    data = await file.read(MAX_UPLOAD_BYTES + 1)
+    if len(data) > MAX_UPLOAD_BYTES:
+        raise HTTPException(status_code=413, detail="The photo is too large (max 8 MB).")
     image = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_COLOR)
     if image is None:
         raise HTTPException(status_code=400, detail="The file is not a readable image.")
@@ -59,10 +75,10 @@ async def read_image(file: UploadFile) -> np.ndarray:
 
 @app.get("/health")
 def health() -> dict:
-    return {"status": "ok", "model_found": os.path.exists(MODEL_PATH)}
+    return {"status": "ok", "model_found": os.path.exists(MODEL_PATH), "key_required": bool(API_KEY)}
 
 
-@app.post("/detect")
+@app.post("/detect", dependencies=[Depends(check_key)])
 async def detect(file: UploadFile = File(...), min_confidence: float = 0.4) -> dict:
     image = await read_image(file)
     detections = get_detector().detect(image, min_confidence)
@@ -74,7 +90,7 @@ async def detect(file: UploadFile = File(...), min_confidence: float = 0.4) -> d
     }
 
 
-@app.post("/ocr/expiry")
+@app.post("/ocr/expiry", dependencies=[Depends(check_key)])
 async def ocr_expiry(file: UploadFile = File(...)) -> dict:
     image = await read_image(file)
     text = get_reader().read(image)

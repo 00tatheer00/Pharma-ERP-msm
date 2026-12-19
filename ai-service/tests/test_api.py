@@ -43,3 +43,15 @@ def test_ocr_reads_expiry_date_from_pack_photo():
     body = response.json()
     assert body["expiry_date"] == "2027-08-31"
     assert body["mfg_date"] == "2025-03-31"
+
+
+def test_key_is_required_when_set(monkeypatch):
+    import app.main as main
+
+    monkeypatch.setattr(main, "API_KEY", "secret-123")
+    image = np.full((100, 100, 3), 255, dtype=np.uint8)
+    files = {"file": ("x.png", _png(image), "image/png")}
+    assert client.post("/ocr/expiry", files=files).status_code == 401
+    assert client.post("/ocr/expiry", files=files, headers={"X-API-Key": "wrong"}).status_code == 401
+    ok = client.post("/ocr/expiry", files={"file": ("x.png", _png(image), "image/png")}, headers={"X-API-Key": "secret-123"})
+    assert ok.status_code == 200

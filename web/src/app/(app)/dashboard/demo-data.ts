@@ -10,7 +10,9 @@ import { CAN } from "@/lib/types";
 
 // Sample data so the system can be shown before real stock is entered.
 // Everything goes through the same rules as real work: purchases through
-// create_purchase and sales through create_sale. Demo batches start with "DM-".
+// create_purchase and sales through create_sale. Demo batches start with "DM-",
+// demo barcodes with 209 and demo purchase invoices with PI-DEMO-, so
+// remove_demo_data() can take them out again without touching real records.
 
 const CATEGORIES = [
   "Analgesics",
@@ -150,7 +152,7 @@ export async function loadDemoData() {
     strength: m[2],
     dosage_form: m[3],
     category_id: catId.get(m[4]) ?? null,
-    barcode: "896" + String(1000000000 + MEDICINES.indexOf(m) * 7919).padStart(10, "0"),
+    barcode: "209" + String(1000000000 + MEDICINES.indexOf(m) * 7919).padStart(10, "0"),
     reorder_level: m[5],
   }));
   if (newMeds.length > 0) {
@@ -164,6 +166,7 @@ export async function loadDemoData() {
 
   // Purchases: one invoice per supplier, medicines shared out between them.
   const perSupplier: Record<string, unknown>[][] = SUPPLIERS.map(() => []);
+  const expiredBatches: Record<string, unknown>[] = [];
   MEDICINES.forEach((m, i) => {
     const [name, , , form, , reorder, cost, price] = m;
     const bulk = form === "Tablet" || form === "Capsule";
@@ -180,7 +183,21 @@ export async function loadDemoData() {
       unit_cost: cost,
       sale_price: price,
     });
-    if (special) {
+    if (special && special[1] < 0) {
+      // Already expired: purchases refuse expired stock, so this batch is
+      // added as stock that was bought earlier and has expired since.
+      const exp = addDays(today, special[1]);
+      expiredBatches.push({
+        medicine_id: medId.get(name),
+        supplier_id: supplierIds[(i + 2) % SUPPLIERS.length],
+        batch_no: `DM-${name.slice(0, 3).toUpperCase()}${String(i + 1).padStart(2, "0")}B`,
+        mfg_date: addDays(exp, -730),
+        expiry_date: exp,
+        quantity: special[2],
+        purchase_price: cost,
+        sale_price: price,
+      });
+    } else if (special) {
       const exp = addDays(today, special[1]);
       perSupplier[(i + 2) % SUPPLIERS.length].push({
         medicine_id: medId.get(name),
@@ -193,14 +210,27 @@ export async function loadDemoData() {
       });
     }
   });
+  // Optional history tools (migration 0005). Without them, everything is dated today.
+  let canBackdate = true;
+  const backdate = async (fn: string, args: Record<string, unknown>) => {
+    if (!canBackdate) return;
+    const { error } = await supabase.rpc(fn, args);
+    if (error) canBackdate = false;
+  };
+
   for (const [i, items] of perSupplier.entries()) {
     if (items.length === 0) continue;
-    const { error } = await supabase.rpc("create_purchase", {
+    const { data: purchaseId, error } = await supabase.rpc("create_purchase", {
       p_supplier_id: supplierIds[i],
       p_items: items,
       p_invoice_no: `PI-DEMO-${String(i + 1).padStart(3, "0")}`,
     });
     if (error) fail("/dashboard", "Purchase: " + error.message);
+    await backdate("demo_backdate_purchase", { p_purchase_id: purchaseId, p_days: 20 - i * 3 });
+  }
+  if (expiredBatches.length > 0) {
+    const { error } = await supabase.from("batches").insert(expiredBatches);
+    if (error) fail("/dashboard", "Expired batches: " + error.message);
   }
 
   // Sales today, from batches that can be sold.
@@ -214,7 +244,11 @@ export async function loadDemoData() {
   const lowIds = new Set(Object.keys(LOW).map((n) => medId.get(n)));
   const sellable = (batches ?? []).filter((b) => !lowIds.has(b.medicine_id));
   let sales = 0;
-  for (let s = 0; s < 14; s++) {
+  // 14 sales today, and 4 to 8 a day for the 6 days before (when 0005 is installed).
+  const plan: number[] = Array(14).fill(0);
+  for (let d = 1; d <= 6; d++) for (let k = 0, n = 4 + Math.floor(rnd() * 5); k < n; k++) plan.push(d);
+  for (let s = 0; s < plan.length; s++) {
+    if (plan[s] > 0 && !canBackdate) continue; // no history tools: only today's sales
     const lines = new Map<number, { quantity: number; price: number }>();
     const count = 1 + Math.floor(rnd() * 4);
     for (let k = 0; k < count; k++) {
@@ -229,7 +263,7 @@ export async function loadDemoData() {
     const customer = s % 2 === 0 ? CUSTOMERS[(s / 2) % CUSTOMERS.length] : null;
     const rx = s % 5 === 0 ? PRESCRIPTIONS[(s / 5) % PRESCRIPTIONS.length] : null;
     const discount = subtotal > 300 && s % 3 === 0 ? Math.round(subtotal * 0.05) : 0;
-    const { error } = await supabase.rpc("create_sale", {
+    const { data: saleId, error } = await supabase.rpc("create_sale", {
       p_items: [...lines].map(([batch_id, l]) => ({ batch_id, quantity: l.quantity })),
       p_customer_name: customer?.[0] ?? null,
       p_customer_phone: customer?.[1] ?? null,
@@ -238,6 +272,9 @@ export async function loadDemoData() {
       p_prescription_notes: rx?.[1] ?? null,
     });
     if (error) fail("/dashboard", "Sale: " + error.message);
+    if (plan[s] > 0) {
+      await backdate("demo_backdate_sale", { p_sale_id: saleId, p_days: plan[s] });
+    }
     for (const [id, l] of lines) stock.set(id, (stock.get(id) ?? 0) - l.quantity);
     sales++;
   }
@@ -245,4 +282,17 @@ export async function loadDemoData() {
   await logActivity("demo.load", { medicines: MEDICINES.length, suppliers: SUPPLIERS.length, sales });
   revalidatePath("/", "layout");
   done("/dashboard", `Demo data loaded: ${MEDICINES.length} medicines, ${SUPPLIERS.length} suppliers, ${sales} sales.`);
+}
+
+export async function removeDemoData() {
+  await requireRole(CAN.admin);
+  const supabase = await createClient();
+  const { data, error } = await supabase.rpc("remove_demo_data");
+  if (error) {
+    const missing = /remove_demo_data/.test(error.message) && /(find|exist)/i.test(error.message);
+    fail("/dashboard", missing ? "Run supabase/migrations/0005_returns_and_demo_tools.sql first." : error.message);
+  }
+  const r = data as { sales: number; medicines: number };
+  revalidatePath("/", "layout");
+  done("/dashboard", `Demo data removed: ${r.medicines} medicines and ${r.sales} sales.`);
 }

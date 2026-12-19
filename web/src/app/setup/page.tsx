@@ -31,6 +31,40 @@ async function runChecks(): Promise<Check[]> {
       : "Connected",
   });
 
+  if (!error) {
+    const { error: returnsError } = await supabase.from("sale_returns").select("id", { head: true }).limit(1);
+    checks.push({
+      label: "Returns and demo tools (migration 0005)",
+      ok: !returnsError,
+      detail: returnsError
+        ? "Run supabase/migrations/0005_returns_and_demo_tools.sql in the Supabase SQL editor"
+        : "Installed",
+    });
+
+    // Every page waits for the database a few times, so this is what makes pages fast or slow.
+    const started = performance.now();
+    await supabase.from("categories").select("id").limit(1);
+    const ms = Math.round(performance.now() - started);
+    const region = process.env.VERCEL_REGION;
+    checks.push({
+      label: "Database response time",
+      ok: ms < 150,
+      detail:
+        `${ms} ms from the app server${region ? ` (Vercel region ${region})` : ""}. ` +
+        (ms < 150
+          ? "Good."
+          : "Slow: in Vercel, set Settings → Functions → Function Region to the region of your Supabase project."),
+    });
+  }
+
+  checks.push({
+    label: "Staff accounts from the app (optional)",
+    ok: Boolean(process.env.SUPABASE_SERVICE_ROLE_KEY),
+    detail: process.env.SUPABASE_SERVICE_ROLE_KEY
+      ? "SUPABASE_SERVICE_ROLE_KEY is set"
+      : "Add SUPABASE_SERVICE_ROLE_KEY to create staff accounts on the Users page",
+  });
+
   const aiUrl = process.env.AI_SERVICE_URL ?? "http://localhost:8000";
   let aiOk = false;
   try {
