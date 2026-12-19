@@ -1,0 +1,65 @@
+@startuml
+left to right direction
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam usecase {
+  BackgroundColor #EFF6FF
+  BorderColor #2563EB
+}
+skinparam rectangle {
+  BorderColor #64748B
+}
+actor "Staff (any role)" as Staff
+actor Cashier
+actor Pharmacist
+actor "Inventory Manager" as Inv
+actor "Admin / Owner" as Admin
+rectangle "AI Service\n(YOLOv8, OCR)" <<system>> as AI
+
+Cashier -up-|> Staff
+Inv -up-|> Staff
+Pharmacist -up-|> Cashier
+Admin -up-|> Inv
+Admin -up-|> Pharmacist
+
+rectangle "Smart Pharmacy Management System" {
+  usecase "Log in / log out" as UC1
+  usecase "View dashboard" as UC2
+  usecase "View expiry alerts" as UC3
+  usecase "View sales history\nand invoices" as UC4
+  usecase "Make a sale (POS)" as UC5
+  usecase "Record prescription" as UC6
+  usecase "Process return\nand refund" as UC7
+  usecase "Manage medicines\nand batches" as UC8
+  usecase "Record purchase\nfrom supplier" as UC9
+  usecase "Manage suppliers\nand categories" as UC10
+  usecase "Write off\nexpired stock" as UC11
+  usecase "Generate reports\nand PDF" as UC12
+  usecase "Scan shelf to\ncount packs" as UC13
+  usecase "Read expiry date\nfrom pack photo" as UC14
+  usecase "Manage staff\naccounts and roles" as UC15
+  usecase "View activity log" as UC16
+}
+
+Staff --> UC1
+Staff --> UC2
+Staff --> UC3
+Staff --> UC4
+Cashier --> UC5
+UC6 .> UC5 : <<extend>>
+Pharmacist --> UC7
+Pharmacist --> UC12
+Pharmacist --> UC13
+Pharmacist --> UC14
+Inv --> UC8
+Inv --> UC9
+Inv --> UC10
+Inv --> UC11
+Inv --> UC12
+Inv --> UC13
+Inv --> UC14
+Admin --> UC15
+Admin --> UC16
+UC13 --> AI
+UC14 --> AI
+@enduml

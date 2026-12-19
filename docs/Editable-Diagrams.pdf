@@ -1,0 +1,2082 @@
+%PDF-1.4
+%Óëéá
+1 0 obj
+<</Title (Editable Diagrams - Smart Pharmacy Management System)
+/Creator (Chromium)
+/Producer (Skia/PDF m158)
+/CreationDate (D:20261219074732+00'00')
+/ModDate (D:20261219074732+00'00')>>
+endobj
+3 0 obj
+<</ca 1
+/BM /Normal>>
+endobj
+24 0 obj
+<</Type /Annot
+/Subtype /Link
+/F 4
+/Border [0 0 0]
+/Rect [88.5 661.91998 259.5 674.66998]
+/A <</Type /Action
+/S /URI
+/URI (https://dreampuf.github.io/GraphvizOnline/#graph%20ERD%20%7B%0A%20graph%20%5Blayout%3Dneato%2C%20overlap%3Dfalse%2C%20sep%3D%22%2B18%22%2C%20splines%3Dtrue%2C%20pad%3D0.4%2C%20outputorder%3Dedgesfirst%2C%20fontname%3D%22Inter%22%5D%3B%0A%20node%20%5Bfontname%3D%22Inter%22%2C%20fontsize%3D13%2C%20color%3D%22%232563eb%22%2C%20penwidth%3D1.6%5D%3B%0A%20edge%20%5Bcolor%3D%22%23475569%22%2C%20penwidth%3D1.3%2C%20fontname%3D%22Inter%22%2C%20fontsize%3D13%2C%20fontcolor%3D%22%230f172a%22%2C%20len%3D1.5%5D%3B%0A%20%22User%22%20%5Bshape%3Dbox%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23eff6ff%22%2C%20width%3D1.5%2C%20height%3D0.55%2C%20fontsize%3D14%2C%20label%3D%3C%3Cb%3EUser%3C%2Fb%3E%3E%5D%3B%0A%20%22Category%22%20%5Bshape%3Dbox%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23eff6ff%22%2C%20width%3D1.5%2C%20height%3D0.55%2C%20fontsize%3D14%2C%20label%3D%3C%3Cb%3ECategory%3C%2Fb%3E%3E%5D%3B%0A%20%22Medicine%22%20%5Bshape%3Dbox%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23eff6ff%22%2C%20width%3D1.5%2C%20height%3D0.55%2C%20fontsize%3D14%2C%20label%3D%3C%3Cb%3EMedicine%3C%2Fb%3E%3E%5D%3B%0A%20%22Batch%22%20%5Bshape%3Dbox%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23eff6ff%22%2C%20width%3D1.5%2C%20height%3D0.55%2C%20fontsize%3D14%2C%20label%3D%3C%3Cb%3EBatch%3C%2Fb%3E%3E%5D%3B%0A%20%22Supplier%22%20%5Bshape%3Dbox%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23eff6ff%22%2C%20width%3D1.5%2C%20height%3D0.55%2C%20fontsize%3D14%2C%20label%3D%3C%3Cb%3ESupplier%3C%2Fb%3E%3E%5D%3B%0A%20%22Purchase%22%20%5Bshape%3Dbox%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23eff6ff%22%2C%20width%3D1.5%2C%20height%3D0.55%2C%20fontsize%3D14%2C%20label%3D%3C%3Cb%3EPurchase%3C%2Fb%3E%3E%5D%3B%0A%20%22Purchase%20Item%22%20%5Bshape%3Dbox%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23eff6ff%22%2C%20width%3D1.5%2C%20height%3D0.55%2C%20fontsize%3D14%2C%20label%3D%3C%3Cb%3EPurchase%20Item%3C%2Fb%3E%3E%5D%3B%0A%20%22Customer%22%20%5Bshape%3Dbox%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23eff6ff%22%2C%20width%3D1.5%2C%20height%3D0.55%2C%20fontsize%3D14%2C%20label%3D%3C%3Cb%3ECustomer%3C%2Fb%3E%3E%5D%3B%0A%20%22Sale%22%20%5Bshape%3Dbox%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23eff6ff%22%2C%20width%3D1.5%2C%20height%3D0.55%2C%20fontsize%3D14%2C%20label%3D%3C%3Cb%3ESale%3C%2Fb%3E%3E%5D%3B%0A%20%22Sale%20Item%22%20%5Bshape%3Dbox%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23eff6ff%22%2C%20width%3D1.5%2C%20height%3D0.55%2C%20fontsize%3D14%2C%20label%3D%3C%3Cb%3ESale%20Item%3C%2Fb%3E%3E%5D%3B%0A%20%22Prescription%22%20%5Bshape%3Dbox%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23eff6ff%22%2C%20width%3D1.5%2C%20height%3D0.55%2C%20fontsize%3D14%2C%20label%3D%3C%3Cb%3EPrescription%3C%2Fb%3E%3E%5D%3B%0A%20%22Sale%20Return%22%20%5Bshape%3Dbox%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23eff6ff%22%2C%20width%3D1.5%2C%20height%3D0.55%2C%20fontsize%3D14%2C%20label%3D%3C%3Cb%3ESale%20Return%3C%2Fb%3E%3E%5D%3B%0A%20%22Return%20Item%22%20%5Bshape%3Dbox%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23eff6ff%22%2C%20width%3D1.5%2C%20height%3D0.55%2C%20fontsize%3D14%2C%20label%3D%3C%3Cb%3EReturn%20Item%3C%2Fb%3E%3E%5D%3B%0A%20%22Shelf%20Scan%22%20%5Bshape%3Dbox%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23eff6ff%22%2C%20width%3D1.5%2C%20height%3D0.55%2C%20fontsize%3D14%2C%20label%3D%3C%3Cb%3EShelf%20Scan%3C%2Fb%3E%3E%5D%3B%0A%20%22Scan%20Result%22%20%5Bshape%3Dbox%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23eff6ff%22%2C%20width%3D1.5%2C%20height%3D0.55%2C%20fontsize%3D14%2C%20label%3D%3C%3Cb%3EScan%20Result%3C%2Fb%3E%3E%5D%3B%0A%20%22Activity%20Log%22%20%5Bshape%3Dbox%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23eff6ff%22%2C%20width%3D1.5%2C%20height%3D0.55%2C%20fontsize%3D14%2C%20label%3D%3C%3Cb%3EActivity%20Log%3C%2Fb%3E%3E%5D%3B%0A%20r0%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22belongs%20to%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22Medicine%22%20--%20r0%20%5Bheadlabel%3D%22%22%2C%20label%3D%22N%22%5D%3B%0A%20r0%20--%20%22Category%22%20%5Blabel%3D%221%22%5D%3B%0A%20r1%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22stocked%20as%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22Medicine%22%20--%20r1%20%5Bheadlabel%3D%22%22%2C%20label%3D%221%22%5D%3B%0A%20r1%20--%20%22Batch%22%20%5Blabel%3D%22N%22%5D%3B%0A%20r2%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22supplies%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22Supplier%22%20--%20r2%20%5Bheadlabel%3D%22%22%2C%20label%3D%221%22%5D%3B%0A%20r2%20--%20%22Batch%22%20%5Blabel%3D%22N%22%5D%3B%0A%20r3%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22delivers%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22Supplier%22%20--%20r3%20%5Bheadlabel%3D%22%22%2C%20label%3D%221%22%5D%3B%0A%20r3%20--%20%22Purchase%22%20%5Blabel%3D%22N%22%5D%3B%0A%20r4%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22records%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22User%22%20--%20r4%20%5Bheadlabel%3D%22%22%2C%20label%3D%221%22%5D%3B%0A%20r4%20--%20%22Purchase%22%20%5Blabel%3D%22N%22%5D%3B%0A%20r5%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22has%20line%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22Purchase%22%20--%20r5%20%5Bheadlabel%3D%22%22%2C%20label%3D%221%22%5D%3B%0A%20r5%20--%20%22Purchase%20Item%22%20%5Blabel%3D%22N%22%5D%3B%0A%20r6%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22adds%20to%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22Purchase%20Item%22%20--%20r6%20%5Bheadlabel%3D%22%22%2C%20label%3D%22N%22%5D%3B%0A%20r6%20--%20%22Batch%22%20%5Blabel%3D%221%22%5D%3B%0A%20r7%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22places%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22Customer%22%20--%20r7%20%5Bheadlabel%3D%22%22%2C%20label%3D%221%22%5D%3B%0A%20r7%20--%20%22Sale%22%20%5Blabel%3D%22N%22%5D%3B%0A%20r8%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22makes%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22User%22%20--%20r8%20%5Bheadlabel%3D%22%22%2C%20label%3D%221%22%5D%3B%0A%20r8%20--%20%22Sale%22%20%5Blabel%3D%22N%22%5D%3B%0A%20r9%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22has%20line%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22Sale%22%20--%20r9%20%5Bheadlabel%3D%22%22%2C%20label%3D%221%22%5D%3B%0A%20r9%20--%20%22Sale%20Item%22%20%5Blabel%3D%22N%22%5D%3B%0A%20r10%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22sold%20from%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22Sale%20Item%22%20--%20r10%20%5Bheadlabel%3D%22%22%2C%20label%3D%22N%22%5D%3B%0A%20r10%20--%20%22Batch%22%20%5Blabel%3D%221%22%5D%3B%0A%20r11%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22backed%20by%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22Sale%22%20--%20r11%20%5Bheadlabel%3D%22%22%2C%20label%3D%221%22%5D%3B%0A%20r11%20--%20%22Prescription%22%20%5Blabel%3D%22N%22%5D%3B%0A%20r12%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22holds%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22Customer%22%20--%20r12%20%5Bheadlabel%3D%22%22%2C%20label%3D%221%22%5D%3B%0A%20r12%20--%20%22Prescription%22%20%5Blabel%3D%22N%22%5D%3B%0A%20r13%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22returned%20in%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22Sale%22%20--%20r13%20%5Bheadlabel%3D%22%22%2C%20label%3D%221%22%5D%3B%0A%20r13%20--%20%22Sale%20Return%22%20%5Blabel%3D%22N%22%5D%3B%0A%20r14%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22processes%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22User%22%20--%20r14%20%5Bheadlabel%3D%22%22%2C%20label%3D%221%22%5D%3B%0A%20r14%20--%20%22Sale%20Return%22%20%5Blabel%3D%22N%22%5D%3B%0A%20r15%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22has%20line%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22Sale%20Return%22%20--%20r15%20%5Bheadlabel%3D%22%22%2C%20label%3D%221%22%5D%3B%0A%20r15%20--%20%22Return%20Item%22%20%5Blabel%3D%22N%22%5D%3B%0A%20r16%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22refers%20to%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22Return%20Item%22%20--%20r16%20%5Bheadlabel%3D%22%22%2C%20label%3D%22N%22%5D%3B%0A%20r16%20--%20%22Sale%20Item%22%20%5Blabel%3D%221%22%5D%3B%0A%20r17%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22performs%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22User%22%20--%20r17%20%5Bheadlabel%3D%22%22%2C%20label%3D%221%22%5D%3B%0A%20r17%20--%20%22Shelf%20Scan%22%20%5Blabel%3D%22N%22%5D%3B%0A%20r18%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22produces%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22Shelf%20Scan%22%20--%20r18%20%5Bheadlabel%3D%22%22%2C%20label%3D%221%22%5D%3B%0A%20r18%20--%20%22Scan%20Result%22%20%5Blabel%3D%22N%22%5D%3B%0A%20r19%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22matches%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22Scan%20Result%22%20--%20r19%20%5Bheadlabel%3D%22%22%2C%20label%3D%22N%22%5D%3B%0A%20r19%20--%20%22Medicine%22%20%5Blabel%3D%221%22%5D%3B%0A%20r20%20%5Bshape%3Ddiamond%2C%20style%3D%22filled%22%2C%20fillcolor%3D%22%23ffffff%22%2C%20color%3D%22%23334155%22%2C%20label%3D%22generates%22%2C%20fontsize%3D12%2C%20width%3D1.35%2C%20height%3D0.6%2C%20margin%3D0.02%5D%3B%0A%20%22User%22%20--%20r20%20%5Bheadlabel%3D%22%22%2C%20label%3D%221%22%5D%3B%0A%20r20%20--%20%22Activity%20Log%22%20%5Blabel%3D%22N%22%5D%3B%0A%7D)>>>>
+endobj
+25 0 obj
+<</Type /Annot
+/Subtype /Link
+/F 4
+/Border [0 0 0]
+/Rect [88.5 636.41998 180 649.16998]
+/A <</Type /Action
+/S /URI
+/URI (https://dreampuf.github.io/GraphvizOnline/#digraph%20S%20%7B%0A%20graph%20%5Brankdir%3DLR%2C%20splines%3Dtrue%2C%20nodesep%3D0.35%2C%20ranksep%3D1.1%2C%20pad%3D0.3%2C%20fontname%3D%22Inter%22%2C%20concentrate%3Dfalse%5D%3B%0A%20node%20%5Bshape%3Dplain%2C%20fontname%3D%22Inter%22%2C%20fontsize%3D12%5D%3B%0A%20edge%20%5Bcolor%3D%22%23475569%22%2C%20penwidth%3D1.2%2C%20arrowsize%3D0.8%5D%3B%0A%20profiles%20%5Blabel%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%225%22%20color%3D%22%2394a3b8%22%20bgcolor%3D%22white%22%3E%3Ctr%3E%3Ctd%20colspan%3D%223%22%20bgcolor%3D%22%231e3a8a%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22white%22%3E%3Cb%3E%20%20profiles%20%20%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22id%22%20align%3D%22left%22%3E%3Cb%3Eid%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Euuid%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23b45309%22%3E%3Cb%3EPK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22full_name%22%20align%3D%22left%22%3Efull_name%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22full_name_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22role%22%20align%3D%22left%22%3Erole%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Euser_role%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22role_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22created_at%22%20align%3D%22left%22%3Ecreated_at%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etimestamptz%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22created_at_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%20categories%20%5Blabel%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%225%22%20color%3D%22%2394a3b8%22%20bgcolor%3D%22white%22%3E%3Ctr%3E%3Ctd%20colspan%3D%223%22%20bgcolor%3D%22%231e3a8a%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22white%22%3E%3Cb%3E%20%20categories%20%20%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22id%22%20align%3D%22left%22%3E%3Cb%3Eid%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23b45309%22%3E%3Cb%3EPK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22name%22%20align%3D%22left%22%3Ename%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22name_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23047857%22%3E%3Cb%3EUK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%20suppliers%20%5Blabel%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%225%22%20color%3D%22%2394a3b8%22%20bgcolor%3D%22white%22%3E%3Ctr%3E%3Ctd%20colspan%3D%223%22%20bgcolor%3D%22%231e3a8a%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22white%22%3E%3Cb%3E%20%20suppliers%20%20%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22id%22%20align%3D%22left%22%3E%3Cb%3Eid%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23b45309%22%3E%3Cb%3EPK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22name%22%20align%3D%22left%22%3Ename%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22name_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22phone%22%20align%3D%22left%22%3Ephone%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22phone_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22email%22%20align%3D%22left%22%3Eemail%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22email_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22address%22%20align%3D%22left%22%3Eaddress%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22address_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22created_at%22%20align%3D%22left%22%3Ecreated_at%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etimestamptz%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22created_at_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%20medicines%20%5Blabel%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%225%22%20color%3D%22%2394a3b8%22%20bgcolor%3D%22white%22%3E%3Ctr%3E%3Ctd%20colspan%3D%223%22%20bgcolor%3D%22%231e3a8a%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22white%22%3E%3Cb%3E%20%20medicines%20%20%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22id%22%20align%3D%22left%22%3E%3Cb%3Eid%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23b45309%22%3E%3Cb%3EPK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22name%22%20align%3D%22left%22%3Ename%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22name_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22generic_name%22%20align%3D%22left%22%3Egeneric_name%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22generic_name_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22strength%22%20align%3D%22left%22%3Estrength%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22strength_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22dosage_form%22%20align%3D%22left%22%3Edosage_form%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22dosage_form_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22category_id%22%20align%3D%22left%22%3Ecategory_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22category_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22barcode%22%20align%3D%22left%22%3Ebarcode%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22barcode_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23047857%22%3E%3Cb%3EUK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22reorder_level%22%20align%3D%22left%22%3Ereorder_level%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Eint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22reorder_level_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22created_at%22%20align%3D%22left%22%3Ecreated_at%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etimestamptz%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22created_at_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%20batches%20%5Blabel%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%225%22%20color%3D%22%2394a3b8%22%20bgcolor%3D%22white%22%3E%3Ctr%3E%3Ctd%20colspan%3D%223%22%20bgcolor%3D%22%231e3a8a%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22white%22%3E%3Cb%3E%20%20batches%20%20%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22id%22%20align%3D%22left%22%3E%3Cb%3Eid%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23b45309%22%3E%3Cb%3EPK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22medicine_id%22%20align%3D%22left%22%3Emedicine_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22medicine_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22supplier_id%22%20align%3D%22left%22%3Esupplier_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22supplier_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22batch_no%22%20align%3D%22left%22%3Ebatch_no%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22batch_no_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22mfg_date%22%20align%3D%22left%22%3Emfg_date%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Edate%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22mfg_date_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22expiry_date%22%20align%3D%22left%22%3Eexpiry_date%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Edate%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22expiry_date_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22quantity%22%20align%3D%22left%22%3Equantity%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Eint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22quantity_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22purchase_price%22%20align%3D%22left%22%3Epurchase_price%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Enumeric%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22purchase_price_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22sale_price%22%20align%3D%22left%22%3Esale_price%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Enumeric%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22sale_price_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22created_at%22%20align%3D%22left%22%3Ecreated_at%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etimestamptz%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22created_at_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%20purchases%20%5Blabel%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%225%22%20color%3D%22%2394a3b8%22%20bgcolor%3D%22white%22%3E%3Ctr%3E%3Ctd%20colspan%3D%223%22%20bgcolor%3D%22%231e3a8a%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22white%22%3E%3Cb%3E%20%20purchases%20%20%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22id%22%20align%3D%22left%22%3E%3Cb%3Eid%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23b45309%22%3E%3Cb%3EPK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22supplier_id%22%20align%3D%22left%22%3Esupplier_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22supplier_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22invoice_no%22%20align%3D%22left%22%3Einvoice_no%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22invoice_no_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22purchased_at%22%20align%3D%22left%22%3Epurchased_at%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etimestamptz%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22purchased_at_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22created_by%22%20align%3D%22left%22%3Ecreated_by%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Euuid%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22created_by_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%20purchase_items%20%5Blabel%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%225%22%20color%3D%22%2394a3b8%22%20bgcolor%3D%22white%22%3E%3Ctr%3E%3Ctd%20colspan%3D%223%22%20bgcolor%3D%22%231e3a8a%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22white%22%3E%3Cb%3E%20%20purchase_items%20%20%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22id%22%20align%3D%22left%22%3E%3Cb%3Eid%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23b45309%22%3E%3Cb%3EPK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22purchase_id%22%20align%3D%22left%22%3Epurchase_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22purchase_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22batch_id%22%20align%3D%22left%22%3Ebatch_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22batch_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22quantity%22%20align%3D%22left%22%3Equantity%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Eint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22quantity_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22unit_cost%22%20align%3D%22left%22%3Eunit_cost%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Enumeric%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22unit_cost_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%20customers%20%5Blabel%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%225%22%20color%3D%22%2394a3b8%22%20bgcolor%3D%22white%22%3E%3Ctr%3E%3Ctd%20colspan%3D%223%22%20bgcolor%3D%22%231e3a8a%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22white%22%3E%3Cb%3E%20%20customers%20%20%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22id%22%20align%3D%22left%22%3E%3Cb%3Eid%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23b45309%22%3E%3Cb%3EPK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22name%22%20align%3D%22left%22%3Ename%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22name_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22phone%22%20align%3D%22left%22%3Ephone%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22phone_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%20sales%20%5Blabel%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%225%22%20color%3D%22%2394a3b8%22%20bgcolor%3D%22white%22%3E%3Ctr%3E%3Ctd%20colspan%3D%223%22%20bgcolor%3D%22%231e3a8a%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22white%22%3E%3Cb%3E%20%20sales%20%20%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22id%22%20align%3D%22left%22%3E%3Cb%3Eid%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23b45309%22%3E%3Cb%3EPK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22invoice_no%22%20align%3D%22left%22%3Einvoice_no%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22invoice_no_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23047857%22%3E%3Cb%3EUK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22customer_id%22%20align%3D%22left%22%3Ecustomer_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22customer_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22discount%22%20align%3D%22left%22%3Ediscount%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Enumeric%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22discount_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22sold_at%22%20align%3D%22left%22%3Esold_at%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etimestamptz%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22sold_at_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22cashier_id%22%20align%3D%22left%22%3Ecashier_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Euuid%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22cashier_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%20sale_items%20%5Blabel%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%225%22%20color%3D%22%2394a3b8%22%20bgcolor%3D%22white%22%3E%3Ctr%3E%3Ctd%20colspan%3D%223%22%20bgcolor%3D%22%231e3a8a%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22white%22%3E%3Cb%3E%20%20sale_items%20%20%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22id%22%20align%3D%22left%22%3E%3Cb%3Eid%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23b45309%22%3E%3Cb%3EPK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22sale_id%22%20align%3D%22left%22%3Esale_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22sale_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22batch_id%22%20align%3D%22left%22%3Ebatch_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22batch_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22quantity%22%20align%3D%22left%22%3Equantity%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Eint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22quantity_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22unit_price%22%20align%3D%22left%22%3Eunit_price%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Enumeric%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22unit_price_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%20sale_returns%20%5Blabel%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%225%22%20color%3D%22%2394a3b8%22%20bgcolor%3D%22white%22%3E%3Ctr%3E%3Ctd%20colspan%3D%223%22%20bgcolor%3D%22%231e3a8a%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22white%22%3E%3Cb%3E%20%20sale_returns%20%20%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22id%22%20align%3D%22left%22%3E%3Cb%3Eid%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23b45309%22%3E%3Cb%3EPK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22sale_id%22%20align%3D%22left%22%3Esale_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22sale_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22reason%22%20align%3D%22left%22%3Ereason%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22reason_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22refund%22%20align%3D%22left%22%3Erefund%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Enumeric%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22refund_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22returned_at%22%20align%3D%22left%22%3Ereturned_at%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etimestamptz%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22returned_at_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22returned_by%22%20align%3D%22left%22%3Ereturned_by%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Euuid%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22returned_by_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%20sale_return_items%20%5Blabel%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%225%22%20color%3D%22%2394a3b8%22%20bgcolor%3D%22white%22%3E%3Ctr%3E%3Ctd%20colspan%3D%223%22%20bgcolor%3D%22%231e3a8a%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22white%22%3E%3Cb%3E%20%20sale_return_items%20%20%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22id%22%20align%3D%22left%22%3E%3Cb%3Eid%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23b45309%22%3E%3Cb%3EPK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22return_id%22%20align%3D%22left%22%3Ereturn_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22return_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22sale_item_id%22%20align%3D%22left%22%3Esale_item_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22sale_item_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22quantity%22%20align%3D%22left%22%3Equantity%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Eint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22quantity_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22amount%22%20align%3D%22left%22%3Eamount%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Enumeric%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22amount_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%20prescriptions%20%5Blabel%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%225%22%20color%3D%22%2394a3b8%22%20bgcolor%3D%22white%22%3E%3Ctr%3E%3Ctd%20colspan%3D%223%22%20bgcolor%3D%22%231e3a8a%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22white%22%3E%3Cb%3E%20%20prescriptions%20%20%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22id%22%20align%3D%22left%22%3E%3Cb%3Eid%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23b45309%22%3E%3Cb%3EPK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22sale_id%22%20align%3D%22left%22%3Esale_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22sale_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22customer_id%22%20align%3D%22left%22%3Ecustomer_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22customer_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22doctor_name%22%20align%3D%22left%22%3Edoctor_name%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22doctor_name_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22notes%22%20align%3D%22left%22%3Enotes%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22notes_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22image_path%22%20align%3D%22left%22%3Eimage_path%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22image_path_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22created_at%22%20align%3D%22left%22%3Ecreated_at%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etimestamptz%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22created_at_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%20shelf_scans%20%5Blabel%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%225%22%20color%3D%22%2394a3b8%22%20bgcolor%3D%22white%22%3E%3Ctr%3E%3Ctd%20colspan%3D%223%22%20bgcolor%3D%22%231e3a8a%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22white%22%3E%3Cb%3E%20%20shelf_scans%20%20%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22id%22%20align%3D%22left%22%3E%3Cb%3Eid%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23b45309%22%3E%3Cb%3EPK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22image_path%22%20align%3D%22left%22%3Eimage_path%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22image_path_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22shelf_label%22%20align%3D%22left%22%3Eshelf_label%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22shelf_label_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22scanned_by%22%20align%3D%22left%22%3Escanned_by%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Euuid%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22scanned_by_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22scanned_at%22%20align%3D%22left%22%3Escanned_at%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etimestamptz%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22scanned_at_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%20scan_results%20%5Blabel%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%225%22%20color%3D%22%2394a3b8%22%20bgcolor%3D%22white%22%3E%3Ctr%3E%3Ctd%20colspan%3D%223%22%20bgcolor%3D%22%231e3a8a%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22white%22%3E%3Cb%3E%20%20scan_results%20%20%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22id%22%20align%3D%22left%22%3E%3Cb%3Eid%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23b45309%22%3E%3Cb%3EPK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22scan_id%22%20align%3D%22left%22%3Escan_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22scan_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22medicine_id%22%20align%3D%22left%22%3Emedicine_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22medicine_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22detected_count%22%20align%3D%22left%22%3Edetected_count%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Eint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22detected_count_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22recorded_count%22%20align%3D%22left%22%3Erecorded_count%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Eint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22recorded_count_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22confidence%22%20align%3D%22left%22%3Econfidence%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ereal%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22confidence_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22ocr_expiry_date%22%20align%3D%22left%22%3Eocr_expiry_date%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Edate%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22ocr_expiry_date_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22confirmed%22%20align%3D%22left%22%3Econfirmed%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Eboolean%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22confirmed_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%20activity_logs%20%5Blabel%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%225%22%20color%3D%22%2394a3b8%22%20bgcolor%3D%22white%22%3E%3Ctr%3E%3Ctd%20colspan%3D%223%22%20bgcolor%3D%22%231e3a8a%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22white%22%3E%3Cb%3E%20%20activity_logs%20%20%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22id%22%20align%3D%22left%22%3E%3Cb%3Eid%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ebigint%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%23b45309%22%3E%3Cb%3EPK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22user_id%22%20align%3D%22left%22%3Euser_id%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Euuid%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22user_id_r%22%20align%3D%22left%22%3E%3Cfont%20color%3D%22%231d4ed8%22%3E%3Cb%3EFK%3C%2Fb%3E%3C%2Ffont%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22action%22%20align%3D%22left%22%3Eaction%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etext%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22action_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22details%22%20align%3D%22left%22%3Edetails%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Ejsonb%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22details_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%20port%3D%22created_at%22%20align%3D%22left%22%3Ecreated_at%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3E%3Cfont%20color%3D%22%2364748b%22%3Etimestamptz%3C%2Ffont%3E%3C%2Ftd%3E%3Ctd%20port%3D%22created_at_r%22%20align%3D%22left%22%3E%20%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%20categories%3Aid_r%20-%3E%20medicines%3Acategory_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20medicines%3Aid_r%20-%3E%20batches%3Amedicine_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20suppliers%3Aid_r%20-%3E%20batches%3Asupplier_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20suppliers%3Aid_r%20-%3E%20purchases%3Asupplier_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20profiles%3Aid_r%20-%3E%20purchases%3Acreated_by%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20purchases%3Aid_r%20-%3E%20purchase_items%3Apurchase_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20batches%3Aid_r%20-%3E%20purchase_items%3Abatch_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20customers%3Aid_r%20-%3E%20sales%3Acustomer_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20profiles%3Aid_r%20-%3E%20sales%3Acashier_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20sales%3Aid_r%20-%3E%20sale_items%3Asale_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20batches%3Aid_r%20-%3E%20sale_items%3Abatch_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20sales%3Aid_r%20-%3E%20sale_returns%3Asale_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20profiles%3Aid_r%20-%3E%20sale_returns%3Areturned_by%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20sale_returns%3Aid_r%20-%3E%20sale_return_items%3Areturn_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20sale_items%3Aid_r%20-%3E%20sale_return_items%3Asale_item_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20sales%3Aid_r%20-%3E%20prescriptions%3Asale_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20customers%3Aid_r%20-%3E%20prescriptions%3Acustomer_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20profiles%3Aid_r%20-%3E%20shelf_scans%3Ascanned_by%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20shelf_scans%3Aid_r%20-%3E%20scan_results%3Ascan_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20medicines%3Aid_r%20-%3E%20scan_results%3Amedicine_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%20profiles%3Aid_r%20-%3E%20activity_logs%3Auser_id%20%5Barrowhead%3Dcrow%2C%20arrowtail%3Dtee%2C%20dir%3Dboth%5D%3B%0A%7D)>>>>
+endobj
+26 0 obj
+<</Type /Annot
+/Subtype /Link
+/F 4
+/Border [0 0 0]
+/Rect [88.5 610.91998 247.5 623.66998]
+/A <</Type /Action
+/S /URI
+/URI (https://mermaid.live/edit#pako:eNqtWFtv2zYU_iuEh7y5Q9vEaZvHbuhLXgbs8mRAoKgjmy1FqiSV1XP833dIiRJF0Z29xggSh-f2nTul44qpClYPZHVzc-SS2wdy3K7sHhrYrh62q5Ia_LIejv6imtNSgEEasrWaN1QfflFCac_9E9T1fV17gYH4UekKdMTydnN_C2XM8gd8sxHD6_rNu7fUMwguIaLcvdts7j94ChOdsaA_ftn1pPp9TWs2I3nDPfXDHb0t33sqZVZNYhHenhAJRUAN30kqIiS3t3dvNpvt6nQ63dxsJehfOd1p2mwlwU-rVc0xShhK_7_7dB2vCP789ki2q0-PxCpCO7v_uTOgMZwTo8VokLoTopAUkzApQMZCKwHE_0LAVcPlmrR7qhvKuLFrwuUTSHTjUDRU0h3oNWHU7LlzKbLAGzCWNq39hzAN1EJVUNvTT_0fhoc7pfnch5LvuLS9Fwlgh5X8-ThTYrq2FWj7Gh3JUbtXMj2DhnKRnNGq0mDMVT42UHGGBfYD8HaAqeesyJCM1SB3dp8cV8pgXopa6WZhdAj6oUDrn1LrJdWuU8cYu48T0uBLthDwBOIq_0tq2f4S74fTEK8U3kAO2T6DHm0VUmHZdpJ_7YC0oEeNcXFWCJU09a5wX5Jj-NZyDM-c4mx_7ai03B5QvcQ4aFKCUH-T17Fi2TUuV6TtNNvjVCtw-jBY0g0VC9oF0QxqL4_ndwOGnawQAoYsjyKYm3CMQyYALA-j2gRjwS00lwOdxLKJ73Ob0OKsLGOMNWALpkwydHBuq-al5kUYQlRc3OFT0GdtFtpzgJe6GpyquGGqkzafMKNELlf9dI5VRrivzFMv8qI5ivogxqXBdlr-GDIfcSxVo-TSuIa6k1U-kr3xXOWPlGXpR7CvjGoQyg-9kKXrYkubqVBCb-L-Ypq3liv5Iik_V67DGnK3ndzeksqCSfuicTurpbNt9t8j0exB1IVhVF7cgDlDfpt6VYKW8Y7zOXfqk5QvWm9gSeHhMZaE6YS9IuBOKB_wc_vR0SqwwFyIkgnRFxhzK3xBw6AKwpSseQWSpbtQMV1k92Gp8HpIZS-pEdTMabzl8iesyUKo3QVe-xD7m2euipyyuHs_Yy-Xzle8oJn_e998Vq9eqWN0O3vArR5djcJOnxien71EuM84_igXgX-6jQ4WYv5oF2f4e_3Thj8jMV77BwNzgWktj_wj3Vl4Pqb72UlFuzeIBdwJrEgoTPsgMS3WAVm_FD2qaUqccyNiHrfVGCRPG-BHK8tHqJ9NZ2AnzCnkSXHgDTsnozqHeMYfLYbYwMgTOzBbEpNwgm2gLwEuAtAvh8SvoUBmMz_j2CJxS4lLEhjNYW9kHJkjqogjuBRPxyCVbz-VF8j0YIpsPo2c0DBrnMBqTVAHPtvyyr2fiF5LkPBe4uR48DFa_X6QDM-t7gBPutaNxOGRfDg-_QuDjWPZ)>>>>
+endobj
+27 0 obj
+<</Type /Annot
+/Subtype /Link
+/F 4
+/Border [0 0 0]
+/Rect [88.5 598.16998 129.75 610.91998]
+/A <</Type /Action
+/S /URI
+/URI (https://mermaid.live/edit#pako:eNqtWFtv2zYU_iuEh7y5Q9vEaZvHbuhLXgbs8mRAoKgjmy1FqiSV1XP833dIiRJF0Z29xggSh-f2nTul44qpClYPZHVzc-SS2wdy3K7sHhrYrh62q5Ia_LIejv6imtNSgEEasrWaN1QfflFCac_9E9T1fV17gYH4UekKdMTydnN_C2XM8gd8sxHD6_rNu7fUMwguIaLcvdts7j94ChOdsaA_ftn1pPp9TWs2I3nDPfXDHb0t33sqZVZNYhHenhAJRUAN30kqIiS3t3dvNpvt6nQ63dxsJehfOd1p2mwlwU-rVc0xShhK_7_7dB2vCP789ki2q0-PxCpCO7v_uTOgMZwTo8VokLoTopAUkzApQMZCKwHE_0LAVcPlmrR7qhvKuLFrwuUTSHTjUDRU0h3oNWHU7LlzKbLAGzCWNq39hzAN1EJVUNvTT_0fhoc7pfnch5LvuLS9Fwlgh5X8-ThTYrq2FWj7Gh3JUbtXMj2DhnKRnNGq0mDMVT42UHGGBfYD8HaAqeesyJCM1SB3dp8cV8pgXopa6WZhdAj6oUDrn1LrJdWuU8cYu48T0uBLthDwBOIq_0tq2f4S74fTEK8U3kAO2T6DHm0VUmHZdpJ_7YC0oEeNcXFWCJU09a5wX5Jj-NZyDM-c4mx_7ai03B5QvcQ4aFKCUH-T17Fi2TUuV6TtNNvjVCtw-jBY0g0VC9oF0QxqL4_ndwOGnawQAoYsjyKYm3CMQyYALA-j2gRjwS00lwOdxLKJ73Ob0OKsLGOMNWALpkwydHBuq-al5kUYQlRc3OFT0GdtFtpzgJe6GpyquGGqkzafMKNELlf9dI5VRrivzFMv8qI5ivogxqXBdlr-GDIfcSxVo-TSuIa6k1U-kr3xXOWPlGXpR7CvjGoQyg-9kKXrYkubqVBCb-L-Ypq3liv5Iik_V67DGnK3ndzeksqCSfuicTurpbNt9t8j0exB1IVhVF7cgDlDfpt6VYKW8Y7zOXfqk5QvWm9gSeHhMZaE6YS9IuBOKB_wc_vR0SqwwFyIkgnRFxhzK3xBw6AKwpSseQWSpbtQMV1k92Gp8HpIZS-pEdTMabzl8iesyUKo3QVe-xD7m2euipyyuHs_Yy-Xzle8oJn_e998Vq9eqWN0O3vArR5djcJOnxien71EuM84_igXgX-6jQ4WYv5oF2f4e_3Thj8jMV77BwNzgWktj_wj3Vl4Pqb72UlFuzeIBdwJrEgoTPsgMS3WAVm_FD2qaUqccyNiHrfVGCRPG-BHK8tHqJ9NZ2AnzCnkSXHgDTsnozqHeMYfLYbYwMgTOzBbEpNwgm2gLwEuAtAvh8SvoUBmMz_j2CJxS4lLEhjNYW9kHJkjqogjuBRPxyCVbz-VF8j0YIpsPo2c0DBrnMBqTVAHPtvyyr2fiF5LkPBe4uR48DFa_X6QDM-t7gBPutaNxOGRfDg-_QuDjWPZ)>>>>
+endobj
+28 0 obj
+<</Type /Annot
+/Subtype /Link
+/F 4
+/Border [0 0 0]
+/Rect [88.5 572.66998 181.5 585.41998]
+/A <</Type /Action
+/S /URI
+/URI (https://www.plantuml.com/plantuml/uml/~h407374617274756d6c0a6c65667420746f20726967687420646972656374696f6e0a736b696e706172616d20736861646f77696e672066616c73650a736b696e706172616d2064656661756c74466f6e744e616d6520417269616c0a736b696e706172616d2075736563617365207b0a20204261636b67726f756e64436f6c6f7220234546463646460a2020426f72646572436f6c6f7220233235363345420a7d0a736b696e706172616d2072656374616e676c65207b0a2020426f72646572436f6c6f7220233634373438420a7d0a6163746f72202253746166662028616e7920726f6c6529222061732053746166660a6163746f7220436173686965720a6163746f7220506861726d61636973740a6163746f722022496e76656e746f7279204d616e616765722220617320496e760a6163746f72202241646d696e202f204f776e6572222061732041646d696e0a72656374616e676c652022414920536572766963655c6e28594f4c4f76382c204f43522922203c3c73797374656d3e3e2061732041490a0a43617368696572202d75702d7c3e2053746166660a496e76202d75702d7c3e2053746166660a506861726d6163697374202d75702d7c3e20436173686965720a41646d696e202d75702d7c3e20496e760a41646d696e202d75702d7c3e20506861726d61636973740a0a72656374616e676c652022536d61727420506861726d616379204d616e6167656d656e742053797374656d22207b0a20207573656361736520224c6f6720696e202f206c6f67206f757422206173205543310a2020757365636173652022566965772064617368626f61726422206173205543320a2020757365636173652022566965772065787069727920616c6572747322206173205543330a2020757365636173652022566965772073616c657320686973746f72795c6e616e6420696e766f6963657322206173205543340a20207573656361736520224d616b6520612073616c652028504f532922206173205543350a20207573656361736520225265636f726420707265736372697074696f6e22206173205543360a202075736563617365202250726f636573732072657475726e5c6e616e6420726566756e6422206173205543370a20207573656361736520224d616e616765206d65646963696e65735c6e616e64206261746368657322206173205543380a20207573656361736520225265636f72642070757263686173655c6e66726f6d20737570706c69657222206173205543390a20207573656361736520224d616e61676520737570706c696572735c6e616e642063617465676f726965732220617320554331300a20207573656361736520225772697465206f66665c6e657870697265642073746f636b2220617320554331310a202075736563617365202247656e6572617465207265706f7274735c6e616e64205044462220617320554331320a20207573656361736520225363616e207368656c6620746f5c6e636f756e74207061636b732220617320554331330a2020757365636173652022526561642065787069727920646174655c6e66726f6d207061636b2070686f746f2220617320554331340a20207573656361736520224d616e6167652073746166665c6e6163636f756e747320616e6420726f6c65732220617320554331350a202075736563617365202256696577206163746976697479206c6f672220617320554331360a7d0a0a5374616666202d2d3e205543310a5374616666202d2d3e205543320a5374616666202d2d3e205543330a5374616666202d2d3e205543340a43617368696572202d2d3e205543350a554336202e3e20554335203a203c3c657874656e643e3e0a506861726d6163697374202d2d3e205543370a506861726d6163697374202d2d3e20554331320a506861726d6163697374202d2d3e20554331330a506861726d6163697374202d2d3e20554331340a496e76202d2d3e205543380a496e76202d2d3e205543390a496e76202d2d3e20554331300a496e76202d2d3e20554331310a496e76202d2d3e20554331320a496e76202d2d3e20554331330a496e76202d2d3e20554331340a41646d696e202d2d3e20554331350a41646d696e202d2d3e20554331360a55433133202d2d3e2041490a55433134202d2d3e2041490a40656e64756d6c0a)>>>>
+endobj
+29 0 obj
+<</Type /Annot
+/Subtype /Link
+/F 4
+/Border [0 0 0]
+/Rect [88.5 540.41998 161.25 553.16998]
+/A <</Type /Action
+/S /URI
+/URI (https://mermaid.live/edit#pako:eNqtV21vGjkQ_ivWniIlPRI1TUhbVEUiJHflBISDpFIlpJPxzoJVr01tb1oU8d9vvK9edpsmavkA7DyP580zY-9jwFQIQY8EBwePXHLbI4-LwK4hhkXQWwRLavBPJxd9oprTpQCDGNI2msdUbwdKKJ2y_4AouoiidEEOXikdgvYob7oXZ7D0KXfw3XqE19Hp2zc0JQguwUPO33a7F-9ThInEWNBXX1YZFL2LaMRqUGo4Q9-f07PluxSlzKpqmedvBniLPEcNX0kqPE_Ozs5Pu91FsNvtDg4WkglqzDWnK03jhST4CbkGZrmSZDTLJCmHTLWKuABMcip0nz_v74fXhIeeZG41lysSJUJMKO5EhcwULtb45clYojVIe29AO_jwiMxKws43ni72LH_4ADKJQVPn6OVlBfSvx8NJ9Tj92J-N-4Ph_K6SDSefbiZ3t7PP_437k_7fN7MKGvTnH4eFoObAgFpYKb2thS8UhtoWvixDrymZJ5uN4KBfqsSXbtZKtoghplw0xTQMNRjT4ssYQs6wSH_FlxVI0JxNWkFjcWtXdt1EQmXoCv5SOm5iS6pdW3sAl5ZoSKt7BA_gB5kY19L_JlRabrdYPcj1V5qR-ja3in1BaKmUaEnDFbVs_bwcLB11ojzgGouCxNHK_e6L4fuG6-0e4mL5mrvrice4pVuySTRb49CaYkqhgRoqGkhIt2YEkW1EnhmfW2oTg-CN9-ixvmlu4TaKDo9aEjPNvXlebrh8UOhbIzt3PIYysLDv-8g0IKEwc2jy3ugQdCo2R8TZesKvIbJqvj2Z2wTPh4Eytq2zceaq-Lc1Zb3hqfiFBGauh9wwldS2t8ysUaItqc7sYZrGDmF5eJ1SkZ_adJFVlgosk9SeJ5dg69JGbC_fBK-EG9pmYBMtn5cvjNMo2TChIUpk2JYqnSrfq8FMmKbL9Vdee51c-w9rsHL2ZQmgcbWR9aLGIc0036TH7mPbxHRHfPuclcqCaSmoGGfslBbzt-7_GkQ0Z_SZud5TVRvyTtOILmtjuSpPNOGlvO4DYjMwibCN_IVg8QYC4WCv7LOTgLmjoIFFQlFLmJIRD0GyxjhWTN-0TWR3LGTLdAxhi599vAs94GaO1KptZ2h6VfLk_8xvJy4CPI5NW06yDt3PSXG5Oj6-9K5A5aVjEbw-OTldBEQdH-PDK_xXnN8ZszzNF4GjvSpp6fmWccrbR6ntJ6wapZi7ub_F6eDbOz058ZmuN-rstFsydS7QbK1nuxzFTQ9dy-UOupnaYraYRxXrZ-Y8TTU7WWtXnHwu_cBmNQj2V7Tab7rZEq0_D3Ji2bL7O1w1Us6sGsu3nZuol01Rdi1JID3CqFljJTxJLQuhl7emeVpzGUYvnQ5Ps_3e65EN6AjvjLgk6JAAywSvvKF7__Ne-0jx3rdzHJpYNd9KhnKrExzvQbIJsafy951cvPsfI64_fA)>>>>
+endobj
+30 0 obj
+<</Type /Annot
+/Subtype /Link
+/F 4
+/Border [0 0 0]
+/Rect [88.5 502.16998 244.5 514.91998]
+/A <</Type /Action
+/S /URI
+/URI (https://mermaid.live/edit#pako:eNp1VNtq4zAQ_RXhJZCwLr2k6Y0SSFMWAl1ammVhWe_DWB4lIrJkJDnbUPLvHUt26jzUT_KcM5dzNOg94abA5I4lg8G71NLfsfcs8WssMUvusiQHR4e0Df0GKyFX6AgjWmVlCXY3N8rYwP6GQlwJERJa8MHYAm2PcjG5GmPep_zCN98jnInz6wsIBCU19pDL68nk6jYgXNXOo33YrCIkbgQIfgSFxhG9vYRxfhNQ4N58pvXmjUAvqTeokysNqjfJeHx5PplkyX6_HwwyLZT5z9dgPXt6zTSjb-lBiL9Z8kLREvguBu5zezodzopS6pS1kHQ-DfGF3qKmGXbsJ2hYoU3ZHNxaoh1lyb9Ydk7STImWKnfHA7asq0rJgHXHAzZbUHS2YEu0W8kxzvHn-el5e8O-s-f562eLl7PhMEvOAuU-ny7LRlYnI0TjeCUNG36XO7K7vD_Np1kyGmW6ZwA7OWF0i2bV6C2xkJwulIEuWA6er1mBHqRyUX9VW_LQ4SHKcqkUk1S8ZVj0tdUEuDUqwaq18YZWkbpMaexu_Ni0IOtyA7ZIGSi0nrKk3hoSfyhWGQqz4cvjjxGV5KCZRVcr35UMEo59j7U7JY6B22DBhLGtBCrAray8NCS4gl1j0hcD0vJrT8ntVCk1F7UuWvbhdo-uNma67q9NDYYSnW--aGUxrDUb0ppG4ogp2rtOZ7ctR0nR41NSwTfR6pY-W3Q71QppCNzUuvEY3ypJG1yAx_7NJCkj12iFZNG8Nb0nhnVvzL7hQO3Ncqc5xb2tyZSkrppajxJWFso2vP8AHJeDLg)>>>>
+endobj
+31 0 obj
+<</Type /Annot
+/Subtype /Link
+/F 4
+/Border [0 0 0]
+/Rect [88.5 470.66998 146.25 483.41998]
+/A <</Type /Action
+/S /URI
+/URI (https://dreampuf.github.io/GraphvizOnline/#digraph%20G%20%7B%0Agraph%20%5Brankdir%3DLR%20nodesep%3D0.35%20ranksep%3D1.1%20splines%3Dtrue%20bgcolor%3Dwhite%20pad%3D0.3%20fontname%3D%22Inter%2C%20Segoe%20UI%2C%20Arial%22%20fontsize%3D13%5D%3B%0Anode%20%5Bfontname%3D%22Inter%2C%20Segoe%20UI%2C%20Arial%22%20fontsize%3D13%20fontcolor%3D%22%230f172a%22%5D%3B%20edge%20%5Bfontname%3D%22Inter%2C%20Segoe%20UI%2C%20Arial%22%20fontsize%3D11%20color%3D%22%23475569%22%20fontcolor%3D%22%231e293b%22%20arrowsize%3D0.7%5D%3B%0A%22Staff%22%20%5Bshape%3Dbox%20style%3D%22filled%22%20fillcolor%3D%22%23e2e8f0%22%20color%3D%22%23334155%22%20penwidth%3D1.4%20margin%3D%220.2%2C0.12%22%20label%3D%22Pharmacy%20Staff%22%5D%3B%0A%22Customer%22%20%5Bshape%3Dbox%20style%3D%22filled%22%20fillcolor%3D%22%23e2e8f0%22%20color%3D%22%23334155%22%20penwidth%3D1.4%20margin%3D%220.2%2C0.12%22%20label%3D%22Customer%22%5D%3B%0A%22Supplier%22%20%5Bshape%3Dbox%20style%3D%22filled%22%20fillcolor%3D%22%23e2e8f0%22%20color%3D%22%23334155%22%20penwidth%3D1.4%20margin%3D%220.2%2C0.12%22%20label%3D%22Supplier%22%5D%3B%0A%22AI%22%20%5Bshape%3Dbox%20style%3D%22filled%22%20fillcolor%3D%22%23e2e8f0%22%20color%3D%22%23334155%22%20penwidth%3D1.4%20margin%3D%220.2%2C0.12%22%20label%3D%22AI%20Service%22%5D%3B%0A%22P1%22%20%5Bshape%3Dplain%20label%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%226%22%20style%3D%22rounded%22%20color%3D%22%232563eb%22%20bgcolor%3D%22%23eff6ff%22%3E%3Ctr%3E%3Ctd%20bgcolor%3D%22%23dbeafe%22%3E%3Cb%3E1.0%3C%2Fb%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%3EAuthenticate%20user%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%22P8%22%20%5Bshape%3Dplain%20label%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%226%22%20style%3D%22rounded%22%20color%3D%22%232563eb%22%20bgcolor%3D%22%23eff6ff%22%3E%3Ctr%3E%3Ctd%20bgcolor%3D%22%23dbeafe%22%3E%3Cb%3E8.0%3C%2Fb%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%3EManage%20staff%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%22P2%22%20%5Bshape%3Dplain%20label%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%226%22%20style%3D%22rounded%22%20color%3D%22%232563eb%22%20bgcolor%3D%22%23eff6ff%22%3E%3Ctr%3E%3Ctd%20bgcolor%3D%22%23dbeafe%22%3E%3Cb%3E2.0%3C%2Fb%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%3EManage%20inventory%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%22P3%22%20%5Bshape%3Dplain%20label%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%226%22%20style%3D%22rounded%22%20color%3D%22%232563eb%22%20bgcolor%3D%22%23eff6ff%22%3E%3Ctr%3E%3Ctd%20bgcolor%3D%22%23dbeafe%22%3E%3Cb%3E3.0%3C%2Fb%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%3ERecord%20purchases%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%22P4%22%20%5Bshape%3Dplain%20label%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%226%22%20style%3D%22rounded%22%20color%3D%22%232563eb%22%20bgcolor%3D%22%23eff6ff%22%3E%3Ctr%3E%3Ctd%20bgcolor%3D%22%23dbeafe%22%3E%3Cb%3E4.0%3C%2Fb%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%3EProcess%20sales%3Cbr%2F%3Eand%20returns%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%22P5%22%20%5Bshape%3Dplain%20label%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%226%22%20style%3D%22rounded%22%20color%3D%22%232563eb%22%20bgcolor%3D%22%23eff6ff%22%3E%3Ctr%3E%3Ctd%20bgcolor%3D%22%23dbeafe%22%3E%3Cb%3E5.0%3C%2Fb%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%3EMonitor%20expiry%3Cbr%2F%3Eand%20stock%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%22P6%22%20%5Bshape%3Dplain%20label%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%226%22%20style%3D%22rounded%22%20color%3D%22%232563eb%22%20bgcolor%3D%22%23eff6ff%22%3E%3Ctr%3E%3Ctd%20bgcolor%3D%22%23dbeafe%22%3E%3Cb%3E6.0%3C%2Fb%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%3EShelf%20scan%3Cbr%2F%3Eand%20OCR%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%22P7%22%20%5Bshape%3Dplain%20label%3D%3C%3Ctable%20border%3D%221%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%226%22%20style%3D%22rounded%22%20color%3D%22%232563eb%22%20bgcolor%3D%22%23eff6ff%22%3E%3Ctr%3E%3Ctd%20bgcolor%3D%22%23dbeafe%22%3E%3Cb%3E7.0%3C%2Fb%3E%3C%2Ftd%3E%3C%2Ftr%3E%3Ctr%3E%3Ctd%3EGenerate%20reports%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%22D1%22%20%5Bshape%3Dplain%20label%3D%3C%3Ctable%20border%3D%221%22%20sides%3D%22tbl%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%227%22%20color%3D%22%23475569%22%20bgcolor%3D%22%23f8fafc%22%3E%3Ctr%3E%3Ctd%20border%3D%221%22%20sides%3D%22r%22%20color%3D%22%23475569%22%3E%3Cb%3ED1%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3EUsers%20and%20roles%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%22D2%22%20%5Bshape%3Dplain%20label%3D%3C%3Ctable%20border%3D%221%22%20sides%3D%22tbl%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%227%22%20color%3D%22%23475569%22%20bgcolor%3D%22%23f8fafc%22%3E%3Ctr%3E%3Ctd%20border%3D%221%22%20sides%3D%22r%22%20color%3D%22%23475569%22%3E%3Cb%3ED2%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3EMedicines%20and%20batches%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%22D3%22%20%5Bshape%3Dplain%20label%3D%3C%3Ctable%20border%3D%221%22%20sides%3D%22tbl%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%227%22%20color%3D%22%23475569%22%20bgcolor%3D%22%23f8fafc%22%3E%3Ctr%3E%3Ctd%20border%3D%221%22%20sides%3D%22r%22%20color%3D%22%23475569%22%3E%3Cb%3ED3%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3ESuppliers%20and%20purchases%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%22D4%22%20%5Bshape%3Dplain%20label%3D%3C%3Ctable%20border%3D%221%22%20sides%3D%22tbl%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%227%22%20color%3D%22%23475569%22%20bgcolor%3D%22%23f8fafc%22%3E%3Ctr%3E%3Ctd%20border%3D%221%22%20sides%3D%22r%22%20color%3D%22%23475569%22%3E%3Cb%3ED4%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3ESales%2C%20returns%2C%20customers%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%22D5%22%20%5Bshape%3Dplain%20label%3D%3C%3Ctable%20border%3D%221%22%20sides%3D%22tbl%22%20cellborder%3D%220%22%20cellspacing%3D%220%22%20cellpadding%3D%227%22%20color%3D%22%23475569%22%20bgcolor%3D%22%23f8fafc%22%3E%3Ctr%3E%3Ctd%20border%3D%221%22%20sides%3D%22r%22%20color%3D%22%23475569%22%3E%3Cb%3ED5%3C%2Fb%3E%3C%2Ftd%3E%3Ctd%20align%3D%22left%22%3EScans%20and%20photos%3C%2Ftd%3E%3C%2Ftr%3E%3C%2Ftable%3E%3E%5D%3B%0A%7Brank%3Dsame%3B%20Staff%3B%20Supplier%3B%20Customer%3B%20Staff%20-%3E%20Supplier%20-%3E%20Customer%20%5Bstyle%3Dinvis%5D%7D%0A%7Brank%3Dsame%3B%20P1%3B%20P8%3B%20P6%3B%20P2%3B%20P5%3B%20P3%3B%20P4%3B%20P7%3B%20P1-%3EP8-%3EP6-%3EP2-%3EP5-%3EP3-%3EP4-%3EP7%20%5Bstyle%3Dinvis%5D%7D%0A%7Brank%3Dsame%3B%20D1%3B%20D5%3B%20AI%3B%20D2%3B%20D3%3B%20D4%3B%20D1-%3ED5-%3EAI-%3ED2-%3ED3-%3ED4%20%5Bstyle%3Dinvis%5D%7D%0A%22Staff%22%20-%3E%20%22P1%22%20%5Blabel%3D%22email%2C%20password%22%5D%3B%0A%22Staff%22%20-%3E%20%22P1%22%20%5Blabel%3D%22session%22%20dir%3Dback%5D%3B%0A%22P1%22%20-%3E%20%22D1%22%20%5Blabel%3D%22read%20role%22%5D%3B%0A%22Staff%22%20-%3E%20%22P8%22%20%5Blabel%3D%22new%20account%2C%20role%22%5D%3B%0A%22P8%22%20-%3E%20%22D1%22%20%5Blabel%3D%22profile%22%5D%3B%0A%22Staff%22%20-%3E%20%22P6%22%20%5Blabel%3D%22shelf%20photo%22%5D%3B%0A%22P6%22%20-%3E%20%22D5%22%20%5Blabel%3D%22scan%20result%22%5D%3B%0A%22P6%22%20-%3E%20%22AI%22%20%5Blabel%3D%22photo%22%5D%3B%0A%22P6%22%20-%3E%20%22AI%22%20%5Blabel%3D%22counts%2C%20dates%22%20dir%3Dback%5D%3B%0A%22Staff%22%20-%3E%20%22P2%22%20%5Blabel%3D%22medicine%2C%20batch%20details%22%5D%3B%0A%22P2%22%20-%3E%20%22D2%22%20%5Blabel%3D%22records%22%5D%3B%0A%22Staff%22%20-%3E%20%22P5%22%20%5Blabel%3D%22alerts%22%20dir%3Dback%5D%3B%0A%22P5%22%20-%3E%20%22D2%22%20%5Blabel%3D%22expiry%2C%20quantity%22%20dir%3Dback%5D%3B%0A%22P5%22%20-%3E%20%22D2%22%20%5Blabel%3D%22write%20off%22%5D%3B%0A%22Supplier%22%20-%3E%20%22P3%22%20%5Blabel%3D%22invoice%2C%20stock%22%5D%3B%0A%22P3%22%20-%3E%20%22D3%22%20%5Blabel%3D%22purchase%22%5D%3B%0A%22P3%22%20-%3E%20%22D2%22%20%5Blabel%3D%22new%20batches%22%5D%3B%0A%22Customer%22%20-%3E%20%22P4%22%20%5Blabel%3D%22bill%20items%2C%20prescription%22%5D%3B%0A%22Customer%22%20-%3E%20%22P4%22%20%5Blabel%3D%22invoice%2C%20refund%22%20dir%3Dback%5D%3B%0A%22P4%22%20-%3E%20%22D4%22%20%5Blabel%3D%22sale%2C%20return%22%5D%3B%0A%22P4%22%20-%3E%20%22D2%22%20%5Blabel%3D%22stock%20out%20%2F%20in%22%5D%3B%0A%22Staff%22%20-%3E%20%22P7%22%20%5Blabel%3D%22PDF%20reports%22%20dir%3Dback%5D%3B%0A%22P7%22%20-%3E%20%22D4%22%20%5Blabel%3D%22sales%20data%22%20dir%3Dback%5D%3B%0Alabelloc%3Db%3B%20label%3D%22D6%20Activity%20log%3A%20processes%202.0%2C%203.0%2C%204.0%2C%205.0%20and%208.0%20also%20write%20one%20row%20to%20D6%20for%20every%20change%20\(not%20drawn%2C%20to%20keep%20the%20diagram%20readable\).%22%3B%0A%7D)>>>>
+endobj
+32 0 obj
+<</Type /Annot
+/Subtype /Link
+/F 4
+/Border [0 0 0]
+/Rect [88.5 438.41998 192 451.16998]
+/A <</Type /Action
+/S /URI
+/URI (https://mermaid.live/edit#pako:eNqNVX9v2zYQ_SoHDQEczGmWJk5TYwiguFmawYtdy2kyVMNASSebC0VqJBXHCPzddyTVVQoQIPrDoHnvfvC9O_I5ylWB0Riivb1nLrkdw3Ma2TVWmEbjNMqYocWw3frKNGeZQEM2gtWaV0xvJ0oo7dE_YVmelqV3aI0XSheoO5D3o9NjzLqQJT7ZDuCX8ujDe-YBgkvsWE4-jEanH70lF42xqC8eVsFUnpWszHsmnzhYP56w4-zMW1lu1Q-3Tr3B0HHqFGr4SjLRqeT4-ORoNEqj3W63t5fKUqhNvmbawnSRSqDPNNlKs3oNE8FR2m9pFBZp9FcAuO-Ctu8wg0yrjUENh8ClsUwILIDVNQzmd_H-r5k-PJ-stapwCJfFin4TVpIQ3lCgebCqBiYLqNdK4v8JUBYvSvmKOkdBOcMCBmtlLJer_V5RBdeYW64kLC9-7M7vyW-u1dPWpx0YNMZhNJYazbofYpFMCH1Dsr77x8DRKcR0mIVqSBXvnaB-pONOVFVTxdIaGNRshaYfJYkpSAuNfUUm5C6VrswYDBPERd1oYt7QSqNttBx6DLFYlkMosFJQMMv6kef3cHBw7srs1UybB5T1NfqSpmZuHFxV7RIGuVBN8RYC49vlZ_KMG7sOp8CKcQE_Q82M2VDbDeH3u-ULHi-TpaOdZFq5NcTz6_5Brr4NWrvG5MvUR7Z-QofwyHFjAh0LtYEpPpLmCeaN5nYb9stGBmLHkGtkFv_2pHpbu_GSX49Io_2uUEtXRULjQyIG-tcoStePVrUV1NQluea1z9Z39ydzesyvXqM-vnbUXYPrBp4T7b8xY4mMIcy3lrr-LQJ8unRcHhZoyehr-nM2nT2ewWB2c3MPi0ZaXmE_0myycD4q14f4VHMdmn_Bal6QicSj3kJSUBt3abw6eEvNuKRAf9BVK8C6fzR2MFBl6W64fs7JbBq7i-FKqZVAGhLBMria3_rUt4K8xdby3EAov9U3U-4OAsKiMP1SwvKCKIY0-rxczpM0CnzfB1MSBxs1ECg3bR4Eg9CPYVRIowAOc0LofxvU3L0ELwA-2rnv9374phaKFaErWq-eD0G8jWglaeEBty2KlHsLjBQJMM9gQGZo7Dsl5VM3VDSEqEJN81e4h6_z3sH3B2_nMKyxKtnKnPatbmgC6AhO8E-cka5Vu737D3iKOzU)>>>>
+endobj
+33 0 obj
+<</Type /Annot
+/Subtype /Link
+/F 4
+/Border [0 0 0]
+/Rect [88.5 400.16998 218.25 412.91998]
+/A <</Type /Action
+/S /URI
+/URI (https://mermaid.live/edit#pako:eNptVF1P2zAU_StXmSoVqWyDUj7ygNRQNDGhiq0wXvJyk1ynHo7d2Q4dQv3vu05SGlby5Nxz7rknx7Ffo9wUFMUQDQavUksfw2sa-SVVlEZxGmXoeDHqSr_QSswUOcaYtrKyQvtyZZSxDfsTCXEqRNPQgYmxBdke5XhyOqasT7mnv75H-CqOzo6xISipqYecnE0mpxcNkqvaebLJU9lC4lygyN9BzeAWvTjBcXbeoJh7s2vr-W2BXlPPqJOlRtVzMh6fHE0mabTZbAaDVDv6U5POaSaxtFilGvjB2htdVxnrte9hADwAOlh4FAIq2oErtF7mcoXaQxIoiTVr9xE6D-icI_v828FwQfaZLExzL40-2GdPm3H1CsNGwrT2y33OLHDujPOlpcWP25bwcHh5mcRwrTlKoAqlAtQF9zm35pBGsLLkWJqTAanbnoR75jGEtG70UBhbdY7mDEy3wKP0y7tOZtgoj95kOz4qD4_W6LKbzLltGS0hPNPDdhxZa-yuPD9snWeYP4E38EWZUmpY81RO3DksaUdOAvkhhjS60c-oZAEtO7dUkPYSFf_qLZ0UB3hlrKXc75twrMw7AMPvj_cQBIx5knSwb4uFZZBorBXolpnB_ld1GX67vv8QDknOwjgVNKxRBMKainfDCMkHE4Y_bxcxmLVmcN2bP-uMhpZ9V2-T2pyMVi_AJ55TL1nTCH5B_1_vNrvZe5ekeRGNIKrI8uYV4W7pXSmwvVM2gRPOyOJF51z3tiau1KsC_fYgdeXNP12IdzM)>>>>
+endobj
+34 0 obj
+<</Type /Annot
+/Subtype /Link
+/F 4
+/Border [0 0 0]
+/Rect [88.5 361.91998 251.25 374.66998]
+/A <</Type /Action
+/S /URI
+/URI (https://mermaid.live/edit#pako:eNptVVGP2zYM_iuEhwMcIJetvcu1zUOBJumGAUOuW257CnCQZdrmTpZcSU4aHPLfS8lOYq_LSyx-HynyIyW9JtLkmCwgubl5JU1-Aa-7xFdY4y5Z7JJMOP6Y9qZ_hCWRKXSMMa2xVAt7XBllbGT_hEXxUBTRoQeXxuZoB5S384c7zIaUJ_zmB4Rfijfv3opIUKRxgNy_m88fPkREqtZ5tMuXsoOK94Uo5AiKG3foh3txl72PqJDeXN0G-XbAwGmQqKNSCzXI5O7u_s18vktOp9PNzU47_NqilrgmUVpR7zTwT7Te6LbOOF63DhvACoSDlXAVne2NsJ4kNUJ7WAb0y-OWjSVCmllzcGgnPxI3gbhh4Wb_Oki3aPdo4ZP0ZPT_sNcxrHG-tLj98w9IpUXh8dkJhT19dfvx43IBjw1qjnuAAEHKqfT4kvHNAn77_AQ_N8Z1xg0b1wtwqFB60Ebf4reGLOaQCS8rdEAanDfyZQoorCJ0HiLlCAVZ57sw69sueO90jt1ldFHjQL7qKKDo7NqnveXobK8x55I1AgvtpNBMt2G-ryUwtyDF4xFjQHYELWqcQokaLcm4Ct4jx8smHr62rCd5LmQKkufM1GinkJvQW_4nJ02rx7mtTN0o9BglHYnZdWHL5pQ81uOQfajJSGnbSBj0Lp3NZpPLdNGe7bA-axodWE_5AtZwM8mByGvSU2gqYWshgwBcqhwOozKm4VaxlhkpBeEAdsAgpuJ-9o1If338C_7-sv709Hly5QnVd5kHgTfQhpfatGXVzcKVOGw-WhskPFQh1zh9rc7NcPvhVLjKHDqXK47Kce9-CB9zJj6j1se4z0HrKXByrcS-jr6tx0EwnXeLy8dI0XN7gqqhvtpYBF_xyPFFGbUbOTmxR2gsOmmpCYcUUiqgpD2ej-tZhlg59Vvm-N-2bkblRJTTflamhDS4zrrpmIzPENfKzeAj6g277g3JyyAyYbWA3zsjE0V-DCy-msMYJ1NIeBxrQXl4IwZPA5zfhlPghLtue9SS7d62fJ6Stsk5j_5C7M2n79VUCaQ)>>>>
+endobj
+35 0 obj
+<</Type /Annot
+/Subtype /Link
+/F 4
+/Border [0 0 0]
+/Rect [88.5 323.66998 244.5 336.41998]
+/A <</Type /Action
+/S /URI
+/URI (https://mermaid.live/edit#pako:eNptlGFv2jAQhv_KKRMSk2BrS6FtPlSCVpPQKtopaNo0pspxzsQjsTPbaYsQ_33nOIxULYIAd8_73vkcZxdxnWEUQ9Tr7aSSLobdKnI5lriK4lWUMks_Bm3oOzOSpQVayhFWGVkys73RhTYN_QGFmAjRCNrkTJsMTQc5G09GmHaRJb64DnAiTi_OWAMUUmEnc34xHk-umgwvauvQzDbrkBKXggn-KtUUDtmrczZKL5ss404fZZ1-Q6Ij6jRq5VqxotPJaHR-Oh6vov1-3-utlMW_NSqOt5KtDStXCujFaqdVXabkF_77ApAAs5A4JgSUeExWzDjJZcWUg1mDcKYoukbop0Y_WzQf35ILTy5ofJ_-WOgnaJ7QwJQ7qdU7dLJsjOuK-V2lJrQh_7fcdO45unpDyamDL8y66cP8Hc9bjz5o69YGk293AUiG19ezGG5yramOzbEQUOXa6QFUBm27uCYeBLMgsLmRahNQoPfp5OQEqpcjsyCGpIlX9lvHYK9YiW17CwKTZQx1VWiWtW59r7OQ1nyDrgWT5TB4ClkgrcrlR4PpPIaHe5rY5wwdcgeHcj-GNIjhV9y2JtN5S_-8v7t_uiQvlVky4xs7gLXRdUVVt7TXGY1M4X9RqPxrxwtmieS6Vs5_KSEzfyvtfx-buY2hZI7n0MBo_WwOhqQ1SMusrT-YYJ3mm1dKSXencWFMj34KwFTWjPGR9qIunD3gYRPCejELLcGTJX_uj0UbOeyGn3IMy6bqs3Q5ZFIINL53C7lc5wV9yGelogFEJZqSycw_aDrPFzg8YPae8Qcm2SpOcWdqpEhdZcwdTlUb3v8DT6eG7g)>>>>
+endobj
+36 0 obj
+<</Type /Annot
+/Subtype /Link
+/F 4
+/Border [0 0 0]
+/Rect [88.5 285.41998 239.25 298.16998]
+/A <</Type /Action
+/S /URI
+/URI (https://mermaid.live/edit#pako:eNpVVGtv2zAM_CuEhwAJkGBr0_SFoUPz6GNt0wIuNqx2P8gSHQu1pUyW0wZG_vsY2d60fArujuTxaKgOuBYYnEPQ69VSSXsOdRzYDAuMg_M4SFhJf4Yt9IMZyZIcS-JItjayYGY707k2Tv0J0_Q4TV1BS061EWg8yeHkeIyJL3nGD-sJvqQHJ4fMCXKp0GOOTiaT4zPH8LwqLZrp26qh0tOUpfw_yg1u2LMjNk5OHcu41f_KPL8N4RV5Rku5Uiz3nIzHRweTSRzsdrteL1Zprt95xoyF53msgH5hvx9aAgYDGI0u4DJ6XKOCJb5DyXKEETw9hq-N9NIpplGIzPAMChSS096gDZScKUgIphu16qlTz-opsyROdaUEMCW-JubzhdIW8GMtDYpvu0Y-IzksdTPCg35h6bB5dCkEWA2JzPMhlGjhd8WUlXbbDpw73aJ-0AZBWizKrvfCbzT1sHbeVbRQdAjgdA9doBmC0PuQnVfyDEKWnBawFIdeW6kp43bolWtwXc87RUHTXZ3NKJKySqy2LO-cXPtOrjysdXITzXSxztGii78dcuO423qhdLXKgEzyN5DKjcENmi1FTyF3Q269ht-jMNPvgMZoM-yyz6RagSxpxAbFaxOvV9r5u4tCEjTfwT4Fl2nThA5XcWzGNn4afN8R1gZLbqQLqt3gzjW8j34aagL0BcsNHQ5yvWoF907w0LiVaqMl77Z_cNSyfjJS2W7HpW_0MXLc3zoHvvT7CyUGA0_fZvISq2AIAR26YFLsnxTvJYHuKdntNayyOtwqTrg1FRJSrQWzOJdsZVjRwrs_6uVsvA)>>>>
+endobj
+37 0 obj
+<</Type /Annot
+/Subtype /Link
+/F 4
+/Border [0 0 0]
+/Rect [88.5 253.91998 247.5 266.66998]
+/A <</Type /Action
+/S /URI
+/URI (https://mermaid.live/edit#pako:eNptVG1v2jAQ_iunTEggUZWWQls0deKl7y1Mo5q0JXxwkgtYTezUNtAI8d93cZI2bOMTvufFj-9i75xAhugMwGk0dlxwM4Cd55gVJug5A8_xmaY_7bL0kynO_Bg1YURLFU-YysYylsqyv2AU9aPICkpwJFWIqkY57fW76NcpL_huaoROdHJ-yiwh5gJryNl5r9e_tEgQr7VBNXpdFlB0EbEoOIDsxgV6eca6_oVFWWDkp6yWtwBqolpQzZeCxbUk3e7ZSa_nOfv9vtHwRBTLbbBiysDLxBNAv3mzOTdUaLXg6OgKhu58naYxRwUhxnyDSoM2MnhdFPShZY3cWYoCpriFdK3IUGP7q6-Or4KVlBpBlx5t4GIjeYAgZGkwsgZjdxiGkHdNDyDBkAf0tw0-M8GKuIXZ880tMBECvqdcZRAyQ5Q3k7WB5hGgLh3H1nGyu_6kWTmLFbIwg5RpjeG3fcGeEBt-obaia_cHRmsKnCdZFMlqtKm0pZvdqMxFUbg22tpHUoFZcf0Rv9rhJpd6Du3RBs0SLPN7jjW7tSd_WzNhuMnAyOLQi3-1kr5kdSi-rrHKcHfumI5pqMM0jLrVrYXv3Tnb4MeUbD-5waRq3l3BKhb3dvHgThiPs0HV9w3HrT2xlsroYg_qn5-3OtMQY2RKswerf9xNqnrVksfiWB2gntGl1OVxnlw7MwwHEDAhpAGfvh0Zh8X89UpuBX1BQIzFgdFJ3rdup7R5docxKnoQtpwGIgiwyQ4lXau5rDTTvzT9DhwT-h-hpDvwqZu5s8cSf7KF7-692KCgK5lBwgRborLht4rarEFGUTkVy_7dbF6LsNUqHJ6LWrGY1hezauG0wUlQJYyH-dtXe_KgevP2OYetjZxnIqC6UWu6J846zW_ChLOlYklZ3v8BwUueyg)>>>>
+endobj
+38 0 obj
+<</Type /Annot
+/Subtype /Link
+/F 4
+/Border [0 0 0]
+/Rect [88.5 241.16998 120.75 253.91998]
+/A <</Type /Action
+/S /URI
+/URI (https://mermaid.live/edit#pako:eNptVG1v2jAQ_iunTEggUZWWQls0deKl7y1Mo5q0JXxwkgtYTezUNtAI8d93cZI2bOMTvufFj-9i75xAhugMwGk0dlxwM4Cd55gVJug5A8_xmaY_7bL0kynO_Bg1YURLFU-YysYylsqyv2AU9aPICkpwJFWIqkY57fW76NcpL_huaoROdHJ-yiwh5gJryNl5r9e_tEgQr7VBNXpdFlB0EbEoOIDsxgV6eca6_oVFWWDkp6yWtwBqolpQzZeCxbUk3e7ZSa_nOfv9vtHwRBTLbbBiysDLxBNAv3mzOTdUaLXg6OgKhu58naYxRwUhxnyDSoM2MnhdFPShZY3cWYoCpriFdK3IUGP7q6-Or4KVlBpBlx5t4GIjeYAgZGkwsgZjdxiGkHdNDyDBkAf0tw0-M8GKuIXZ880tMBECvqdcZRAyQ5Q3k7WB5hGgLh3H1nGyu_6kWTmLFbIwg5RpjeG3fcGeEBt-obaia_cHRmsKnCdZFMlqtKm0pZvdqMxFUbg22tpHUoFZcf0Rv9rhJpd6Du3RBs0SLPN7jjW7tSd_WzNhuMnAyOLQi3-1kr5kdSi-rrHKcHfumI5pqMM0jLrVrYXv3Tnb4MeUbD-5waRq3l3BKhb3dvHgThiPs0HV9w3HrT2xlsroYg_qn5-3OtMQY2RKswerf9xNqnrVksfiWB2gntGl1OVxnlw7MwwHEDAhpAGfvh0Zh8X89UpuBX1BQIzFgdFJ3rdup7R5docxKnoQtpwGIgiwyQ4lXau5rDTTvzT9DhwT-h-hpDvwqZu5s8cSf7KF7-692KCgK5lBwgRborLht4rarEFGUTkVy_7dbF6LsNUqHJ6LWrGY1hezauG0wUlQJYyH-dtXe_KgevP2OYetjZxnIqC6UWu6J846zW_ChLOlYklZ3v8BwUueyg)>>>>
+endobj
+39 0 obj
+<</Type /Annot
+/Subtype /Link
+/F 4
+/Border [0 0 0]
+/Rect [88.5 208.91998 244.5 221.66998]
+/A <</Type /Action
+/S /URI
+/URI (https://mermaid.live/edit#pako:eNqVlDFv2zAQhf_KgYUBt4gBx7KV2EOGpB2CDh5StEPVgZaONhGZVEmqjWDov_ckShGdCEjqQaD5vmfePZ15YqnOkG2ATSYnqaTbwClh7oBHTNgmYTtuaXHRbX3nRvJdjpY0wgojj9xUdzrXpqU_oBCxEK2hE2-1ydAEyGIVR7gLkW_45AJgLi6vFrwFcqkwUJZXq1W8bpU0L61Dc_u495K4FlykZ1J7sFfXSx7trluVp04PtqBeLwSmoFAr94rnQSVRtLxcrRJW1_VkkijruMPPku8NP87-LBIF9Pn56RfMZjdwrx6cTh9hA0Vp0gMFCgbT5qDMgz3QwD-kO0i1nhNNj4xXFrQBStzSQzhveIYGR9w44jccceiIGkf0hiPyji9PhTSYkQGbVUUmh1Bwa8d62JZuK_qeeZ5DSXNlweo8G6n_nXT8X3T0TjoAzl-VQVcaRS1TMgZn_ZvrbH0ebZpGOodqKwTZ_tIXBE0j5YsZtAaliRg99nm_nSNI2L2iZaNOt18_Jgy47Us753yz_aR4sA93lIxfk_E4Gb0moxdkn8I05UppBztsk-0K7tRzCzVO6fjmPDZE8aIMH12TJUx_l1w56SqYdz8-BJsodgHsiObIZdbcY8H1Bf39VTcML51-qFRK-86USDtlkQ3_2267_gcH8J93)>>>>
+endobj
+40 0 obj
+<</Filter /FlateDecode
+/Length 5668>> stream
+xœí]K$9n¾ç¯ˆã®kD‰zU]µ'ÖnÀ_ãİYÕïxøçŠĞ“RdDfeÖdwgÓ]Å‘E‘)…B(MóŸINrúgQıê‘Ÿ~şrøû¼fZşV •Ğ¤ì¤A‘ vúõÏ‡ÿ§éo‡¿´ ef~ËOuÏŸ¿ IhïÕ$HşõSOüõ—ÃĞÓ/ÿs ;Y5Y„I…§üå  œXé'¡4àÂı%t…“Ö“†¥/ÒLQ2IK9Ó@»ÒL»¥’™&È)3	òÃß^Ííˆñ±æÇby¬§å±X=ÖÓòX¬Ú…ÇFØI9dÌ…34Îln×2Óf–Ì…J`f*…Z`f*…Ìí”Ì4°"2fÂ™g6·k™´ŒY pfÆ™ÍíZf=c(œY qfs»–™3’1Î,Ğ8³¹]ÅLxoõ$H’Ÿ!,FÔ“Íc¨L×/C¨-×/#¨×/(ò+¥ZFÀc4·j9Í9İ1rºcZ5Œ´t-£@`Œ‰1š[µŒÓQ pF¦ÓÑÜªa„’ZFÀc4·j!ÓQ pFØéhnÕ2"dŒ;F„#BÆÈ icHŒÑÜªeD–1"Û1"Û1"ËYdÓŒQ 1Fs«–±éÎˆºéŸ[5Œ²éÆ(£¹UÃÈKÙ2
+Æ(£¹Ua$hˆ4‡3rÖ,Á†?áæøR§¹7ÆÆŞºê+÷“$U§èæ¾ñ×_OŸ?¼â¤¬°vúü—, ¦`)rúüåğ£yıiúü_‡^MÕÌ
+ 0p’Óçÿœ~4~nVx©µ¢H~ÂØ×–¾N(¥&Û¸—ØÆ•6$<y›¼~ˆ`:ã”NĞExYDàOµYú†¥w¤ Ò¨^!6ª4d…eµK58„2²×‚[×Â®!’éÕÆ‹J;—ä¡şa ’´h‘?ÍxšÔs#…B+‹’ægòËçƒPÎã$´Özàg3ëˆÉÌ(³1³ùdc S#)”5vF¡•0ªyH™…äQ;Ó*Æ
+åtEÎæû¡êÙÒ“Qä¾I× *±Áç¾GŞ—ZIó¥>CjÌOöÊCæğòÄãQ=ºšQvYŒ(ĞhØ?IòØ+lÌ`eXq‰¨F’×z~*	]5k³Ì#Sç6‹c|n#î{Œk{MÄâÓ¨¸"‹Ê²Hw™š`ÍêÒp@wãyyæ½Q´k!wÆ®3r=—fË˜£²¸†ŠqE‡9ºe©HXp#+ˆå;@LëÙ÷g¥já¯gî/ÈÅ¯ÙŸ°®OÇ^rÛÌv6‡J¶úÑ{]W%›ò|×Z[5-‘»ÎÔFOı¸LedŸ®µÊŒ½÷$ ¥¬'=^ÛıÜœağÏ†?…"Û™3˜3Ö~#ëi3İYòI‚fTgøû™¢Ùéek~ı1¡“s”u_êÀŞÆ@T*Ïj ÷|FÆ¶®¤3TtÆtÈÁÚm¦;ãÄlšM<Üo˜ıºH¶€œE A²s½ÜßÒ§4?!›‚€—J363êhæ‹zI³‹¼©qA¬Ôº‚æ± R°\Ï.¶ĞÂ‘&4ƒÌcià(GŠWµÍ<'3\®ğøÒÀ#Câ×!»òˆv}†ÎYmêŒÉãĞ`°ğ8rU¡¤ô)#ˆîÎ‹•Ht­©pµ<É+L>=±„‚$í¹üvEü¸`P…‚ÜÆÆ›‘!¯1†¡Ú~q5×Óî•Ê#Í>¬LšÖ!úy¾F‹hŒWRsÑÜŠhÛvqì„l“òZ†vY†5³‰Ãäƒ‹Œ9»*Û¯¦â÷Š‚²dòj9šf;¾Àµ¤ˆûÒ"GÍ\“w KmâZ“ÉõkŸ™~ğ(Gs¼¦ßMÉãi} œÎúÈ7±$Ö)uÚäÉÇ˜İW™1]w[YòUye¬ÒMÕÄ@nê€¼âvVœT”!*t¾@ƒ4	Jh¡PÑsÒ£äÜboÙBÿxøãÎMµéo¥|(j)›~i:¾Åß´'0t{«zŒ©©ç_è•ğ’¤Ÿ*1cä/´ZX%Aâ[C¤E³oM÷!1wÿë²?xË±8t¡È©©‹ÓJx Z˜š˜Å®»‰9o½@çÀÕcñš„1ÚèZ˜š˜Å®»‰|,;ömCÅZhihÄ]WF,û¶O¹Piwsy(WÅ÷[ÿmD[Vªå+5IìÚÚ5¸ì‡Ğ5uÅäÚ ^!90„J{å¹ë†À­$ˆF¨`#˜B\©«Q–©uÙ7†½„ÈÚÌõ¿ôp¯¸x^1!Íâ‘[9¯‹;ÏĞ¿bİJ]Òú¢2©i˜ø^®›„"dİ¬ÌF´P"­%Yã[HR[o’ÁA5NÏ•\Û•ÙÈyFo=ÑØ¡w¿¢÷’Õ•™qÆú°§Ï‚u~Š¨œ+ˆy{vK‘/)”°Ò õ<vÿÛÿéo?şøÃñçüïŸŞ>ÿùÿş1ıî?~÷ûé§Ÿ¦§OÏA
+XQØ1&ÿò\«Õ5Ï]†¯|4|ñ–eP¦”¦f$êïG¢v3w|É²$qŞÎtj`£òu¡)ÉĞ–oLUŠKªr2,÷Q-.AQ•;W%WjÖÊ8/¤Ó
+3rüDœGxŠ¯|[1s•§¾µ®ºôY8ˆ}NB™C7õ@Y‹*˜iFª\HuÓ"Èx±­©¹eßd\!Îó¶Æ”@­ûh'R‚–PJR¢—Ò)ÑI	°ük””Æ]ô*€ôÚÌuwœ^"±
+ÊRJ„)ŒÈádäNO4ÃìVæ‘ªò‡¤+&½íuÑô^È‡hmi·Ûñ«ÔD+PĞDî à•?…4;'k`æ®§ƒg‘É­È”cE™¤.Väzß]g2’‡ë|¸ÎS®3ÙIt&ºN'%bp•Ë¿hâïvq«¡Íüsøï)ºZ¹´¹¡«5qSÂ_ìjÃ	JˆIá._Ëëä_û-øÚf`­r®‹Ü«™n‘{<ıQ'DJhésª²=à¼Ák	uÉqÎÒÃš¡åB"K}¯À³“Á½YË=U¶‚¤‘á¡tË^á—ƒQJ(”¨*ê[C#t¤VÆÔÂáÆå*eõdLÊ²î©ZÕ•ï“ÀjöÃ$×Ef	eg¯cœ…¼C¸íß[³©œ/ß”M31 q}U0Æ®âjTåĞöĞ¢Ag`U½C””†”ÉĞ°>d—X«°ï
+}8ªa]Ÿ†€©8šJgM@8åšSÉRÀ†	{!Ù‘B§,‹IõQŠÕÙˆ\ê­ç!©	Ú‘¯êVÄÍ;À8ä69oü [WF“¡]M†Ÿçß¯‹&ÉÖG\î)ÖXg„2&ˆácE+´†U2õ­¡*&R+cjápëXCóKféhÖ=E›‚X´‰¦q<r‡Rh	®8À«béUÄ„]Õ:2>ñ1°ÿ»ªô_7,Gãr]tñá­8”¶Û‰¢±Ãß®ËäÍ¢¶’ÑÄ…ñ²ªr¤ójR „ÓzirÓ™u >?¶ÅpÔ(Zç½8†:¾âP§9†BÃœoÃŞòêPÂíÂÿ½fÈÓš–—ÌÜMÈ3JC¬°b9`¬
+‰¡‡B|kˆçªù[Ó}HÌİoí4Ê‰œˆ®ï)Ø­•¸²Qt©Uc®±5£Pzyèá-¡çİ¡GkùÈï&#ÔÈOà|ƒaò.1º*ì½–Ğgl•)>Ç,ñ·oq	…·Ë5-Ëók›w-R80^ÈGiÅ’j#T¦½54ĞÂ-™aé;¢¥¾pÌ.qÈÃğó<A%JMK"×}G´H@aŒzD$œ•áZ’,KMK27‡D6’›A‚II/ä¼ğU@”¸@c€ï¢ºÏ'ù´¬69
+ 5<°½U¢†_‰£Š³oLy»coÕzõ,"Ğ\ÉXÛÂ	¥Í@	7>¬†:€yŞ™ÇÑ)K/-'ú©qìåP›òN?ÇÂsÉÛó›ß'­Oò-Å[lahÀz?€•üw Xc¬‰€ÕWÀ”âYBÁk¨ÑĞòoø=Ğç>7ª¨—=$,'ÆÎ< ƒZOÎ¥÷M÷œ€IÏ|ÄŞKbï¥>ñÔ2L3ò8Ú÷8ÚwÊ“%;‰^‰Îôd7=Ê‡.¾šúrw)7†[4ÍZ±­É
+)]ØÊLÄ·–H±èÜtác*ÑèÂu>½‹zOyŞÚ¾k²
+ß½“Ææ{}Ø;µãâò%‰ÂêáÂí—~Ös©øcBTáÊvh=Ëöì“;ëÄäî÷ï¶ÃµƒŒ¡•©ÜGĞäM4F†'G]yÇ«ehí#³¸›Ì½şö3‹äİb<>Æø‹±Ì?=ÇƒR~¡…ŸMz“Éß2»0*ˆÊ{Î÷“‰*\cì5,uWÔV¸Ù³$Ú[Ku	Z÷SáÃjÈÖ» ¶œóP¬ñBJ
+g€³(-İôS?n(ŞL FUCñ¨÷¦¥¡e¡›Şc*|H=Ü(7Ó¢N‰ï&¥…ºı†ÅÃĞ© Úâ'ÏY_ğ:ÆqÀ£)à®À™Ç1´ó«¯/İ{(Ğj?¸kG¹Å­ ‚¾ ÃKõQ!\ÛP´\ãs=gÀ=@Şİ€<£ñÛyÉ7G÷Tn 07ÿôùRˆ	…–pîapS°×ŞÕÄ_!Ã|‹à=b@"),‰øÖÃ•p†á½5jbğ±0°Œ¦Â|E˜†˜ånú©l47ƒOáê#pB-W1|ø)]+òÀOütEüTNÇ·/òn«!^ÿé„^¨~ùKØûßwŞ|‘›¯íQåí’Ö*nQÎ3Ö?Şı =o¾¤×^:ô¼é™øÒGÚz»Ê³ÊŸDywxQgÆc
+ŒlŞLxk	K·¦Ó€$?ÓEÙt‹B4„¥[Ói@’·GpVÑ| tqú_‚Kvı@pwM·mO§/§Y9CÄµê\T#°yõóŠ×ë4×¬¨ğ­ÓÁuC«z¿AUÎ=°Úİ`5«í·ÕR¼ˆÇšô™Xí©Bb÷Uà­+uÖÑI—ï¼g
+‰2|H5Ø™^Şå•(,èğÙßD|kˆ_ğ­º‰¹ûG`ºp‚Jy¤z,VzÒ¸F˜š˜Å®»‰|,7Ãx^NJÂü¡ûªÒ­<Nv/»‹¼IĞ‚Õx Û:Œô®û¸ûƒÄ^¨pÆÏîßäzÿ}ç¸÷(Ø};ë¯¢ßôßÁ«è9 , Ëù»tÎnŞv¥rÏ<tÁÎÅÖÀ^¾ùöÀ'ÂM
+Ë'\°D„ŠúÖRó÷ZcêG~’Æj'¬ó^7
+èÎÍW§Õâ4Ô,zÃaLı¨ïÒ8¥æ]}ãñ]Ã>§àû°ï–°Ïu…[RËÊp.yKáô»MA…;¹°{w5ğD=ÛÜ_€B­ÂEa)^»üå€——5õ­¦©ÒeÌ‡1µâğ
+)|2¶
+w{Ze\; B­E/ÆÔ~@7Pš&TÂßßKj«Jó·à×>œ/—p‚UŞ¨­>|Úì=íø&Wş´wó•ÛQ®š©¥€üÈÔî!Së­ïÌÔ2\²4sF¦¦«·¥Ré¾¹jºÑôI!tÚ3˜÷æóM|àíÒÀxïÉZxWVo„E’óEçóyÔ#œ²Zâ[CÔ&Q­»‰¹û­ã‘W“’Ë-A_ÇYˆd+Û/MŸóı™s¾l¹ö*õãìÂoPÌŞñE™îLş®õ…pµ®ä9»ßğ9‘=\åªôNQ$”òÎÈ·¶üt²w]üåÔİşòôà/ßà/[ªà¦ş”GzqÉT´ˆ¹V ‘š„š!Ğ,Ğ,_C©¯?ÒB+
+Ú™ĞS°÷f
+ˆ5W@AÒkæzn¸]ÓNX@•û—Û ëï=Hì7æº'iáĞmrš––ŠRd¾Á¨1Æ mÙÜ(Ä…rŞhnö)‡Ò‡T‘¨“¾x+=¤½O"°açˆ§µ\¦à„¤närÂ¹pÊ£&S©†õc’ÚHğç©x|.<
+m¥rYõÑøä—1õB5cÚo%Ù´ÚËVÂÍÉ~Ë/8ˆëÉpÚ{R­»édø,
+tïç¸}x¹X‡k@XgæWÛÎÕİ%Ki°¾k³«ãÔÉg—¡÷Û¡ïO91ÊÇƒ‚tø´ğX²#«14ÈìóC¾Ğaìvb7w—%Ú½ö¦ßšÙš»ZÏƒfy{ßdnkT((-AòoĞuîyudİÒİ=±ŸV=HAÒQÏQ­zâP¸]d~·ö·‚“ÔçĞÖâ7*-éòÒÂÀĞ•¬¬©ré%¿‹.»­$_ÊÆ¯qÃ+Ä!py·ÜåÇÕ0Èö/‚è•ıbÖuà5Y+G©ËIĞêBñÂJ­I³Ë4Ï…Ğ¿9°iVx"D¬œn§jhVaö´b–âÔnáV÷/Õ­5YlòÂ˜Fm¡	€~ ïÅ¦ŠÌÀxB±ì†Ú_ñ+±î”CçtÎËX¹¨Üû_ ÇÆHTæ*ÜLpùØHÙæ^ÒUÎ¹IWíò2ì#ÅøºRŒ­e¹¨v§Á¹4Ö×/Ú†ûzÊÆNÙ›ƒ_m¿wE–ñÜ"ÕI[i©T~Ôi8rÈÜéĞQX%­’¶¼\€Kê*—ºíMšï²³%Ó:èß61ŞñûÍ¸Ì·¡µ.î¸*TÑ
+G­‹V’õnaVİ~k•ª—5!AŠ€8³5À‰"c/pãÀb‰åpÿlp»3iJ’Í]€[îàn¡2öÌ×”—J~Ò@“-ãtëısdmİ.C·ş_×´Õl1|Zu<ÈlEİjài£.ø™²z_N,5$iå`”÷\Ÿª2ÇêS»3\înœpˆÚãğ3'İÍ%	ŞN>ÆÆò³îœ‘Ş`Şá\ÄE7k†8)ìËîYÍÎ~€ZxïÎwágeSş·Ë¦.‡+¥÷İè›£İ³ë|CéQip=şG07üĞÊo‡ó·îÒYJ‘OO*¨¦Ûb^P±ù–Õ}„(µì?üpéŞéùÎoküñ8˜áõ$4IÔçãÚø½ph‚nô<òòÑoE^4x®ğõR”ü>–Xİ+Kñºeìâ"Æ§nPŠµ9¾¸’Ñœ®ûí 6l¼×ÏhÒ;ÕOSpoNSÄÜ£,ªÛÊÈJÁú·ØR¿E¼Û<Ó#‹à›_!r´²Å¤,¯0­î¢çñIŸZdÜ 7Rİ*)¾$K}/è±{“Ÿ:õëuÅÕÒëµ]×Í]ˆ—¬¯‘¬]XuŞô7wè6'çz'µH¦ûÒÓ‡æ0}^ş|j3KŒ¯{€*²í=jÈáM–¬¿‘íL–ò¥¹0óÿ‰~rÕ
+endstream
+endobj
+2 0 obj
+<</Type /Page
+/Resources <</ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/ExtGState <</G3 3 0 R>>
+/Font <</F4 4 0 R
+/F5 5 0 R
+/F6 6 0 R
+/F7 7 0 R
+/F8 8 0 R
+/F9 9 0 R
+/F10 10 0 R
+/F11 11 0 R
+/F12 12 0 R
+/F13 13 0 R
+/F14 14 0 R
+/F15 15 0 R
+/F16 16 0 R
+/F17 17 0 R
+/F18 18 0 R
+/F19 19 0 R
+/F20 20 0 R
+/F21 21 0 R
+/F22 22 0 R
+/F23 23 0 R>>>>
+/MediaBox [0 0 594.95996 841.91998]
+/Annots [24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 39 0 R]
+/Contents 40 0 R
+/Tabs /S
+/Parent 41 0 R>>
+endobj
+41 0 obj
+<</Type /Pages
+/Count 1
+/Kids [2 0 R]>>
+endobj
+42 0 obj
+<</Type /Catalog
+/Pages 41 0 R
+/ViewerPreferences <</Type /ViewerPreferences
+/DisplayDocTitle true>>>>
+endobj
+43 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+44 0 obj
+<</Filter /FlateDecode
+/Length 121>> stream
+xœEÎAÃ0À;¯ØXb	Æö{RU=$ÿ¿VØN{b$Vô6 àQQè#Õ+/JÔÜÜBÒ°Åú£æS–iTÌÜ*‰ğ­L<Õ×tÎU}ÉGÜÅâÀ½H³–ŸÇÁmjOj›û‡i'1£ÙîçÿB{ËIW-:
+endstream
+endobj
+45 0 obj
+<</Filter /FlateDecode
+/Length 90>> stream
+xœ]A€0ï¼‚˜°@mı1ğÿWCZ£ö6L6d î,+¼À7aÀRì tÂ-ÆAîòÃU[.¤MÜj}&„Zíu>²!èí‰ÑtÒA7K !.
+endstream
+endobj
+46 0 obj
+<</Filter /FlateDecode
+/Length 233>> stream
+xœ]PËjÄ0¼ë+tÜ=,Î†äf%K ‡>hºàØJjhdã8‡ü}‰³l¡	š£MwëØ%Ñ›m¤Å¯Ñ49†k‰Ö™ô@¹›YMwë·%ÑÜñèAJDñI“[RÜğôbı@gïÑRt<áéŞôgıÂÍÄ	P
+- šWŞôL(²ìÒYâäÒv¹7ıãk„eÆ×Ãñ–– EÍ,
+…²mÛ»òP£ùÖd])”EQU
+dİsuÆ~aÿòiÍ¬1§E¶³qLÏ´‚»j¯_¦Up\
+endstream
+endobj
+47 0 obj
+<</Type /FontDescriptor
+/FontFamily (Inter)
+/FontStretch /Normal
+/FontWeight 700
+/FontName /AAAAAA+Inter-Bold
+/ItalicAngle 0
+/CapHeight -1490
+/StemV 156
+/XHeight 1118
+/Flags 4>>
+endobj
+4 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 95
+/FontBBox [135 416 1385 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 46 0 R
+/FontDescriptor 47 0 R
+/Widths [1344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1479 0 0 0 0 0 0 0 0 0 0 1244]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g54 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g5F]>>
+/CharProcs <</g0 43 0 R
+/g54 44 0 R
+/g5F 45 0 R>>>>
+endobj
+48 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+49 0 obj
+<</Filter /FlateDecode
+/Length 171>> stream
+xœ]Î1nD1ĞSÌ,1ØsGQŠİû·öÏ©xbZ
+ÚBãÈ’&˜ø¢„Ò[¨´ÒÙ5.äØr=AÕFvCø|´ÅçŸGÔebô¨Å–Q¿‹¯ËSã%üç»ïŸÙY¬ ‡‘h+áÁjûÔßò#sš™á-^e‹ÃˆÖ}^¸¯S…h1	×UQ†sYØ²˜—©†Vé÷ò°ObqİüÏÏ*ğ-¿Ï	C¼
+endstream
+endobj
+50 0 obj
+<</Filter /FlateDecode
+/Length 156>> stream
+xœ5±0{¦ø ƒÁó8ŠR$û·vÒĞ?pj”‚U‡AÕfx(M«¦Õš*`µqC<¢°©¼À.o*s°U!=Á¦9ôÂ&Ï:İ¸Øt0#qR}ï46me=3Gù§ôyUpNÁ›Tj€×Ô?Ÿ–¸´ÉÖß²u—\íˆ~¯Îw‚ÎØ­Yw^ô¤/%ç6v
+endstream
+endobj
+51 0 obj
+<</Filter /FlateDecode
+/Length 170>> stream
+xœ]ÏAnC1Ğ=§˜Xúçqu‘Ü[a§©Ô•Ÿd©E\Hbğ®ä4°ğEq‹ÖK‚ÕH*FÒƒQX’3Ÿ›²>8¡}ûÏe›şGöÄÅB¨c¦pûÕÍx»»–Õ>İ£ktûthì¢ïâK¾eja¨*^r‡Z†M¸'–l†ß¸ƒıIÅŞl,‰´Ãœ=5yp67Í'"õäŞìùP
+BÛ
+endstream
+endobj
+52 0 obj
+<</Filter /FlateDecode
+/Length 175>> stream
+xœEÏ;!EÑÜ«x°ä6öz:¨Ş:‚ªî‰8àk5JÁªnP3ü(¥½©ú@e*¸ª–`«À¢ŠvO\Tf`Á6H¯‹FÍ›^¶.ø,ğ(Å¢3ôøz_÷˜h•'0µ-²şdïşê:g„ï0İóûe½ÈKÀ™7y¸dbì˜–DšŞX4Sn–7¸4p–İ/×ÿ'½è—ş ğS=)
+endstream
+endobj
+53 0 obj
+<</Filter /FlateDecode
+/Length 138>> stream
+xœUÏM!à=§x˜„9MÓE{ÿm£ƒıYù	D)†2ñÎˆs^oBá³$’x‘K/?·OûXCákºI¢›”õÜÕX“Mqõ¹aĞ\vˆë‰'…ç´1zX…ñÜ±µhe•À!fZR6º|eTşcæ\°¾äÊ¿Ïj­oÿ°yĞŞ‹8/
+endstream
+endobj
+54 0 obj
+<</Filter /FlateDecode
+/Length 216>> stream
+xœUĞ9Š0Ğ^§ø0X‹µœÇC˜"¹;XNSéø’l–2L$c0«€Ùf‚&—Õ|QÙlu÷$£°éŠ™OÊàÿ.‡+¿äÀàÉ…õŞ¹4ŞÚ$YogÇ«ërÆ¦>²’†Á¥ŞuSôTGÎ3s&ÒN«ò¤¼.ŸÍOåµá1¸h×MÑ²™àUĞœ¨³EÀ~Â•„ÚıÏ/mú%×‰!fx‘…]êy‘z^,WljÆZ°Œ,A'6ÅyŞaÆÄç‹›lª+"õÎÿî<<èk¹Wa
+endstream
+endobj
+55 0 obj
+<</Filter /FlateDecode
+/Length 114>> stream
+xœMAÄ0ï¼Âˆ„!iòŸ¬V=´ÿ¿V„T»'0Ø´Ö  …­ju(>Ú€â–ºôZZH\ËûçğO±S;*nñãå,t·M•S’›:r3ªó>h
+Gß¼_Sß”÷É‘š›ÑôëŸrÊW“)
+endstream
+endobj
+56 0 obj
+<</Filter /FlateDecode
+/Length 103>> stream
+xœ]A
+Aï¾¢? Ø;:ëü'„Ìÿ¯a$»„œªhµ‘Ì„GBéË@†eg†·x³š:b¡$èP‰’<fO¿w%§tÑYìZ2÷"y»{@gæÕú£ıD	ÿ|ó%Où ˆ!¦
+endstream
+endobj
+57 0 obj
+<</Filter /FlateDecode
+/Length 52>> stream
+xœ355U0P04²PĞ54±4P01²P0PH1ä2år!¤sÀlm‚DÃä2¸Ò¸ mıe
+endstream
+endobj
+58 0 obj
+<</Filter /FlateDecode
+/Length 278>> stream
+xœ]‘MjÃ0…÷sŠY&‹ 'uÒAb7àE¨›8ÒØÔ²•…o_l™ºøFÒcŞ‰¼,JkŠß«Š6ÆjÏC÷ŠñÆ­±°İ¡6*,Õ¼«®v ò²¨Æ!pWÚ¦"DñÉ­‚quÒı× Ş½fol‹«k^­ATwç~¸c0)Qs"­İ[İ1ŠY¶)5Û`Â¸¹æÕß‹¯Ñ1îæzİ¨^óàjÅ¾¶-%‰Dº\$°Õÿî²¨¸5ê»ö@é^"%Éa'Ò"ò“Ú#§èEŞK ã)òAe‹öYÓÈ™*Î‘Ïèe9Ïg/K×ÉÕ4¹G\u÷m˜Ç;GœÂËp½›TÓú~Â
+endstream
+endobj
+5 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 228
+/FontBBox [20 442 1209 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 58 0 R
+/FontDescriptor 47 0 R
+/Widths [1344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1291 0 0 0 0 0 0 0 1205 0 0 0 0 0 0 0 0 0 0 1291 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1220 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 815 0 0 0 0 0 0 0 0 0 0 1294 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 555 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1188 0 0 0 0 0 0 0 0 555]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g243 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g24B /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g256 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g267 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g288 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g293 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g2B2 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g2D9 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g2E2]>>
+/CharProcs <</g0 48 0 R
+/g243 49 0 R
+/g24B 50 0 R
+/g256 51 0 R
+/g267 52 0 R
+/g288 53 0 R
+/g293 54 0 R
+/g2B2 55 0 R
+/g2D9 56 0 R
+/g2E2 57 0 R>>>>
+endobj
+59 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+60 0 obj
+<</Filter /FlateDecode
+/Length 181>> stream
+xœMAn!C÷œÂ@Š!$á<S}uÑŞ[ÔUl°â0lBÀ¨d +!øbIMğ[tÍŸ5«¹½™¨
+ãØğ§oôH“\Fš1WÅÿAµˆË!¤`6ëo2»éQU5Z?dÓÓO^¡»ÄêC/ÏéàÈ…vİzğ)l]^]"/"Ã@i·Ûô¾TEÄûÔ»ß“~X}ı7…2P§OQ±´¹Êî“_Îu¿Ë§ü›™K·
+endstream
+endobj
+61 0 obj
+<</Filter /FlateDecode
+/Length 128>> stream
+xœMÏ;Ã0Ğ]§à„±dÊçqQtHï¿ş èäÛ %^
+œà•8ÈrtáÄ‹æã®ºğ]T…#“¨İ$.¦küÊ…İr¦İ¶c7‘›
+Z‹İ¯Z¶ºEã¶kÌwzsİœó™9¢ÖG•ÿs‘Û>ö¶Âr-ã
+endstream
+endobj
+62 0 obj
+<</Filter /FlateDecode
+/Length 136>> stream
+xœ=AC!D÷œ‚˜ 
+êylšnşı·Í€íÊ—øf5^ÊMµ«Ng3~)…-ĞC; ¿š©\r|¨x‹0´*A²èí_56àá­,}p¬b†Ì'·›éà‡F\ìkrë!îÎ‡§wNkí¨mÀ¡¹.®)°¬ ’‰hKıÿMğ¦/éé4¤
+endstream
+endobj
+63 0 obj
+<</Filter /FlateDecode
+/Length 174>> stream
+xœ=ÏA®ƒ!à=§˜˜0(*çñ¥é¢½ÿ¶A}ÿÊ/ ¡ M²hhœø£äoò+íê³U8"YÇÃ(3àƒ``xËg	•–ÚS§_¹¬nGPµİ†÷«%ŞÿİFÆ*;5ªbI³zø9$÷Š÷˜Çgñ·ôn(f†¯x'›¥z?pŸ{,QF'\g^eØ‰%“qj(yèÆéÜ¬˜œgş“¹ä-/ùŒúDê
+endstream
+endobj
+64 0 obj
+<</Filter /FlateDecode
+/Length 127>> stream
+xœ=Ï;1ĞSÌ,1|¢ÎıÛÈön*‰OšCÁš(¤b/Êj)¾â»Î]K·ş0¢¡Õ’¡è=.	ò0BQ²Ÿ‘%[[á"YSvNÖ0>ÛUo]ÒÂo{¬\;á¦(£®Ø™‡ódbÊıÉßëô¼åÈq+¢
+endstream
+endobj
+65 0 obj
+<</Filter /FlateDecode
+/Length 218>> stream
+xœEÑËmE!Ğ½«˜,ùoSQ”ÅKÿÛˆË•²;‚0X5‚°ªTÚ`†/¥¼ú¥©<x¶X-_y$6]§V¸ÄÑiàŠÆ¦L×4>‘à–…wÌÅH`Óe+b¼´‘£›jÉe§ƒ§İçˆéçş8‹øŠ(XEö6Ê“}´ÉVü÷<I‘«·¸t`êàTCØGÍy…8lğ¡6‡º
+ìm/Ô±é¡E¡V‚uÍ­r°)r.}Ô‚gƒ=Ï'œ!¸Ô)¢>)yFğNbÓ}Ó¬YPı
+endstream
+endobj
+66 0 obj
+<</Filter /FlateDecode
+/Length 137>> stream
+xœeÏ»Ã0ĞSÜøIiF
+gÿ6d#Rñò˜Î`(£ˆµŠ”
+	¼„¢Šˆ4|¨f½|^Ù“äÏ;³ÖıØZ¿ËÍĞó°+Ï1ÈÛBÔD_­ŠE
+ŠZà¤¨}’á}B±1ÈÙ6W]õØ0MŒıÂn²¾|ğjı¦ƒ¾_·5R
+endstream
+endobj
+67 0 obj
+<</Filter /FlateDecode
+/Length 125>> stream
+xœ]ÏA
+Ã0À»^±heÉRŞãRzHÿ-Û”ö6,hYÑ2  6’ÒtÜ(Á6õ”^'rOlé¨®Ø¬†Tw(9¯.¬¦CÊó×ü°YCFÎ¢Doº0$Ô}Nj¦;†¸}Ëùo×¼bXq~?1ä!wyÔ,µ
+endstream
+endobj
+68 0 obj
+<</Filter /FlateDecode
+/Length 271>> stream
+xœ]ËjÃ0E÷ó³LArÒ¼@R;/ú N>À‘Æ® –…¬,ü÷ÅRH¡g]fîeyUTÖdŸ~P5lÕÆáîá:c![£6*<ºXUß8`yUÔÓ¨¯l;€ˆì‹:3?áâ¤‡-}xMŞØ×¼^«ïÎıPO6 )QS,kÜ{Ó²([Ušl0aZ]óúïÇer„ëØgé5h]£È7¶#œKe)¬ş7;$Å­UßÁ7ç»B‚à§Äg	"{M\J[yÏg>&^K»<ñF‚ØŸ¿HÇCâmÜÿØ4_2§õ´¨îŞ“1Òhk6d,=Swƒ›Uóûş~£
+endstream
+endobj
+6 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 152
+/FontBBox [20 418 1741 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 68 0 R
+/FontDescriptor 47 0 R
+/Widths [1344 0 0 1869 0 0 0 0 0 0 1275 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1256 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1291 0 0 0 0 0 0 0 0 834 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1147 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 750 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1275]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g300 /g0 /g0 /g0 /g0 /g0 /g0 /g307 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g318 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g34D /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g356 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g369 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g37B /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g395]>>
+/CharProcs <</g0 59 0 R
+/g300 60 0 R
+/g307 61 0 R
+/g318 62 0 R
+/g34D 63 0 R
+/g356 64 0 R
+/g369 65 0 R
+/g37B 66 0 R
+/g395 67 0 R>>>>
+endobj
+69 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+70 0 obj
+<</Filter /FlateDecode
+/Length 138>> stream
+xœ=1Ä {¿Â@ò:v€÷pŠ®ÉÿÛ“mn ³»ŞOã‡0l«ğÔÇz	¨»üÖÔç¦nÆ‹Š¡8Åê‰pÑ¢ë´Ï¿9O<Hoá´r¡oî7uğKî£ĞÄ¸™zA5$BnãÔ ×ÜóA‹ *û ôr}ãş…ä¨-7–Îz<å¡şı79
+endstream
+endobj
+71 0 obj
+<</Filter /FlateDecode
+/Length 218>> stream
+xœE‘KnD!÷œ¢/€Dû‡9Ñ(‹Éı·‘áM²+ËvÉT#ÒÑé x@_l‘,úi¦E§×éú‰a·Ë1!è9I¢gì3Ğs)ŞÍ} /Q˜&úšãG»]f.5F\)í–ê/'iXÆz~öĞxŠwÕQ™ààG.ş4wÓà¿rEõC#xµĞÓR“.‰%µ=X“Òİ§cÙB¯Ì“ÊT*²­cæ…İœzQë7%¡¥k!eë—Şm:Í¡rğ\e·ïöj¿ZÌS	
+endstream
+endobj
+72 0 obj
+<</Filter /FlateDecode
+/Length 228>> stream
+xœ=Ğ;n„!àŞ§˜XòÛp¢(ÅîıÛÈğï6ğhlFu.r‚Uİ ’
+3ü(!­7¥D£ÔÁ¡¨,°F`SÕÃ×¡àE'à®ğ¯Ul`Z=£b~´Éıc:/*îç›¼\Sñ"_<Ã1JÀK1óbS®yY=oF^ô±é2²—mætä4pV`,g$6Y§Ç)%ÒÏíêßñ³êB‚6ıQX€»Ê7ËK›·Şáp¨b¸€GÄPpÿeSJ5ª#Æ
+Tvåv·wğ9Û;Ø¦!ó™úß»üÒ?Q.Wª
+endstream
+endobj
+73 0 obj
+<</Filter /FlateDecode
+/Length 243>> stream
+xœ]PMkÃ0½ëWèØŠ“¦;CIä°–õ¸¶’Ù8Î!ÿ~Ä-ì ñ„Ş{<IÔ]Ó±K(>¢7=%ÛH³_¢!¼ÒèÊ#ZgÒ}ÊİL:€¨»¦_çDSÇƒ)Å'nNqÅİÙú+íA¼GKÑñˆ»KİïAôK?4',@)´4€¨_uxÓ¡È²Cg‰“KëáR÷Œ¯5ó\ŞÒoiÚPÔ<È¢P(ÛV±ı·«nŠë`¾uyªÊ¢8µ
+äK›ñS¥@¶MÆÏeö¸³7·íâGL³ÄHœò[r´-”cz|.ø°©¶ú{rŞ
+endstream
+endobj
+7 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 253
+/FontBBox [68 416 1484 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 73 0 R
+/FontDescriptor 47 0 R
+/Widths [1344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1578 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1341 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1189]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g142 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g18E /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g1FC]>>
+/CharProcs <</g0 69 0 R
+/g142 70 0 R
+/g18E 71 0 R
+/g1FC 72 0 R>>>>
+endobj
+74 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+75 0 obj
+<</Length 17>> stream
+485 0 0 0 0 0 d1
+
+endstream
+endobj
+76 0 obj
+<</Filter /FlateDecode
+/Length 224>> stream
+xœ]PÁjÃ0½û+tlÅNÎÆ0R>l+Íú­¤†E6sÈß{¡ƒ$xÒ{è=ñN_5ùü–‚0ÃäÉ%\Ã–,Âˆ³'Ö´à¼Íªİ.&2Şéë°¯MS`Rğ;Î~Íi‡Ó›#ÿL“§Nn83>l1~ã‚”A0¥ÀáÄx÷nâ‡Yx•]´CÊ>ï—G7ü1¾öˆĞVÜüº±ÁáÅdhF&…P û^1$÷ow(ÆÉ>Mb²oH!ZQ¹Ç´¨J²—»¥„”küj¡÷„¯Å‹ªÔü"n
+endstream
+endobj
+8 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 241
+/FontBBox [328 416 1016 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 76 0 R
+/FontDescriptor 47 0 R
+/Widths [1344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 485]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g6EB]>>
+/CharProcs <</g0 74 0 R
+/g6EB 75 0 R>>>>
+endobj
+77 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+78 0 obj
+<</Filter /FlateDecode
+/Length 119>> stream
+xœUA1ï¼Â@Â…$ğV«Òÿ_«d·+õd00†>:Lƒ2Ê@gÁğ¢,ÏğKçV,LiÙ ƒSh{|NY¾f´ÓË‹»6{İM”f›æ-ÑštxĞaÏ3µò~àËÿzé[ùş'z
+endstream
+endobj
+79 0 obj
+<</Filter /FlateDecode
+/Length 71>> stream
+xœ344µP0P0´0PĞ54±4P0403P0PH1ä‰(ärAEr ]C3….cs4&HoÂœ¨ş®®4. å/r
+endstream
+endobj
+80 0 obj
+<</Filter /FlateDecode
+/Length 179>> stream
+xœUAC1C÷9…/	ä<¿ªºèÜ;"ùÕLW8~1L˜‚N[Î(ãÁVà§é$ï={:?rÍ	õ@'m@İĞ9Òp5£–+µ¨;á«¥Í£H¡&25¬	šÎ¢0°‹<p5Zn_h©Õƒ·:ü­7÷œr‹s^ı°ÖßC4Ğİï>‰náXs ëH¬èƒ»õ*OÒ¼¶É;z5óüüÖ5_íÙ~êD
+endstream
+endobj
+81 0 obj
+<</Filter /FlateDecode
+/Length 145>> stream
+xœ]»Ã0D{Mqàñ#Jó8R(û·ÃRññG3
+…0¦‚Ş·x°m§x7/B±Î)#oœfğjBë†£EÙ¶™H›¹adÄÀÑH¯3ğ:uÁ÷üjdı/Yıæ˜dÄû9:Ä,Ï\mÔTHT€J…¤×şJã—{÷]WÏÕ^íÙ>î-2ë
+endstream
+endobj
+82 0 obj
+<</Filter /FlateDecode
+/Length 139>> stream
+xœ=Î;1ĞSpKÆ89£Uš½ñÉvÏò0€åÎÂPåa˜«ğ´_©› ÷PşİÚÚf|¨ÅæVO—™<í¹'£¡.Fkä´F5æ¾Ô-Î7-xqÊæ1İ
+U‘Ô¹bsZ_:YÒèzgv7ÿG„§Oîìr~¶Ç)ı ˜7«
+endstream
+endobj
+83 0 obj
+<</Filter /FlateDecode
+/Length 128>> stream
+xœEAC!÷œ‚˜ğ¤_á<6MöşÛÅ¸bx¨Ã„^.xoPdÂ?Òu®ZuÔ!j›×féOŞ(4”M5ğ]šæG8èÊgJ'}·®KË
+´j¨í²Ã’!â\ ¯S¾Sç5çšÕã*Â÷¡?s¦2‚
+endstream
+endobj
+84 0 obj
+<</Filter /FlateDecode
+/Length 225>> stream
+xœ5ÑIn1Ğ=§ø°3œÇQ+‹Êı·.÷îyB|,*†ˆcÈ’V%¦ãGÈW´şH˜¥uÎ†ø¼2vlzíi(uŒC„c¤$6ùŒ\…‡–$FfAM1Êì…36½Æ°Q›p·«MißİŠÕ7W¡jö{±ÓFä]<$âÕ·µP§FGóà«Mšóxå©«W\ÒÕÚYŠÙá"KÜ­Dñ%x(#0œÂ¢ké•qu™ã¹=‚!fè©l²ÓDÏa:ÆœÁĞâ“Ç_>$Ú£1†ªõ?ÜÙôKúşâSê
+endstream
+endobj
+85 0 obj
+<</Filter /FlateDecode
+/Length 76>> stream
+xœ3462R0P°´PĞ54±4P0422Q0PH1äds¹LÍÌ¡ì0Û@!‡ËÜAÃäÀšÑ8 Cs¸àæç ÌÍáÊàJã +_”
+endstream
+endobj
+86 0 obj
+<</Filter /FlateDecode
+/Length 117>> stream
+xœ]Î;1ĞSÌ,1ÖŞó8ŠR$÷o#X'ÅvÏ˜Ï0Ì¡àT4ú©`w‡9”qôÔGHV­şšéîj¡K.×ğ[È¸?Âìï®T=Ğ†<PX</ö¡W[!g—;çÍb3“95£îìK^ò”/ 6*²
+endstream
+endobj
+87 0 obj
+<</Filter /FlateDecode
+/Length 108>> stream
+xœMK
+1C÷>….`°’óL)]¤÷ß–L`èNBOBtv¢AéÓÀ„áEI3¾28aXr'ZBÆ|ÌØí´Ü²4è¨êĞ^Eƒ2—¤hÏÂ¾©È:ÍKÚsaÉŸ</–|ä-?Ú Q
+endstream
+endobj
+88 0 obj
+<</Filter /FlateDecode
+/Length 116>> stream
+xœEAÃ@ï¼Â@¶ÀòTQÛÿ_+6QzÂÀØ²ÜÀú*1!x+…ôãK¹µ'‡¶ÜĞÅ/RÕz–iV‘jC&¸† G‚g¢œ8(¼o^mÊy[²´'Òÿ²+İ®v‹>tÒ3¡%
+endstream
+endobj
+89 0 obj
+<</Filter /FlateDecode
+/Length 225>> stream
+xœ=Kn1÷>E_ ‰?ø<EY¼Ü13ÎŠ2î‘`06ƒDL±·B_²¼dèweò@e€ÊĞl 	ÅµZâÁÏŒÏšùS©¬
+w¢ÔŞ˜¨C×r>áÊ=/‹!ª ÎÂµt¨e>5cPwÃ¥@»QıÀµÊìÁ–™İ/TÄm:èû6UPæØ8(K ô	3iPªÜ‰ò»NóZC»¡±çïu®õ³‚g?3ü.Ë~PK@²_0Ş³È [Â:A^˜5|`L/ØQ­ Ğ×>b{g?öš…by¢şãÇå{ı½Vñ
+endstream
+endobj
+90 0 obj
+<</Filter /FlateDecode
+/Length 293>> stream
+xœ]‘İjÃ0…ïõ¾\/Š“ôg+A›4‹ı°¬ÚJfXã¸yû‘¸t°‰OHG2¯ŠÊš ä‡TÍA´ÆjÏãpóŠÅ•;c!Í„6*Ü§¥«¾q óª¨§1p_Ùv D!ä'wf~OG=\yòİköÆvâé’×+õÍ¹îÙ‘ ‘ĞÜ‚Ì_÷Öô,ä"[Wšm0aZ_òúïâkr,²eN£5h]£Ø7¶cÀ$!eIÀVÿÛ¥Y”\[õİxÀ4%I²=`zŠœ`¶\Ì||&Àí&rI€Ï‡…w	¾”‘7x("o	ğxŒ¼#ÀüÎ{,î| À2ŞïÓÅğİÙl}÷‘‰ºyÏ6,?Xr˜0–orƒ›Usıˆ—
+endstream
+endobj
+91 0 obj
+<</Type /FontDescriptor
+/FontFamily (Inter)
+/FontStretch /Normal
+/FontWeight 400
+/FontName /BAAAAA+Inter-Regular
+/ItalicAngle 0
+/CapHeight -1490
+/StemV 109
+/XHeight 1118
+/Flags 4>>
+endobj
+9 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 253
+/FontBBox [52 416 1670 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 90 0 R
+/FontDescriptor 91 0 R
+/Widths [1344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1376 0 0 0 0 0 0 0 0 0 1158 0 0 0 0 0 0 0 0 0 0 1850 0 0 0 0 0 0 0 1543 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1566 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1308 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1314 0 0 0 0 0 0 0 0 0 0 0 0 0 1322 0 0 0 0 0 0 0 0 0 0 0 0 1524 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1413 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1390 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1150]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g110 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g11A /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g125 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g12D /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g142 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g178 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g18E /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g19C /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g1A9 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g1C9 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g1D9 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g1FC]>>
+/CharProcs <</g0 77 0 R
+/g110 78 0 R
+/g11A 79 0 R
+/g125 80 0 R
+/g12D 81 0 R
+/g142 82 0 R
+/g178 83 0 R
+/g18E 84 0 R
+/g19C 85 0 R
+/g1A9 86 0 R
+/g1C9 87 0 R
+/g1D9 88 0 R
+/g1FC 89 0 R>>>>
+endobj
+92 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+93 0 obj
+<</Filter /FlateDecode
+/Length 183>> stream
+xœEAD!D÷‚˜PçqÒéÅÌı·Z¿³âi•% O%&XP$S&1ı ÕÓ_©úû­İYŒ¤æÔÓ•,bÃjİìÔ#±Á§Ój…–ñ_»ËÅpØs'`?±;5£àC®Yzqåœ	t7½†Ôï°#ôàjÀçae6PÊØ_­Y2kPíl§ú}o°ÃYÎ©$R»€Ğj"R2¢ºÙë¾\İ¾Û«} †‰K
+endstream
+endobj
+94 0 obj
+<</Filter /FlateDecode
+/Length 129>> stream
+xœEÏ;!ĞŞ§˜ ù6>Q”bsÿ6r`“Š'aŒ¨02&šˆ)„‡‚ñ2›hŒ÷ætA‰–ÁpåE¾9Ck*6<Øƒòw¦!™ÏûıhÑĞÛKì	³ZÁ"3©k™µü\ñõëûü¹èEOú —ï-–
+endstream
+endobj
+95 0 obj
+<</Filter /FlateDecode
+/Length 134>> stream
+xœ=¹1sV±ÀO–XŒƒ“ë?5HÊÎĞìP¢ºÀv\"¦Q‡:ŞB/±¤‡BVB=]ÊóĞŠMÍÁŠÔ:’Ë¦MÆñKóÎšO25uœ››>Ô›xÈ‚uM\fÚĞ‰Â9ÊŠ)}>aÓ²h×´¼¡—…Y++ûÿ›ù›¾w5
+endstream
+endobj
+96 0 obj
+<</Filter /FlateDecode
+/Length 171>> stream
+xœ=ÏK
+ƒ!à}N1Œy™óXJíı·E#ÿÊ!3	St°M4f`¶å‰Óşİü‘Hé{Ô8dÓÆÃ™{¡®
+ØÏ¢4ß8©mô~eæXTNîH³ÛïáW‹ôÙêägNœÎ”Ä"‘Ëo‘ù,xOy\kÈwKàGªQq4éY0›'ÖÑf7¨*ZãLn,š>ŠéÙ5y(C0-+ÿé\ô¡7ıôÜD²
+endstream
+endobj
+97 0 obj
+<</Filter /FlateDecode
+/Length 126>> stream
+xœ=Ï9
+C1Ğ^§˜4Öbû<?„ÎıÛà…TzHhkP0:
+iVŠe¥_1[qîXšşÙƒğH”‘Šd;x$3eDİ#ËˆUÜ$˜ÒÔ·+2õnOó«GBym}ui˜¯™xÄ¬ÎC’Sî'¯{?ò–²‡+‡
+endstream
+endobj
+98 0 obj
+<</Filter /FlateDecode
+/Length 215>> stream
+xœ5ÑKn1Ğ=§¨ çq4Ê¢sÿmd»g÷TXâc•RT
+¬jáøQ
+«­?*‘]aÕ¾0,:ôY¨rpÌÆ,OM,
+à‰‡ì¤U°áà4¿¨óî°UàÙˆÈ‹E)z™sE‘àºÛGkjI°ÊdÍw—ˆ¯™~7Tàîº(™Xt8½1¬ÁáßIÈî2Gıì‘¶i{ˆ¶’b{ÔÍ¡Š¹¡æ›‹\ŞÌTÁZqÏ¸‡;ç©xH½ÀY09×?aÑ/}è~P=
+endstream
+endobj
+99 0 obj
+<</Filter /FlateDecode
+/Length 135>> stream
+xœ]ÏA!Ğ=§ø0”óØ4]Lï¿m”étÒ•/ä?Şe©£Á5 !‹""oªşõqze’ñïÌìu?†_µû5­¨¬ëã¶IÖdÁBÑw«âkŠ"¶›o*L+Š4‡1'&5¶d¶Nh0f^Eö‘7¥_ô¤?\55
+endstream
+endobj
+100 0 obj
+<</Filter /FlateDecode
+/Length 123>> stream
+xœUÏK
+Ã0Ğ½N10xô±•ó¸”.Òûo‹c“ĞİCHÃˆJ¢‚‘($¬a ãE	ëS_iéYŠ7d?P´2YqÊuuc%’]ÿí~S££Qè‰86†¸Å¢YÎ-.¸†\ÜOåm¯ÏXFÎÒû‰!yËÒ†,¼
+endstream
+endobj
+101 0 obj
+<</Filter /FlateDecode
+/Length 106>> stream
+xœ=»Ä0C{MÁˆ>}ìyr®ğíß‰wùHÂ%ÙAÃ—âış’e0Ly’Mf[g6¨GÜ²ôi„¶4D%”Y8$Â^¯ù¢¼Õ<¤÷à>3ßS~rÊ½ .
+endstream
+endobj
+102 0 obj
+<</Filter /FlateDecode
+/Length 181>> stream
+xœEKC1÷>E_Àm0ŸódÍâÍı·#â$o× ¨2¦‡C‚I2A—®8L
+‚¿±3!¸F¨bnñ^˜®DŠaF©‰YT<FÆê Ä{ÊPöŞ|Ê›ÆåqBû4î»XñÒœqÛÍHpIbªÈ &ëÅ¥zw¤æ&Añ<ûQzKÂì›òQìğóÊmÒ(ÅîëX}”y`j¶ªé
+­øÀ—ó†Ë7¼Æïx]0Cx
+endstream
+endobj
+103 0 obj
+<</Filter /FlateDecode
+/Length 154>> stream
+xœE;AC{NáŒ„`à<E)6÷o£Ùü*[`„"ƒdÚn‰…®p<…Ñp:LëZÚ²Kñ©—‹Y˜HM0¹Hoè)­üùLbxÄ¶–3
+©ŠaIÄ
+fáğşÌÌwjÁ«ß—‡Xü¿ò§x¹Õİ8e¶Ã¢1°š0XøîW	óùşyÊCîòŠm3£
+endstream
+endobj
+104 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]‘MjÃ0…÷s
+-“Eœ4qƒ µğ¢?ÔÍiì
+jYÈÊÂ·/²L
+]H|ƒæoxQ••5ñ?¨škÕÆáî±uÆB¶eÚ¨°Tó­úÆ/ª²Æ@}eÛãŸÔ™1ø‰­Nz¸Ñø»×äíØêZÔkàõİ¹êÉ&@J¦©^¼6î­é‰ñY¶©4Ù`Â´¹õ_Ç×äˆmç:KnÔ it"ßØ …/	dõ¿·l‘ÜZõİx@±“…8”PœŸ%`ö’ø"÷bæ\D>&ŞJÀC‘x'ósâ'	x|N¼—€åÒˆ\&Î%à9ÍÏ³ÉÅM´#}ä îŞ“sîóîqkcéñ5npQÏ/?†
+endstream
+endobj
+10 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 235
+/FontBBox [20 426 1636 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 104 0 R
+/FontDescriptor 91 0 R
+/Widths [1344 0 0 1794 0 0 0 0 0 0 1210 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1228 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1254 0 0 0 0 0 0 0 0 771 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1081 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 670 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1211 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1151 0 0 0 1676 0 0 0 0 0 0 0 0 0 0 0 0 0 1151]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g300 /g0 /g0 /g0 /g0 /g0 /g0 /g307 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g318 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g34D /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g356 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g369 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g37B /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g395 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g3D6 /g0 /g0 /g0 /g3DA /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g3E8]>>
+/CharProcs <</g0 92 0 R
+/g300 93 0 R
+/g307 94 0 R
+/g318 95 0 R
+/g34D 96 0 R
+/g356 97 0 R
+/g369 98 0 R
+/g37B 99 0 R
+/g395 100 0 R
+/g3D6 101 0 R
+/g3DA 102 0 R
+/g3E8 103 0 R>>>>
+endobj
+105 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+106 0 obj
+<</Length 17>> stream
+576 0 0 0 0 0 d1
+
+endstream
+endobj
+107 0 obj
+<</Filter /FlateDecode
+/Length 224>> stream
+xœ]PÁjÃ0½û+tlÅNÎÆ0R>l+Íú­¤†E6sÈß{¡ƒ$xÒ{è=ñN_5ùü–‚0ÃäÉ%\Ã–,Âˆ³'Ö´à¼Íªİ.&2Şéë°¯MS`Rğ;Î~Íi‡Ó›#ÿL“§Nn83>l1~ã‚”A0¥ÀáÄx÷nâ‡Yx•]´CÊ>ï—G7ü1¾öˆĞVÜüº±ÁáÅdhF&…P û^1$÷ow(ÆÉ>Mb²oH!ZQ¹Ç´¨J²—»¥„”küj¡÷„¯Å‹ªÔü"n
+endstream
+endobj
+11 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 241
+/FontBBox [328 416 1016 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 107 0 R
+/FontDescriptor 91 0 R
+/Widths [1344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 576]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g6EB]>>
+/CharProcs <</g0 105 0 R
+/g6EB 106 0 R>>>>
+endobj
+108 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+109 0 obj
+<</Filter /FlateDecode
+/Length 158>> stream
+xœ=Ï;®C1ĞUÌøØÖã(zÅËşÛû*İ‘5F5•VuƒJlà¥´Ô[J·†Š
+¸æÍ°ÕÀ¦¬ûpüS®	63Är°z 'lò’KË {OlÌiØt1qRz66ÅzŞ²‘YÈò÷z•µÀi½_E&XEiõô¹'´6¹Ô¯å —<¸Gš:fOıMô¦/ÛÃ6û
+endstream
+endobj
+110 0 obj
+<</Filter /FlateDecode
+/Length 168>> stream
+xœ]Ï1®1ĞSÌ,^8£è›û·_`+Eº×Ì0ˆÚ†ğ…!W–ò†^x	™{éC\ˆÛ0DÉŠ!>±(õği2ê†/vëC)?Î™ÅªÚìúÌ€wL¦Â<iæqM9«Ín,j*34£¶í‹şèîß¦ãC3mSÃ1¦Î³¨ÅzufmrA'‹Bx3%0‚mc'›“Á¾û¿7kÀ›ş3CU
+endstream
+endobj
+111 0 obj
+<</Filter /FlateDecode
+/Length 173>> stream
+xœEÏAÃ0À;¯Ø ÆŞãªÊ!ùÿµrâ¶·» ZŠƒU›A¥æx)…åÒEÙÇ‚Š9¸*#À‚I%n’8)CÀ+o„‚µÂêÁ$o{fÕ×®Ã2À^‰Iwéís»öse ı{`ÈØšÔVù>ÛÁYíAïr§:Ø$Ğä~iÿ3é Ë.¸È*Ái
+×®±&Ò‡¹I”ê³9ÿ!'ô¦üã=î
+endstream
+endobj
+112 0 obj
+<</Filter /FlateDecode
+/Length 139>> stream
+xœUÏKÃ0Ğ=§˜D2˜}WQéı·	©šOÁ6Ğ ›7„8^L3|HÏvú(‹ÄÏ½ÔsºÏ‹YZärÛ-RCàá©p,Êc[o8ÈgÎš
+\{…1¥E}ZY4¯ªsI<°èò•Qœ®)}°Uş»Vë|ûµæM;}¥˜8@
+endstream
+endobj
+113 0 obj
+<</Filter /FlateDecode
+/Length 219>> stream
+xœUĞAj…!à}N12IÔä<–ÒÅ{÷ßõ…®ü@t&¡õ5ĞH7P+aø¢òğ-™~tnya…%Gdâ%eşßåµ©ãÃ‰VU˜5Èúh‰+ÿŠZñéÖGœ¬@3:\wf¢ÏqÎ%³ì(ÇnDíŸL;–óòuÈz`ê˜Y°ìØ³îsI0<Ì«	šîøN/1S¸Oø¸{ùljÉŒ=,gâ-^-'šûƒ>vãÃY„×^Ô$ÎË%I»,S´Ô~q_ºRëşÿ—¹|Ë/MX/
+endstream
+endobj
+114 0 obj
+<</Filter /FlateDecode
+/Length 129>> stream
+xœEÏK
+ƒ1à½§˜ó0'¥t‘Ş[ò(ÿÊ™¡‘P°v$–PPk†âEÉ¹#5W|{#J¤pE3=âŞ»ÛºòƒCSîÛ‹ä|‘ªHd64/WCªõëB"Q=cG	+'Õ=å)p¼æÚÿç.2å#où¥Ü-¶
+endstream
+endobj
+115 0 obj
+<</Filter /FlateDecode
+/Length 115>> stream
+xœM;
+Ä0D{b.`ğXv"ŸÇKH‘½»Èd«y ù¨Ïl…C'ô¨øP8_Qu}¶’†gßşÙï·´>Q¨•¢%{a¡Ô[Å’d;NŸ¼Ó“ã5w&í|°·†Ó—Şı%·\ò©p)
+endstream
+endobj
+116 0 obj
+<</Filter /FlateDecode
+/Length 145>> stream
+xœMÏA
+!À{^ÑìDG}Ë0çÿ×%QØ½HI·–q!#é…ÄjÖ
+
+;>Ö†D²ã÷Œà HB«¢Å9Å\+ä	K˜T[Èl@‡Á¬{ÚÇ®XuKÑâ7–‰WŒíØ_—hµ”í~aOú?ö¾k
+{>¦Ú™<ŠımOİ“ŞôëŸòÈ-_.D7g
+endstream
+endobj
+117 0 obj
+<</Filter /FlateDecode
+/Length 105>> stream
+xœM1
+1{¿B0Xql’ÿËŞÿ·KB»J²„Ì­ÃÀPöi Í„áCY™á÷¥µU;Jz$4š£ddìöìJb:4}ì,	%¹±æÇ{4[|¿şÙQòªRrË%/Ì!”
+endstream
+endobj
+118 0 obj
+<</Filter /FlateDecode
+/Length 56>> stream
+xœ3±4S0P04µPĞ54±4P06¶P0PH1ä1 B¹\é0DCæ ©ËáÊàJã pór
+endstream
+endobj
+119 0 obj
+<</Filter /FlateDecode
+/Length 282>> stream
+xœ]‘ËjÃ0E÷ó³LAv^M`8v^ôA|€#]A-YYøï‹­B#Î ¹pïŒÈË¢´& øô½ª8`c¬ö<ôw¯oÜéµQáÑÍ¯êj"/‹jw¥mz B_Üš!ø™îo¼ñá5{c[\\ój	¢º;÷ÃÛ€	H‰šù[íŞëQÌ²U©ÙÆÕ5¯ş&.£c\Ï}İ¨^óàjÅ¾¶-%‰D:Ÿ%°ÕÿşÒ$Jnú®=Ğ¶HI²ßH İ!òVí‘wèEŞK ã.ò‹ÊÒÈ	tÚF>J b9›øù$^3ùlìá`²8­ñ™]İ½gæ]Ïy§¤Æòó®w“jª_ŠZƒ»
+endstream
+endobj
+12 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 228
+/FontBBox [-26 442 1098 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 119 0 R
+/FontDescriptor 91 0 R
+/Widths [1344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1170 0 0 0 0 0 0 0 0 0 0 1254 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1194 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 758 0 0 0 0 0 0 0 0 0 0 1256 0 0 0 0 0 0 0 0 0 0 0 1211 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 496 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 496 0 0 0 0 0 0 0 1124 0 0 0 0 0 0 0 0 496]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g24B /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g256 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g267 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g288 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g293 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g29F /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g2B2 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g2D1 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g2D9 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g2E2]>>
+/CharProcs <</g0 108 0 R
+/g24B 109 0 R
+/g256 110 0 R
+/g267 111 0 R
+/g288 112 0 R
+/g293 113 0 R
+/g29F 114 0 R
+/g2B2 115 0 R
+/g2D1 116 0 R
+/g2D9 117 0 R
+/g2E2 118 0 R>>>>
+endobj
+120 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+121 0 obj
+<</Filter /FlateDecode
+/Length 137>> stream
+xœ=ÎAC!Ğ=§˜˜"èylšnşı·B»{‰ÃŒ,[ĞÁ"h<¹ƒÙ;¤ãÅdj¡‡¶ïÀ}j2wÉUq(Í"íV-qš:4øç\‰äUİe.ÖX©ÕCÊ5<¤²’£O´a…¬¸d–ŒõƒĞ¡eZŞËoRSy~•™SÃ8~ñ¦/s6…
+endstream
+endobj
+122 0 obj
+<</Filter /FlateDecode
+/Length 79>> stream
+xœ³06V0P°4SĞ54±4P03qS¹@ˆP.—‰‘”ÃVidjc˜˜+äp™˜‚ØÆ†& ¶*¤bl’©9\\i\ æ
+endstream
+endobj
+123 0 obj
+<</Filter /FlateDecode
+/Length 157>> stream
+xœUĞ;nD1ĞUÜXóõzŞ(Jáì¿ìaŠé$2m!nâÂaã%t2Æu²ß‰M&ñÍ\Ø”61|ÆfvŒâ€pÆRm	/ÃC]èLT­ŞS[©×ç¦+Uiqäé·w{ªÃìÎš#ä£‡2³]ë¤ÓªÅkâ¡ëåÃ(W„-ŒÈ{é}=ïŸlú¥úS9;'
+endstream
+endobj
+124 0 obj
+<</Filter /FlateDecode
+/Length 220>> stream
+xœ5ÑIE!Ğ9«¸0¡a=şTjğjÿÓ
+Oÿì¨„FDc‚!:1d
+CÄÊø…ÍÖ•®Æû4$äÊybÓñ,ƒ°)Æ2Az#›—ã¡*ÇH)ga”ë•ˆpg:SEIİ~Âåj“­ï­D÷k^¹ŞİŠ9_?d¢Áğ<±aëjÓªº.î©ÔóJ¸k½.¬4Œô@plòÌÃç0RğĞp˜Æ‡5'ÆŒ<p^º©S‘ï”¾ıqM—¦‰¡æ0Y¶ºî»¦æCb=•3ììë.kÓ/ıĞ?„ÇWÌ
+endstream
+endobj
+125 0 obj
+<</Filter /FlateDecode
+/Length 108>> stream
+xœUÎKÀ Ğ=§àMøh´÷izÿmØjw/:À°Š"!áÁéte$¼üMIq@v'a&Ò…ùéÃ?§²2»ıV‡Rä³ßK¹¾Œ5ªHÌ°²sM°ŠUb+/Ùmáİ‘npÃ=†,a
+endstream
+endobj
+126 0 obj
+<</Filter /FlateDecode
+/Length 187>> stream
+xœ]Ğ;nD1ĞUÜ ™?^£QŠ—ı·#Û“éØpE=0 Ñ`ñ9 ¢øJÍ­šrZç‰å÷{%]W:¦*xV }^,
+ÏK÷O›°Npwc‘U_>ä:ÁbjxHFØÿb¯öæü³´€+YLpÙîº4¸*{™¿XÔC.§83.¼‹µ=r)ìûíS-¬n0W°İvx›I–¾#ûD¸è›^ô½D{
+endstream
+endobj
+127 0 obj
+<</Filter /FlateDecode
+/Length 205>> stream
+xœ=ĞAn  À»¯Ø˜°€(ï±izhÿmÛÛˆ	°P§@@Ut
+H_PÁ[xı´rp¿ºŠ=ù"v+ÏH¤zNG,vúj–"0:úœİL´ø]$Íá.è4WDäÓnKı99Ñ©î8ku’ãnq†ßÇw#¥z$’ù‚U·£İÌø÷Wj)Ö:ÍnÑ–ó‡ØíëŞ¤Ó'~š‡MİÄ
+>óL8Œağ)èK1XØmÙc†£GX¡îy©9°tTÿÿ™gÏöÕZQ
+endstream
+endobj
+128 0 obj
+<</Filter /FlateDecode
+/Length 79>> stream
+xœ]ŒÍ	€0ƒï™"I[K»ˆ‡çşWi)
+ò…üØ{§Ø7—.ZÕ#Io”©™lÎÎŸ‹À;^˜Ó¨´šşl3ÖoàÂ‰×Ñ
+endstream
+endobj
+129 0 obj
+<</Filter /FlateDecode
+/Length 242>> stream
+xœ=ÑAÃ0Ğ=§ø°ÛpWÕ,ÚûoG7»…À‡HŸéM†0Dl 3^BS5õ¥(œWM†^iLl*7ËD[fğahk6½ãCÍ% ìc^‰H–Ş5‡İ<¢´I§ÿR®y+K·A:Ûö,ÌI&ZÓ7—áCİnÎ³ö‰¸ûÔ)ªœ[ß+lú£Êb_2íEå@ëæãlq8–Àò4Ó£¶HlrYÅ£ªêËÃìæÊÕÿ™ùpó°zQ'£…EA„ëRén;7S›·SjÓÊ_q<ne©¾?Î¦+¸Æ<£3Ç›ş¨-j+
+endstream
+endobj
+130 0 obj
+<</Filter /FlateDecode
+/Length 206>> stream
+xœEĞËmD1Ğ=UÜ,ñ5¸G£,fúßFØ/ÉîH ¸ š†¨bHH@ÄÊøšl­-çÆ)Í|TìØt-ŠJë)<1µÎ<Æ&ûŸ}¤UøÔSf’ˆ%›Òó²²0b9VFÊÄ¦•|ù¾´”1FGêô›Üç¥…a¨'N&ËÕë{kóM2W÷	,ÎÁÏ6}Ó”…1Ëğ!·‡Æı­a‘¾öXVÀ=ú/n˜ú«MuêíåPj>b‰¾©]Î(æ»æouçxÑiƒPÔ
+endstream
+endobj
+131 0 obj
+<</Length 82>> stream
+590 0 128 -208 422 359 d1
+128 359 m
+266 359 l
+422 -208 l
+216 -208 l
+128 359 l
+h
+f
+
+endstream
+endobj
+132 0 obj
+<</Filter /FlateDecode
+/Length 89>> stream
+xœ-¹À0{NÁè±#xAšìß’İ¨#5¦P¨—°ÙvªóVØI<*ÊKëÛhjÆ…3˜JÕ³T°`v²ÚNkC5{0%u_/ü°bß
+endstream
+endobj
+133 0 obj
+<</Filter /FlateDecode
+/Length 90>> stream
+xœ=»	À0D{MqdËßyBšìßEºÇ}ÛR(rW¤YÕ©Ã•¥¬vø!Óï0tbËÁi`ÊWØtØRJh¼ğÔ6‰¾Æ”ïÿŸ[¹åc
+endstream
+endobj
+134 0 obj
+<</Filter /FlateDecode
+/Length 272>> stream
+xœ]QËnƒ0¼û+ö˜" i–¥Ä‰C*Í€½PKÅXÆøûÊQ©[»ã™Ù‡©¨î•Ñè‡e:m”ÃiœDh±×†œSPZú-‹·K¨¨îõ2y*Ó„1 ú‰½¼[àpUc‹GBßB§M‡‡¨„Ö³µ?8 ñÎAaG¨xmì[3 Ğ(;U
+×~9=DıÇøZ,BóóÚN¶‘èÓ#aIÂ•%'hÔ¿·lU´ünaEÎ%I*8aÅÓ!1¾=G½k·2yç—ÈÌNXş€ë
+d6y¹—ÍkU‡ÖÂúö™åìwçjƒû7ØÑU8¿Q†q
+endstream
+endobj
+13 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 236
+/FontBBox [96 416 1205 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 134 0 R
+/FontDescriptor 91 0 R
+/Widths [1344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1292 833 1249 0 1265 1323 1245 0 1270 1159 1267 1270 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 590 590 0 0 0 0 0 0 590]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g53F /g540 /g541 /g0 /g543 /g544 /g545 /g0 /g547 /g548 /g549 /g54A /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g5DF /g5E0 /g0 /g0 /g0 /g0 /g0 /g0 /g5E7]>>
+/CharProcs <</g0 120 0 R
+/g53F 121 0 R
+/g540 122 0 R
+/g541 123 0 R
+/g543 124 0 R
+/g544 125 0 R
+/g545 126 0 R
+/g547 127 0 R
+/g548 128 0 R
+/g549 129 0 R
+/g54A 130 0 R
+/g5DF 131 0 R
+/g5E0 132 0 R
+/g5E7 133 0 R>>>>
+endobj
+135 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+136 0 obj
+<</Filter /FlateDecode
+/Length 192>> stream
+xœEĞKn!Ğ=§¨ ùşœ§£Q=÷ßFœİÃBåÖE p&¯$°Èá‡GÍïá²A¸“úÂd—–¦ãÇ¦&cLß‰Át\ã0ä³3ØÁl†™´ZL¹+ê”LœİË)Z×ø¶½»å=~‡zM-ğ>47ÜÃõa
+2-ÆÜ+ZšY©‹²V’KG^ßôgU¨ı¯b•zšÓzéíŒšŠP‹’ëGÊ©Øq²,×7¿–½ÆÙ½O?
+endstream
+endobj
+137 0 obj
+<</Filter /FlateDecode
+/Length 157>> stream
+xœ51C!C÷œÂ@ŠpªªÃïı×*@·ÉvlÖPĞ…
+ú¨0Å‹Ò‡'}…:FİSqT¥ÆÄr^~„l†b˜}db S6,iŒƒ®ÅÃôZ±d#iÆ†B÷z½IKfï—Ïš5œßTcÙ¥öñİ™z v×İ2T,©Êÿæ½ŞØ>­RgÇjéûÈ[~?Ó9»
+endstream
+endobj
+138 0 obj
+<</Filter /FlateDecode
+/Length 90>> stream
+xœ]±€0{Oñ ùc”8û DaöoQB„îşuÅ1¡ +®UA­ŠÒ>Å)ã‰fGˆ0w¤ZÙ-?Êi)uÅı?ZCÈÛ£#ä].a&!d
+endstream
+endobj
+139 0 obj
+<</Filter /FlateDecode
+/Length 85>> stream
+xœ]K
+€0C÷sŠ\@H¦E§÷q1Ş+-ŠŸU^BàÉÙ@(ˆIµbÄ*ëqXYzæÈi®i¢Ê—C~_^¨â>.¡é®´Ç›—/m·ÍNb†
+endstream
+endobj
+140 0 obj
+<</Filter /FlateDecode
+/Length 171>> stream
+xœUĞA
+C!Ğ}N12‰=¥tñ{ÿm‰şRº{¢dâ°Ù€‚f(lT°ªÂJŒ™zYkjßc¿ÕFÇ’ã¨—lÃq	õg(nÕG†vdĞÆ’Ævè(ŞëAÔŠ%›¤;
+İ+"Æ­%sÏI“Ê\r:
+Õ<wõı$—Ğ=Ãœêü·–ølßZìÌ‹£³Ï¦…Ã'³Ÿ»°%/yÊ±Ê@s
+endstream
+endobj
+141 0 obj
+<</Filter /FlateDecode
+/Length 53>> stream
+xœ355P0P0´0PĞ54±4P06ñS¹@ˆP.B:ÌÑ…9Hêr¸2¸Ò¸ i
+J
+endstream
+endobj
+142 0 obj
+<</Filter /FlateDecode
+/Length 259>> stream
+xœ]ËjÃ0E÷ó³LA¶ë¤A‘1xÑuó²4vµ,dyá¿/~Bg$İ™«ËdUTÎFdŸaĞ5El­3Æa
+š°¡Î:H34VÇ½Zwİ+LVE=‘úÊµpÈ¾¨³c3^ÍĞĞØG0¬ëğp“õX=yÿC=¹ˆ	†Z`òMùwÕ²Uvª¹hã|ºÉúïÅ÷ì	³µN77z04z¥)(×ğ$ÈËR 9óïî²)šVßU §y’ä™ _7~ÀÏåÆgüe?¿,\lü,€ËóÆ×uÎŞq™¸¤òøŠB ×èVû‹qëè‘®ü¢ZÖ/k[yÍ
+endstream
+endobj
+14 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 197
+/FontBBox [122 416 1400 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 142 0 R
+/FontDescriptor 91 0 R
+/Widths [1344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1340 0 0 0 0 0 0 0 1496 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1231 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1209 0 0 0 1528 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 550]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g41 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g49 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g5F /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g89 /g0 /g0 /g0 /g8D /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /gC5]>>
+/CharProcs <</g0 135 0 R
+/g41 136 0 R
+/g49 137 0 R
+/g5F 138 0 R
+/g89 139 0 R
+/g8D 140 0 R
+/gC5 141 0 R>>>>
+endobj
+143 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+144 0 obj
+<</Filter /FlateDecode
+/Length 110>> stream
+xœ=»1C{MÁH²eæq¤¸ìß¶“tdÀà£ —ƒ6,<\¶8ŒxlFD^PGn×”Ÿÿ–ì­DgB[ÿÂÊOÙXFäp¨mÉ)«îğ-Á¥·VçT5âdÊKòÒ<!Á
+endstream
+endobj
+145 0 obj
+<</Filter /FlateDecode
+/Length 108>> stream
+xœ=Î»AEÑœ*^H|f`©g,ËÁºÿÔZœ .d‘`İ—"ÄaYx)E¶¾äk·nÚê˜vÙƒÄ¡fybU€Õ—àY›è¡ÿ&S«¥À*Á%9˜NÓ×s«ôkÏñCzÓ!;  
+endstream
+endobj
+146 0 obj
+<</Filter /FlateDecode
+/Length 167>> stream
+xœM»Ã0D{NÁğ#şö	‚òşm`¢]é	:ñîÈ*…„"8x!+9~¼	($\P‘840§4‹0«:™ØvÅ‘E—Æ³ù4Ì× â×ÅwŠ¥Öœ1[dÍ®ÙšÉÜ¬FÏĞùr£N¡ÜáÄmgön"İOä©í÷&´æuN³ıÆï½-øÁ,¹ç`“¶_ªoŒÌmØÚóãşÜ‰N,
+endstream
+endobj
+147 0 obj
+<</Filter /FlateDecode
+/Length 243>> stream
+xœ]MjÃ0…÷:Å,“Eã´Ğ…0¸
+/úCİ@–Æ® 	Y^øöE²q¡‹Í÷FÇesmÈFàŸÁé#ô–LÀÉÍA#t8XbçŒÕq›r×£òŒËæÚ.SÄ±¡Ş1! øvŠaCm\‡GÆ?‚Á`i€Ã]¶GÆÛÙûH
+VU`°g\¾)ÿ®Fe§Æ E—Ó]¶Ä÷âÊ<ŸW7Úœ¼ÒÈDQT n·Š!™»MÑõúG&^Ÿ*EQ^2»½îÌv®NPı¼’/¹îÒ)„İ¹C@Š9©ì6ù´„{˜Şù¤JõäAz»
+endstream
+endobj
+15 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 180
+/FontBBox [22 416 1306 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 147 0 R
+/FontDescriptor 47 0 R
+/Widths [1344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 772 772 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1329]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g59F /g5A0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g5AF]>>
+/CharProcs <</g0 143 0 R
+/g59F 144 0 R
+/g5A0 145 0 R
+/g5AF 146 0 R>>>>
+endobj
+148 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+149 0 obj
+<</Filter /FlateDecode
+/Length 130>> stream
+xœE1Ä0{^±@¼'§è
+çÿíÉNtéF»ì VXª™BğQò•_Ô­A0É†û(LRiúgµÜı3œTRk’‡¼,»ş’w{.òJp„aÒè.	Œ4°J¢X[6Õv:ûP™ıT–·r¾öõê¤” *£
+endstream
+endobj
+150 0 obj
+<</Filter /FlateDecode
+/Length 194>> stream
+xœEĞK1Ğ=§¨XÎÓÑhûo#:Ù=ËVXº3âŒ&VQ/0^B²nŞ4\À¸I¸çA“aGÆ‹¶£„«ĞFt”	Ú‚‹63VLZêLbA+Õ#î+jº„MÏ\CŸ	/úM{Ÿ)oú'“¦ÚñŞŒPÜ4$fÚfe¢¹×†é\`±s¢8vÌàÚ¸~ÑßtzD#qS”~ş¸ºÍÅÒ8j–MWH=Y±>Åı)›œeôôGNÊ
+endstream
+endobj
+151 0 obj
+<</Filter /FlateDecode
+/Length 159>> stream
+xœ5ĞA!Ğ=§¨˜P€"çqòó=÷ßNlİ‹©»TGc§‚Á€)~(9ûÖ¯[ôt4#OªE,!ãú’Šæ¦¨1v´s,éqß<‰j%/©ÓĞ££Ñ’ÈYWKjä5Ée*Îìªıƒ~ü}ç^„¤İn»ĞÑ¯ñßøín6Î6/m¼|W¿·Xò•ü®9[
+endstream
+endobj
+152 0 obj
+<</Filter /FlateDecode
+/Length 123>> stream
+xœEÎA!À;¯è˜ĞŠ¢ïq3ÙÃÌÿ¯•ìœ¨„NÍ¬ŠD
+¯P|(­Ú‹”;Cn)ÇÌTìÜ)iÍBSŞê{{ÍS}ËWŒ”ñ2×±Öÿµ„If$jïÁøaÛ´`GW[3Ì÷Â:wÉFä-0
+endstream
+endobj
+153 0 obj
+<</Filter /FlateDecode
+/Length 92>> stream
+xœ]Á€0ÿ™ÂTŠCÊ>ñûQ¡ÊïlYÖÑ²BÁ¢HÌ‹‚4ƒb¥´NqHoâ†dV’9è™m¡î#WŸÉi^®CÖh!¯Ot]69AÎ!!
+endstream
+endobj
+154 0 obj
+<</Filter /FlateDecode
+/Length 85>> stream
+xœ]K
+€0C÷9E.P˜Ô¶¶÷q1Ş+SÅU>„<e+4ª“Ê0J³Ø„èŒ'ŠV}jª£Ñ![~¾«?“Un5&ñùÁr¼\¿y;.i¡
+endstream
+endobj
+155 0 obj
+<</Filter /FlateDecode
+/Length 257>> stream
+xœ]Ïj„0ÆïósÜ=,‰Ö]ZÅEğĞ?Ôîh2Ú@!Æƒo_bd=$ü†Ì7óåce}«­	È>ü¤
+Ø«=ÍÓâaGƒ±å¨
+{µİjl°²¾5ëh¬m?ˆì“3¿âáª§ÀŞ½&oì€‡{Ù5‹s?4’ÈAJÔÔ+_[÷Ö„l“jM6˜°îeó×ñµ:Â|«³äFMšf×*ò­çEUI «ÿ½]’¢ëÕwëAğ\¢à¼È$ˆ"KœG~Iü$Aœ‹ÄEä*ñY‚xŞ{.Û}bÜSy|E-Ş“[t›ıhÜXz¤ë&UñüU*y™
+endstream
+endobj
+156 0 obj
+<</Type /FontDescriptor
+/FontFamily (Inter)
+/FontStretch /Normal
+/FontWeight 600
+/FontName /CAAAAA+Inter-SemiBold
+/ItalicAngle 0
+/CapHeight -1490
+/StemV 156
+/XHeight 1118
+/Flags 4>>
+endobj
+16 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 137
+/FontBBox [50 416 1441 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 155 0 R
+/FontDescriptor 156 0 R
+/Widths [1344 0 1490 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1350 0 0 0 0 0 0 0 1509 0 0 0 0 0 0 0 0 0 0 1479 0 0 0 0 0 0 0 0 0 0 1240 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1204]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g2 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g41 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g49 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g54 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g5F /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g89]>>
+/CharProcs <</g0 148 0 R
+/g2 149 0 R
+/g41 150 0 R
+/g49 151 0 R
+/g54 152 0 R
+/g5F 153 0 R
+/g89 154 0 R>>>>
+endobj
+157 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+158 0 obj
+<</Filter /FlateDecode
+/Length 182>> stream
+xœEAnE!Eç®‚˜pÖóšŸÚıOÔg'rá T‰	#¨cœ'1}¡Ué·¬ø³bŸa/ÆPÒê	¥ÉsÃÓ=z(op™UL[2°æ?tg¹âÈ‘@L^3†åÉª–Ûäïzñ’î%t7½f!XI÷¾Ãpği@ê›g+¬7+9èi©KaBqÛœı
+Ìß~Õº(O¥‘L=Ùèi#Ö·ˆgŸürûİ>íkéK‰
+endstream
+endobj
+159 0 obj
+<</Filter /FlateDecode
+/Length 128>> stream
+xœ=Ï;1ĞSÌ,yŒ1ø<¢›û·±w+‰›)*¨BjICÅ‹¢3P†¾›AGOLC}c‰»n†J´ƒá&+.9cŠ“gTÌ¡g¿ë­%6æq·ìVkĞp”˜†%=cFÚ<ÎUyõ]ÿ\ò‘·ü §<-Æ
+endstream
+endobj
+160 0 obj
+<</Filter /FlateDecode
+/Length 137>> stream
+xœ=Î±Ä0À^Sp –dÅÖ<~ßdÿöAËø*„"­ÖfâRuƒjL˜ã£r›S¯dObÿº¬åQ„cI9›‚±*áei‰å8æsüÖ-Å>fÌq—|¥æÄ+½[Ñ£ãòh…ˆ%›ãnØ©4­mbÉlQœyRu¹É¶bÿ“xä`4­
+endstream
+endobj
+161 0 obj
+<</Filter /FlateDecode
+/Length 173>> stream
+xœ=ÏKD!Ğ9«¸0‘ë±S©Á«ıO;Šy=!ÂEt°³
+˜³Ã8ğÇ´«›?Ò,=Gİñõ|i‰–C'¤Ã%öµ(S7ÎĞ¶ÒEå”D†ßx—¼Z4´_›íĞÎ‚“™ªX¤)Å§È|¼_y]ki]OÃ,.5M­Æˆ3VÑÜ',&Zràtn,
+µbÊ~5g¡:Õ¡RóßÌE_úĞ?)BDî
+endstream
+endobj
+162 0 obj
+<</Filter /FlateDecode
+/Length 171>> stream
+xœUÏ±C1Ğ)nKƒyE)~öo#ãäK©x…Ã,èˆDcfe(L·ß‡™EÌç›ŞoÆ®ñİlúëX$É_ïâ”¬iæXT§d‡„A:Ìú‹\ÇFÈNLT{%‚¯¢Öa÷ñ½hÊ~‘Š7©úá0CfEEŸª†–¨äÆ"O9¬?»Ïƒ“,íğìgÿİ¹èEOú [D
+endstream
+endobj
+163 0 obj
+<</Filter /FlateDecode
+/Length 129>> stream
+xœ=Ï1Ã0ĞSü }‚ø<®ªéı×ÊqÒ‰|Ê„yAÍÜ‘¹ú—É_ñ±êyU^‹Dg‡Ñ¹1%Flf7h½R«S.šS²í›D2ïë‘O)}í¼ÜÚ5Ñx@‡¦øàæ¹if+ÛıÉß+úGŞò¾Î+’
+endstream
+endobj
+164 0 obj
+<</Filter /FlateDecode
+/Length 218>> stream
+xœ=ÑËm1Ğ=UÜÌêqô”Å¤ÿmä™IvGFÈ\ÑÀB7XÄ²\ †/¡È[?Ônw‰å_fM}ã£(mpZaSØa.rup-…Õ€ËíA¯Æ¦‡íğ4ğX#êÅ¦œ—îJT¸¦ïÿ%Àí‹¦X–Zí÷ÛÑ&[úS<3jNõfjCUÁ¡7{Í™áLïÖ¸¨4Á.‰ª [ÅYØtSÍ‘ã`©Dd>Øä6-¬:0;‹ôÓyN sbˆx¶üìı½Ã¦oúĞ/)³P·
+endstream
+endobj
+165 0 obj
+<</Filter /FlateDecode
+/Length 137>> stream
+xœ]ÏM
+C!à}N1LL¢9åÑ…½ÿ¶øÃë£+?dÇ*’‘¸4…7^Ln†ÄÌÒÇãxfqı÷Î¬ºƒïÀƒå¾5H´ù°±Ì£“yp	´µ*:¹’pÆ ŸÍ’V‰£Â,otÒÊ›k­İ(«zqYŸ|ğŒ~ÓE_>Ø5/
+endstream
+endobj
+166 0 obj
+<</Filter /FlateDecode
+/Length 124>> stream
+xœUÏ11ÀWì,±cü‹¢—ÿ·‘}ÎEéF V­9¬‰B2A2@ÇƒÒŒSo‰¬©ŠŒbæ8$c@qÊººq%’­ıÛ£~Y•è¦Á~áO^¬#Qll¸ÏåâüUŞví÷¸&l¬öû‰C^ò”É<,¹
+endstream
+endobj
+167 0 obj
+<</Filter /FlateDecode
+/Length 107>> stream
+xœ=±1{MÁˆ²$ëçùà‘ÂÙ¿îòH¦E¿ĞHÈt(^€â#ÃŠ)¿dCSªêè¬@.&ÃĞœDZ¡õ%ÔÑŒŠ[b\Ë3Dø¦Â¸›·t3xÎÌÿ‰)oyä¶³ 
+endstream
+endobj
+168 0 obj
+<</Filter /FlateDecode
+/Length 152>> stream
+xœMO;B1Ûs
+_ RÒæÓœç!ÄPî¿¢¾VÀæX¶c«†CàVÕU]÷CÉ‚7õ®L²(pk†I®ÜjÀ-À=
+¶¸(Ô6V[Õ·ó¢qÂÎ—Iiö‹“§Ä¤¡?œ"àj†;xxG4g|8Up‘»Nc©,Ûv^Ôı/°}¡­Ï{•Ü^ô¤4¾4I
+endstream
+endobj
+169 0 obj
+<</Filter /FlateDecode
+/Length 151>> stream
+xœ=»1C{MÁˆúÙç‚ …³ØI®"AIM
+Ÿh$È*„Z‡Ï‰·°A‡Y?CW½$Õ+¸9jKé]2&o_CÑ’ºmt´` ÌĞœ9;šqntÏ_–¾·iü^^²ó?ğ.¿$Šˆ­‘è¹LîóÄF›~c€³°î?—¼ä)‚¹3Œ
+endstream
+endobj
+170 0 obj
+<</Filter /FlateDecode
+/Length 292>> stream
+xœ]‘ÏŠÃ ÆïóÛCÑ¤Û´ºI9ì6í¤:É
+#Æòö‹º°å78ßøñ-ëª6ÚúéFÙ '6Êá4>œDrÇ^Èr¢´ôKo9´hYWÍ<yjÓÀ9!ô{=y7“ÕIw\ıp
+6=YİÊf´yXûƒOAv@Ë·Ö¾·e›Z¡ñÚÏ›[Ùüu\g‹$u–ÜÈQád[‰®5=gL~¹@£ş½ey’Ü;ùİ:àl+g¬¨pvJ|À³×Ä|Ç"ïYà"qø˜8À‹2ñV ßŸ¿àÇCâ ^-ı… ~^æ§¿öÇhxq¬‡xŸ™È‡sh|ÜAÌ!$ >×dGTáüıÃˆd
+endstream
+endobj
+17 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 235
+/FontBBox [20 426 1706 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 170 0 R
+/FontDescriptor 156 0 R
+/Widths [1344 0 0 1844 0 0 0 0 0 0 1253 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1247 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1278 0 0 0 0 0 1278 0 0 813 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1125 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 723 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1254 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1202 0 0 0 0 0 0 0 0 0 0 0 0 1165 0 0 0 0 1205]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g300 /g0 /g0 /g0 /g0 /g0 /g0 /g307 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g318 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g34D /g0 /g0 /g0 /g0 /g0 /g353 /g0 /g0 /g356 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g369 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g37B /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g395 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g3D6 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g3E3 /g0 /g0 /g0 /g0 /g3E8]>>
+/CharProcs <</g0 157 0 R
+/g300 158 0 R
+/g307 159 0 R
+/g318 160 0 R
+/g34D 161 0 R
+/g353 162 0 R
+/g356 163 0 R
+/g369 164 0 R
+/g37B 165 0 R
+/g395 166 0 R
+/g3D6 167 0 R
+/g3E3 168 0 R
+/g3E8 169 0 R>>>>
+endobj
+171 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+172 0 obj
+<</Filter /FlateDecode
+/Length 173>> stream
+xœEÎK„!à=§¨˜ÈC…ó8™Ìâïûo;ˆİ³òK„¢X–£ƒÕÑØ¢ƒ9:¤ã‡i‰§^¡‰óÕø3ÔÆXØT	„/4f,‰«MCûµYé,°h¡ŠM^|Š§ÄCÿ…ÊıüË÷m¼:A—–™Cg–½å7ıÑ™†™_j(šZ/Œá§Š¢­5a>Ñ‚g3±ÉÕŠ!95g¡6Õ®Rùß›Yà—ŞcuC°
+endstream
+endobj
+173 0 obj
+<</Filter /FlateDecode
+/Length 158>> stream
+xœ-Ï»mD1DÑœULÄ?YŒ…ƒuÿ©¡§ñÃàŠŒa¡,b
+‘ÕPÃPªıQ—ÈÊõ¬îˆÍ›:l]øR[ƒ5–n¤ÆÅ&w¿´p°y]D86=¬4<«Q¹Ÿ›*ä²ÍÁí‰N—-lY®|IVxfĞ¥oÏ‰¸Ú¤S¯Oî,yn„ŒëœŞöM¿ô¡%6ˆ
+endstream
+endobj
+174 0 obj
+<</Filter /FlateDecode
+/Length 170>> stream
+xœ]ÏAD!Ğ=§¨˜ ‚ÀyœtfÑ}ÿíıéÅ¬|‰R¢‘`daˆCÄÊørçÖ‡Âf#µ0j!ƒ1$›2×åûñ¦ğÅíÛ®9›õpv*‹",1D¦Â­mÒ’Çİµ´Îé~jô³bhz}Šoú¥¥=U†™ÅåtÇ˜–î‰M‡±Ì£$q&›¢ôò¬±.îäá4FßüïŸ]àE+B¯
+endstream
+endobj
+175 0 obj
+<</Filter /FlateDecode
+/Length 173>> stream
+xœEÏKnÄ0Ğ½NÁ0¥X¦Ïãb0‹ôşÛBIfºòƒ?4E'Ñ¡…F†ƒô„~h^ú5‰ö1ĞV‚ìÍçÄ6Í8M1Ğ<ˆyTšˆ¬Â¶#u3*Ä5‡Ğ%¶]Ÿ^>Ô×+;$=“ãÑ6_W­¼Ö1ê¬äİQw<ğ³ímQõ2k²H¢‰cL´åB2ol›“75„&hÆırÿ‡œö¶—ı›=n
+endstream
+endobj
+176 0 obj
+<</Filter /FlateDecode
+/Length 142>> stream
+xœMÏA!Ğ=§ø0DĞóØ4]Lï¿m˜a2İÈ‹üÄr0”Ñd8#BÁx	…:šˆL|É¦•²òx¼:†*štëğsTj“{¿oW¤º!d¥4°)?k2tá è3mw«0ãê;cSŸwDÕ&f³”ç¦ËWÆ3ÂÃ%–Ê¹òßµZçÚ¬1zÓœ8+
+endstream
+endobj
+177 0 obj
+<</Filter /FlateDecode
+/Length 214>> stream
+xœUĞKn…!à¹«80ñ 
+¬Ç¦éàvÿÓF¼ÿM:â‹„‡P‚ˆD'U@šÂLğÅ¶d[
+K•Õñ »:ÉÀ«EÄ§ê¡Û‡jè¸=#çä[»IêÛg£”¬8×ÉÕt:fupìæv_BNw&bºŒqªb]¾Šä'<Ä‹Yq7›«¤áàrèpœL'ÎUBç=Ês¦İ~ÚA973‹K]g\Ìuº}9Ìz2P•»yÚe„£»¯‹[YÔ9àùõ™yøn’Wc
+endstream
+endobj
+178 0 obj
+<</Filter /FlateDecode
+/Length 126>> stream
+xœEÏ;1ĞSÌ,ycğy6Z¥pîßFş%Õ<		^VA$––A²"ãEÑHÕŸÅ £4U}áw]3¤¸6ªá`F—½v#9ùs‹ŒV‰Ô®G·˜—íR‰ÄlmåœOwùX9¾>9‹tyË#_¯-Í
+endstream
+endobj
+179 0 obj
+<</Filter /FlateDecode
+/Length 114>> stream
+xœM»1C{MÁˆş=ƒàŠËşm@[@RéA$EµÒá /$¶NÔìp¼h,•©ùì™H<[ûgé·å®m¾ºRÁ:˜XªUN,Ç©ê“-ãhÁç59ƒvş°®§š~ıËn{Û¡))
+endstream
+endobj
+180 0 obj
+<</Filter /FlateDecode
+/Length 106>> stream
+xœMK1C÷œÂ@Â	!á>U5zÿm•húYÙ2ØzdìJO9Ãƒ²3ÃKzn­£Úg ÄÓ¡>%«ç¹Ş½’È>NÖ”äÚÍ¾Ş9¡ó³úgDÉ¨n’Kò‹j!´
+endstream
+endobj
+181 0 obj
+<</Filter /FlateDecode
+/Length 56>> stream
+xœ356S0P04¶PĞ54±4P0¶´P0PH1ä1 B¹\é0DCæ ©ËáÊàJã qê
+endstream
+endobj
+182 0 obj
+<</Filter /FlateDecode
+/Length 284>> stream
+xœ]‘MjÃ0…÷sŠY&‹ ;uÒAb7àE¨›8ÒØÔ²•…o_l™ºøF3Ş‰¼,JkŠß«Š6ÆjÏC÷ŠñÆ­±nQ–j¾UW;yYTã¸+mÓ¢øäÖÁ¸:éşÆkï^³7¶ÅÕ5¯Ö ª»s?Ü±˜€”¨¹‘¿Öî­îÅ,Û”šm0aÜ\óêoâktŒÛ¹N£Õk\­Ø×¶e $‘H—‹¶ú_/M¢äÖ¨ïÚe;‰”$û­ÊŠÈOhwˆœI ı1òNN‘÷è¸hŸ%Ğ)|@ç,òQçÈg	ô²¼ç³±ÅÁdqZã#»º{Ï6Ì»óNIåÇw¸ŞMªéüzNƒ
+endstream
+endobj
+18 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 228
+/FontBBox [20 442 1190 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 182 0 R
+/FontDescriptor 156 0 R
+/Widths [1344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1278 0 0 0 0 0 0 0 1193 0 0 0 0 0 0 0 0 0 0 1278 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1211 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 796 0 0 0 0 0 0 0 0 0 0 1281 0 0 0 0 0 0 0 0 0 0 0 1254 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 536 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1166 0 0 0 0 0 0 0 0 536]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g243 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g24B /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g256 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g267 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g288 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g293 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g29F /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g2B2 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g2D9 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g2E2]>>
+/CharProcs <</g0 171 0 R
+/g243 172 0 R
+/g24B 173 0 R
+/g256 174 0 R
+/g267 175 0 R
+/g288 176 0 R
+/g293 177 0 R
+/g29F 178 0 R
+/g2B2 179 0 R
+/g2D9 180 0 R
+/g2E2 181 0 R>>>>
+endobj
+183 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+184 0 obj
+<</Length 17>> stream
+516 0 0 0 0 0 d1
+
+endstream
+endobj
+185 0 obj
+<</Filter /FlateDecode
+/Length 224>> stream
+xœ]PÁjÃ0½û+tlÅNÎÆ0R>l+Íú­¤†E6sÈß{¡ƒ$xÒ{è=ñN_5ùü–‚0ÃäÉ%\Ã–,Âˆ³'Ö´à¼Íªİ.&2Şéë°¯MS`Rğ;Î~Íi‡Ó›#ÿL“§Nn83>l1~ã‚”A0¥ÀáÄx÷nâ‡Yx•]´CÊ>ï—G7ü1¾öˆĞVÜüº±ÁáÅdhF&…P û^1$÷ow(ÆÉ>Mb²oH!ZQ¹Ç´¨J²—»¥„”küj¡÷„¯Å‹ªÔü"n
+endstream
+endobj
+19 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 241
+/FontBBox [328 416 1016 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 185 0 R
+/FontDescriptor 156 0 R
+/Widths [1344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 516]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g6EB]>>
+/CharProcs <</g0 183 0 R
+/g6EB 184 0 R>>>>
+endobj
+186 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+187 0 obj
+<</Filter /FlateDecode
+/Length 71>> stream
+xœUŒÁ	€0ÿ[Å6Ø9bú	âãìÿ+j@ü3vlbq¢Õƒâ4n'X&_(µÍı‡O›ø>¹úÄæp
+endstream
+endobj
+188 0 obj
+<</Filter /FlateDecode
+/Length 183>> stream
+xœEKn1÷>E_ ‰6`ãó8zÊbrÿmäÏ$+—‘(h˜9 `(„>ì¶
+_,«¦ø)Î
+Å³_éQ_Ìpmj'\+„Õ³xôUõD°CÒ"nó,iÜ>jä3{Í´–Œ
+ºqY¢ƒG˜…ŞÇIï¶ö°KÇ¿y{O”'ŞÖş?Ò+7×iV1’÷Äğ1%f+²‡bÅ–f†´8­³ìt¯òï”Ï=áS¾Ë§üiD
+endstream
+endobj
+189 0 obj
+<</Filter /FlateDecode
+/Length 131>> stream
+xœEÎ;!EÑŞ«x@òãcÃz&ŠRı·àÌTYàK&lŠÄ:Ì%Cñ¢¬™â+•ÅÜgjZ1ÅµüI­1Ş/““¡1—3w‚zW\=tÉÓÑœò95Ï5>˜Í0ÅÌnw×ğh‰l¡SŞì¥cß[«ÌúÁõ¬_­·ü Nğ1“
+endstream
+endobj
+190 0 obj
+<</Filter /FlateDecode
+/Length 144>> stream
+xœE;!{Ÿâ] É6`ìól¥ ÷o#ÀÙ­#µÒEZ0D}€ñZãKMV0÷[z˜dÑÿî»šs“ÂJ]™4F1SˆVEq‘$a©¸(?Â·Âà‘tÑ#6ShÒç¨ó´+¢fKËìf·H¾H†&Ó›½wìÆµËÌ\ÏşuìM?²J7”
+endstream
+endobj
+191 0 obj
+<</Filter /FlateDecode
+/Length 220>> stream
+xœ5ÑKnF!Ğ9«ø6`ÂC^ë¹MÓÁíş§şvv1S0Ú±Ä…!j	5|	EÚè—„µG'¶ÄãjKá¡#ÂÊXÙ†ìÆªx(‚±ª/¹5V‹bs`u\Wâ¡•Î5*Cd\=T§ø¸·ŸÌF{ózŞ!yï,KÌİu{‹â«‡,şwÅâdî+N™ÛÆ‚)¸Òn:mN0Y°B/U(–—£“±Üâƒ­SäP[Q;±”sşà!gûĞNV	lºÙ6Ÿ:ó½$<]íÓ˜!Ü©<ôCßôsS#
+endstream
+endobj
+192 0 obj
+<</Filter /FlateDecode
+/Length 118>> stream
+xœ]Î»Ã0ĞSÜx’hŠó(R$û·eÙEºÇ/¦MQØCÁfµâEqë©ŸôÔšÆØ2:¦ìn…ü+¬Åãfq(J¥#ÿ/L±>.vúµµ§Sï—OĞíÌp·c È¤;ú”¼å*Ù
+endstream
+endobj
+193 0 obj
+<</Filter /FlateDecode
+/Length 227>> stream
+xœ=Ğ;nÄ0Ğ^§˜ Å¯Îã Há½PÖºòƒi‹£É #$¢ÂZ˜ŠæÜúŒ˜ÖHe2HÜp¬Ã{“q}ÀJË×ÂæÈ5Ï*¯¯®¡^ß iı¥&„TÆ=¶Ê%¸‡vÔ
+‡¹‚Ö>çà)ü0³ÿz¾zøp‡mF&bEÃà<AáŠkÌêwú”âû©²ï Õedr
+ºÆßpI$ã3ŒuhÎ•ì‹4MLd1áª ËÂ5‚d•Hs³#«+WİU÷eWÍ Ùéó¬z×w–ßñ¬äWâ
+endstream
+endobj
+194 0 obj
+<</Filter /FlateDecode
+/Length 266>> stream
+xœ]MjÃ0…÷sŠY&‹ Ùm’„Àµ1xÑêæ ¶4vµ,deáÛK!….$¾Az3ó+›ª±& ûğ³j)à`¬ö´ÌW¯{…,GmT¸UñVSç€•MÕ®K ©±ÃB ²OÍüŠ»BÏ=í½{MŞØw—²İk¯ÎıĞD6 )QÓ ¬|íÜ[7²(;4šl0a=\ÊöïÇ×êóXgi5kZ\§Èwv$œKu-¬ş÷vNŠ~Pß‘½Hœ?–D~J\IççÈG.A<å‰óëÄDQ$>Juù”Å™·îÛô-¡»-uõlˆ1F+›	cé´›İ¦ÚÎ/¹I|U
+endstream
+endobj
+20 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 253
+/FontBBox [76 416 1739 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 194 0 R
+/FontDescriptor 156 0 R
+/Widths [1344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1158 0 0 0 0 0 0 0 0 0 0 1889 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1321 0 0 0 0 0 0 0 0 1336 0 0 0 0 0 0 0 0 0 0 0 0 1332 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1507 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1176]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g11A /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g125 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g178 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g181 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g18E /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g1A9 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g1FC]>>
+/CharProcs <</g0 186 0 R
+/g11A 187 0 R
+/g125 188 0 R
+/g178 189 0 R
+/g181 190 0 R
+/g18E 191 0 R
+/g1A9 192 0 R
+/g1FC 193 0 R>>>>
+endobj
+195 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+196 0 obj
+<</Filter /FlateDecode
+/Length 140>> stream
+xœ=11{^Á,±˜3Ü{Eiîÿm8éF6Ì€y…!“.C-X…_ å+é!È¬·úº~äf¼©ª+5ëxr¹iÓÄõ³WGÕ› 1­–™Óİô©†ŠñCÒ8]y˜HC+
+!l,„Ÿ’6…ËáÛïš¼›z½0•5—‘8¯xÓf6Ü
+endstream
+endobj
+197 0 obj
+<</Filter /FlateDecode
+/Length 79>> stream
+xœUÌQ
+€0Ğÿœ"ÚÒuî>"~t÷ÿ•m
+ú÷Iö
+›sSoÂª•ÂC1°¢7}œ˜M+ñRÄ˜p·O—¿Çjİæç5qáÄåÔü
+endstream
+endobj
+198 0 obj
+<</Filter /FlateDecode
+/Length 108>> stream
+xœ=Î»1Ğ^SpúÙ²æq¤¸ìßgÒ½‚"•3 ÈëXŠ‘–…—RæÑ—Üäè¢XÜ!vÉÆ”Ä¦ÃòH«ûÂ}×­›ş™Xm\\î9ô(XLp<olúĞ›~5a È
+endstream
+endobj
+199 0 obj
+<</Filter /FlateDecode
+/Length 112>> stream
+xœ5A1ï¼Â@‚àòTUÛÿ_«M¶·Âcç ^ê#;F%¼:^.û˜æø¤-	’ûmÉ?pIoõ
+°”QnÃ’s:ê1bWÒ%·ïğ%mÔí™eñ<¦¼å9"=
+endstream
+endobj
+200 0 obj
+<</Filter /FlateDecode
+/Length 110>> stream
+xœ=Î1C1ĞSøH1@Î“ªêğ{ÿµúÉW·7›†L(Gvô,°:^”Ì­¯¸µ­K¢
+:OJ£ñ ±d“Í&"	e¸á¾<½Kş—˜”>Î€ÎY§h3Âa1 ¬‰ç“%yË•5!O
+endstream
+endobj
+201 0 obj
+<</Filter /FlateDecode
+/Length 129>> stream
+xœ=1C!C÷œÂ@"’Ïy¨ª.½ÿZÅ@'„g†
+uGÑêş4ğR±æI_éJÈŸ2l¿ÚKˆÍ2R¬6d‰°¤ÙAÏÔ¶°I†ià¸–|¨-Ñ¯˜HÏs7Ì×=gl7·³J:v2UÜÀ212–Š¿67¼å[4 
+endstream
+endobj
+202 0 obj
+<</Filter /FlateDecode
+/Length 263>> stream
+xœ]Ïj„0ÆïyŠ9î–D×ÂB@ÔıCí>€&£¨IˆñàÛ£Xè!C†ù~“|-ê²6: ıôV6 ×Fyœìì%B‡ƒ6$IAiö.V9¶Ğ¢.›e
+8Ö¦·„s ú…ƒ‚_à”+Ûá™Ğ¯Ğk3ÀéQ4gB›Ù¹Ñ`DPØZ¼µî½hÄ.µBtX.¢ùS|/!}²ıFZ…“k%úÖH8cøı.õo–nD×Ëgë	Ï_pÆÒWAxu‹÷k¹]qè÷ÕY&€gue‚ğ¼ÀóJ ¯Ø-ÙÑM¼¾¾&tØ’³÷hBŒ1ZYMhƒGÒÎº•ZÏ/°€²
+endstream
+endobj
+21 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 232
+/FontBBox [77 416 1248 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 202 0 R
+/FontDescriptor 156 0 R
+/Widths [1344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1351 866 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 764 0 0 0 0 0 0 0 764 764 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 653]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g53F /g540 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g5A0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g5A8 /g5A9 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g0 /g5E3]>>
+/CharProcs <</g0 195 0 R
+/g53F 196 0 R
+/g540 197 0 R
+/g5A0 198 0 R
+/g5A8 199 0 R
+/g5A9 200 0 R
+/g5E3 201 0 R>>>>
+endobj
+203 0 obj
+<</Filter /FlateDecode
+/Length 287>> stream
+xœ]“Kn!D÷œÂ	ƒÛ¸ïE³€ûo#S|³š§v•ño8‹P¤œŒ>lGVVúá°¸¡¨a«Á.©[]Ã7<œè“S¤,¬@ªˆoBxØJjá)
+¬@ÕPÔ.Tq£ËNtCşáD$ë5(b³Š!@Aü&j¡$£Uğ‚ÙÕüÕÇ_ãÒMø´)õ‰¹m¢£s–hş”÷ĞyôÃ©WÖë½˜mğbxgÖ'û
+5Éà:XsZ‹_]/\Ü5jö‘š“¥ìœ'C3ª{Õ¤/ÈqìŠãšĞÍ¼ébh0­ƒí]ÖñĞ(Àı×dyÖ»¶v¢‡æ…l„í#'›éÆ–ıztAİZ7¢e_ì˜ûßrêOÆò·Şİ¿áúD¹İ
+endstream
+endobj
+204 0 obj
+<</Filter /FlateDecode
+/Length 93>> stream
+xœUÎ±À DÑŞSÜH¾€1ìE)œıÛB
+º§_øLfBÁ£"‘l ªAqRFS<²J|H¬ìu§7„ôfHİíç¼ÂRww#BÜòÎ2Wæ+¹,tË%/× 1
+endstream
+endobj
+205 0 obj
+<</Filter /FlateDecode
+/Length 226>> stream
+xœ]PÁjÃ0½û+tlÅnìb%¥àC»1¯àØJfXdã8‡üı°:ØA‚'½‡ŞïôES(Àßst|Æ9.Ù!ô8bÇøàÊ†Zw“MŒwúbÖ¹à¤iˆLJ şc˜K^awö±Ç=ãoÙc4ÂîÑ™=ãfIé'¤‚)Æ»›Mw;!ğ&;hTBYÎü1>×„pjøøëÆEs²³¥™B¼^Còÿv›¢Ü—ÍLŠRˆ×sãnÓªªÉvÜ’3Riñ›…z<>?”bªªZ?üjn
+endstream
+endobj
+22 0 obj
+<</Type /Font
+/Subtype /Type3
+/FontMatrix [.00048828125 0 0 -.00048828125 0 0]
+/FirstChar 0
+/LastChar 4
+/FontBBox [126 416 1016 -1856]
+/CIDToGIDMap /Identity
+/ToUnicode 205 0 R
+/FontDescriptor 91 0 R
+/Widths [1344 0 0 0 1131]
+/Encoding <</Type /Encoding
+/Differences [0 /g0 /g0 /g0 /g0 /g400]>>
+/CharProcs <</g0 203 0 R
+/g400 204 0 R>>>>
+endobj
+206 0 obj
+<</Length1 9496
+/Filter /FlateDecode
+/Length 6714>> stream
+xœİxtUºî¿ëß»ªß]ÕéNçÙéNÓ	¯$MB€ š&Ş/Å£€„—‚*f 'HBä€	AÎ$Ã0ˆè™Ø€&aĞƒˆ:0rˆ£`‹8bgçªgfu×¹wİµnÕªÚ»öŞUûßßÿıÚ@ À%€?iJZúâÏ>è@>€‡çÎ^FjÈ³ d ŒŸûä
+÷ÕÉ –şùË>*,¾ €WÌ^¾$   ¦KVÍÿ’œ `=à±pŞì‚Äeãæ  0`áÂy³uÂ, ¢¾ßcaáŠ§÷şèÌÀz òÄ’¢¹³_/=l Ú àÍÂÙO/‘fÀ_À½tvá¼èÌ ˜€¬XV´|EçEx€D©ıË˜·lğ;Ç$ ]@Š t tv‚ºî<¡ôÅ ‚ 2Ô‚€=B`@A;:?†é Úè{ òx ÚòcY§5şÍ˜Z‹03È¤	«fY‡Ş€Öñé­–¬Ûåe„5ê¨’İyW­©Ø»%µ#ƒ6J€,XOÂªÎN HÙ°îìì¼ÒuŞ#	¡-äy` ,ƒÕWW‰Á|Á E=ê¨ ĞŸ¯ròüÜ@
+¬íÜNvH…äJ>K—ÔŞ7$‘QôuËß˜‚¦ºßæIéû³G·,¹ÀäæUî`gçä©4–M;Àâ Ow€ú¼—ÿQçå”¾ã&Ou‰3wD÷gsóG¤ô7eêÁ§>˜æñ¤ôÍ¡õ©³`¾Ì7&ÿ€{îB÷&y“wğ&yŞà ğı7ç˜‘2•¬ÂáEá&öÀJüüÿìIgĞİôægÿÌšÄDqº¸Y;Hé)éu)¬ËÕUè‰~ˆş	}P4¤vÑXø7Üûß8h) -ä*mù´JiÜ¤-°¶ÀÆî¶ªîörÚëh¬ùŸÌ÷ûè–õmÚ'hw_'î*Ş5¶¶@aw»ºŞÆ®’<F[ µ{½j_A÷øñİhK0]µ<ª€F˜Ñ]'à†¡İuÕ“ôï®ã]íô®:ƒ(ˆë®‹ #`<³áaX	S`6,…å0Š`)ÁÃ0€å°H{vC:¤B„(‚"X|Ï»î;o»ï¼?Š`¬‚'`,€…°ÜĞæB/í[~ğC¸a¬7äÀ"XËa<ó`6B_pÃX
+s!Ü0–ÀpÃƒw¾µ\{šË5)Ÿ„yP ©`ø™Tsa¡&×m¤fkßwÃ"mEË`%Ì%°æ‚
+ 
+a¶Ög€ œÑ®}da> aƒ°Fóv]gNÀ´qAr†l$Gàì0œuğ-1à;d ¬ƒF ˜J=pª`§öf~+ñM8§à"¬ÄÏI3äxÈ%ÂÆŸfÁFØ'°Š±§’R»Ék PARk„b
+B¼O[ à}Ø `+ì†"x_“lÙŸÀ!(‡vØ.\…épÀIê–®9H+Ü„5Â>á>a>”ÃI¨‚°ƒ¬ƒVXN€ÃeÖ*ôİpvÀØÉZÙvÖÊZÙ7° âÅ h—¼äœ†Ûò&é'L„sÄ ÅğÎÀÇñ")¥^ú^…*0ƒ³¬U´C•ä…*q>YEóµ³X]ŸğÍ'ûàªh—æà_¡XğÀIØ©­àğ ›È&ªvÂNí^ÕuexoÁ:Ø"p2šÄl¨‚b:¶Ã. H†" (ÂLxŠ ˜Uv°öA
+«Äj¡¸’!Ü;…ù¤ª„›ğ>áó!]‡RrH´H«a9kUÃáa¡„8nËcÃâˆª‰J€;p@¡İm`$ŠV—µ»v ‹V7üræ#fXHLà$FH$í{zm”,€DÒê¢6†iuªµ£Ö"h-$0#çØ±Ãäx+8Š]ßß¬`ßsüş½yc»Y7Kèö$vcŞĞö$üîÛ4öİ-ü6ÿ“ã7¿NÇëvüªC_b!¡`gK “~9
+¯]-`×ªñj~Áñó¿Ä²Ï9ş%?ãØ¶¯pü£xùÓhvù~—ªñÏ?áø§‹ö'x¡ÿø±ƒı‘ãÇ•Fö±?ZÆÖJ#kŒç9ûƒãø¶pü€ãÙM
+;‡ÿ‰ïs|¯Ï”ûØ§9Zïr|‡ãï9ÜafÍOp<ÎñmÇ*ì˜›LØøÖQÖÈñ­7óØ[Gñ­úæQ{3ßĞ£><Âñp5«†±786Tc·ğw;ÌìÇ×ğ`ş›Øp?Ç×x ËñU¯ØpÇ—÷ZØËé¸×‚/íQØK=q‚¿ÙÂ~³w§à¯9îâø+õuÑ¬¾ ë~)³ºhü¥ŒÿjÀ_Üaf/rÜaÆÚí©¬–ãöT¬©Æjª±ú…£¬šãÛòØGñ…ºíyÛ–‡Ût+Çá¸åyÛrŸ÷aU¹UÃÍ•F¶Ù•F¬(÷±Š,ß¤°rnRp#Ç28®/UØz¥
+ş3ÇuŸSrØsSp-Ç’§qÍ³«ÙÏ®ÆÕ.üÇb>Ãñ)Or\¹ÂÄVZqe@à]aÂÇèr.Ğ'8>ÎqÇ¢¥SXQ5.-ìÉ–NÁÂ¸„ãât|Œã¢t\xÅùçq,à8w‹Íå8d6Ç…³9æsœÅqæt#›iÁ¼œñ.>:İÈµãt#Nã8Õp|˜ã?ÅF³JÇ‡8Náø ÇVãd“ì8‘ã’Â&pÇõÄ±c¢ØØ8f¸‰ÂÑ¹Ql4ÇQÃmlTÌb#bnnc#âğ…·áğ èiÎ0+ËQ0'(@@O‡,l˜‡É±€²M,`Á@”ô4Û¤gÙ&Ì’@ €ŞÏñ>’Âî»…C9é‰ƒ9f)9,« õ‹aƒÆá@Rìl ÇÌqØßÃúÃËà˜®ä°tıRì¬_úc0-ÅÎÒ¢0UÉRbJß–bÇ”  NÛWVXßì«Š[Mûôö±>{ë#Yoö³^{rLæ˜dE_dóåb+z9&Z­,‘£ÇÂ<«Ñ‚	ãĞ¥ä0Çxq±Ñ,c,È,6c8FsŒâèŒÌaÎ‘éHa‘9è°ËÌ‘‚v#@fv´)9ÌÆQ!)LÉAÙje²‚rvV‹‰Y­híÂÎb60‹	-]Ø™Mzf6 9H‡¨I&•[©‘£AÉõ‘¨“Qâ(’&rdvDa0Ã[(&F2#)2’ )(­$}şÿ9àÿµ ÿÃ#^ı{\È«éB¶$HxS‹‹ "±7['PHk>êòùĞù?Bñ(>âYH!¼cÃŸñjÉò×oŸ{R@.a¡°”¨(*ŸoÖŞõÃC
+}Ç÷Âºİ@ÈU á3ÒäØ%xul¨¤…ü$Cñ’«á0éÇÏù9t k„¨€Q€2J\ ¸jõ¹½ÙO2ˆW5†¯7±Ö
+¡´ó
+Ï¾#8ÁKüŞVã2ÕDU»j{8\±¢b­.OB9
+É×ûÜÖ’¯Ÿ¿î|˜i$MHÃ4šÆÒÄ4)M—¦O3¤³!›dÙ˜M³Y¶˜-eë²õÙ†lã$˜D&	““Œ³`™%Ì2Ì2ÖA©ê°Ö±:±NªÓÕéëuÆı°Ÿìöã~ºŸí÷KûuûõûûMĞDš„&l¢M¬Il’štMú&C“qä?¦{*œEg±Yâ,i–n–^ø}¨GÉ#ıd¤G:ì¢71)"QPd[FºM‘…díîÕZÈ•	M”5h\ieyyåæòòÍ_ß¸ñõ×ííÂõ“'4q¼°“ÀOñÓüâ'È@â¯çOóµü9ş4)#Ï’5¤Ü #Y+ )`Ç*Ô°2	jô:¯èBğ£|>ÔÖ”Ş®ÒËçQX¦/CQ¹b!ƒùkdòi2 üî>ºr|pì­Ö}ê¾Ãv êeß@<èq>&²¨ètÆúD‘åÈÊKæ{5…dƒ@.g¢Œ=âåps8tì˜bËê®ı=ÿ¸)S%™}¥8³ÔÂ™>-Ñçqx2ÀÀûIfÿ$o¢(eŞO2Ò©Ã.JBV
+¯…W%Q™#·–<úî²ïÌ¾HŒÓ
+µîÛ·ï$I½ÿ™šI«7ç¯_úÕ·ò­öUŞWè@öô„Q^Qã0”ë÷˜kÄ„r÷¸oµXëx¹Wd =Ú•$»01Á®Oè%‡››Ã¡ó!Å™ÕäP[{H%çÍëòõ,?q‡z“’3]$#}@fÿ¤>$³«rĞ¨Ûº“ycÁ‡æÿ~Îƒ·ïØQ¾sËúiW½5æa1!ùşıË¤§2ûWW>W»ç™ÂåÅ={q»/ş®x·êæĞ"Ö
+˜!'@ÌhDs QªaËôÄd —ŠVS‹ŸJWTÛÔš-«ezJ’Ù©i‰zâÁ%ÃáU¼Š'S¸Ä{‘<×ŞyçTÇşßgìæ;IA“Š\UçšÂZ!î$R)>¦FRÊåÍö³PeæZiŸ]àtC"È	.UÅÍİ–ÜÖo¶eù#<¢b;Ü›ŠÖY¡½£¹Ï#}¿ 2¿òıS''Î82û¥ß}é#Yë>¾E¶òë×Bü·ûıô~vÕôù@¸ãa¢ ÜğJ	Ñ5†„Ùğ
+%å°™ÖDVËµ¾D$™%1D$øTGnuù™öü™|]¾®dù‰#•¨†§
+hsØ¯[Pdğ¤G’DÑaì/eopì÷ş}K?şªış–x‰}ì6şÉÚmÛÖ®/+c‡ø’ù%şyÁbşıwßò›d%ÙB!•	KìŞ}äß~ûÚ P ùR2ÑÌ' €>Êh«2dH(I„I‡š•,U‡í¡ÛF¢^Ó#<â%r|µãÚ9A×‘ÉZ¾µ–õQw ×u^¡5Ÿë…4ğE™ &Y¬q¥ÔØª]µÉ/û£L=z»=\V½Ë›ˆ.«'Á/‡›CšÖT,nS]}ÊÊòß€/•dŞö]R7ÿ{döq{€7QnØúBiÙÖøéµ[¾ı åÛ-k«ë8okãuJV=S²¦xU‰p²fÓ¦ÚšŠÛòZs°¥åàšCÏ»u§Û®œª?Eæ<ıì³O?S²VåşšÎ+t¤¶¢0$!BMä+²¹Ü´Y®Ikâªk}"’„D½Ë”­ª¸-…n‡’›×åš†oè°G¢Æ=›bQuÙß–á¶©ÚNLZ»uëÚõe.«š>™¦jú»?ú-ÿ„9f›P}[ø’‰‡D,&†öÿ$z¾‰ñ|ytóÒK‹Á½`i ·A‚·)Ê*AC”Taó”»›â+z4Új£Ì$ŠF[¢i„›Šû{Ëíª/NOïR|s[{¸½[+J–-K±eùñş¿Ûïñ'ÖC=©êõÆ]‘õÎú¨úèúKñŞÖ×ÀÌŠ7S]bRfÿCH¦Êğn¿ét¡ñ¾_ıú™%Û_#‡y½ä•÷~üî{²~ëÌcÎ?:µüä}In!ãñeó–;Òk|ÇÚ=³ŞŞuôxüúUú““|0}«ºÒ·;¯Ğ©¢Œş@LÔe§V}…£ÖÚûb4Øl£¢L¢32^n¥§w…M-ŠJ­ÛúÈH@4ËÓÂ_R²Ã«d`uYéúM›Ö—–u\éûâüÓ_\=SP›
+i^¸ØzşO„§œÊOñ¯ù—üä#S*Õí':¯P-†hHÄ˜ÊÍÇd(>Yr…¾kc"l&GÆÈíÍé·ÂÛU†ø}âuC—Ñ;5opGêû¯ò0¿H|„>°câ˜­y¿=rôÕüíÃ²úô!ƒˆØÉ Ş}ß6øÓÎ^r¿ŠKqçjí wáÂÀSa±Wèj-äEtR…QŠÍ8ZÅEUø½¸(İšëÊ"É]ö…ÓƒÁÔÚ‚3W¯·ƒ[ËJKËËKKË°EşC¨rÊ#dq…|„?¼ğ§ó­/Ü–g*-ÄAn 	"‘Êõ•bd+ÌäíèŠˆFsm<
+q²>R„1q6¹[¶fÅ¦¹„¶öP›JE¹ıº-Kó˜n|·‘ËH·I]$£SÃWš^›z¬pÑ‰Gùüqóá÷Aº¥¬ôUY˜9]|ãİAYoôéC²H1‘ ÿóÉ]/Ø©ê€&‹vˆ€ş&“®A$ğ¢E<n"$Ğ3Ñl5ÚåóC›ÃC›Ó53iK‡äëé69‡7QŒWÓ\-´yToE“[æN kùš o%}^~]´×>°`nU8[ª&_ÓĞá£©­Û^G’£M®Ød=ÚÊ#"õ®È
++VôhtYOô<Ş;9DÓ(ÑfóŒî-·7wëNnkkî2T¹õºŠ×ÏÙa~
+y÷	w©Ö™™Ó7¬İ°¹ªlÍ†àõÏÇï™2§~øe}·6_»Ö¼¤:-(dıè£³gÿxæá¸Ø†Ô¾»èVÏœA‰èÈà‡§onìb5ìú¢ôTwÀ*”FÓ‹"ˆ0Ö¬#íªjf84Ô®æ5*Û¼J—¨ŠWÉĞ"`$=üØãkËƒÁ~{—¿ò²ĞĞ1Vh¨ÙüÆ+D{Çîü¹—UÔĞ¢ô`†Ô@´®LÍ†á¸(4Po$"ã’E>?´-Ú•b¶©ºòš^fzÉpx	Hax))ä—IB0HóÃiUU˜#¿ª®«€Ä0CR Bhh0Ä†"Ñ8^o‘Ï‡ÂïiL…CòöÈ!*’2UköÑÕßüÿ‘\"Õ¿xvçùãøÃó@ PÍªh1$Â¯ÉQ6«J+JS…cGË(Vİq¢2Á:1.jBL®WnwÀôĞ¸ÊCN=1ÇM«ój9íĞ¡míZê¥de)Î,`”Ÿú™_ôK~_ï7øÙ‘ÙÎì¨ìèì˜ìØì¸ìølW	–ĞV"–H%º}‰¡ÄXYå¬ŠªŠ®Š©Š­Š«Š¯ryIæ #£É]ÊúIk­SØ¸hì†¢½™#'Ù›5vLÖK/yæfŸ‡×Gç¶ğKO	k¿Z^üYÇaí7ËÔ’æçÍy‡;´øo¸süïs§íïrÇñßp‡æïU©#hÙøhÍŞœàDˆ6¨0©ñPo³@›ãş(ÍõÜá÷ä wÿ$	+¾¢òùç+¯~óÚÕ›7ñÒ…[/^lığÂNşşü2?GRHq‘T•±üaú-Ö¼rF îWn´Ô’x<^±Gi¾ù®x%·µİqÌ¾;«ìT÷D°§Vóç_œ_K¾ÙĞ½6TvœUSá¿ç×ø×üÔ#äFw S%ÚÈ¤	ô)-~fâîÄÏFkmì‰èãñZô6Ûı?EŠ»%º;2{İŠâ%ã7”–nÜXZºAˆI©wêê§jSú¨´^¼Ğ±iÊ42($’~dJÕ7Ç è:Z
+L
+Dˆ’AÁK£ş¸dEĞÙäóÍ!5\µµ‡Î¿§İğÉ Yqƒ›¸?øI†ìW Ãå€2&“ÉòdÅ–Gº‚êOLqÒuCójÃáÃ©MëF<9 W¥öşø½s4ÿâSk{¨¼lí¼BEZÉ°20›‹Ñ™àÒéÉàt%¸râ]Q£+: œ£örÇ±¨
+…Vø•ÚñcB¬“bEËI´'æöìrØmªƒ¾Òd~Cş6§–\ii¶EûÕîÓÉL AûáïşsInçÃøş¤ú)«‹g¼1vceèS[ğæCÏ¬¿¡Ë­û—§§ï¡Y‡RS˜2n¬×³sõ£^ocfæÜi%ıKÂÖ5¿Úïë ¨ı" _ ÊÂtVl …×5tF½@A”m–{ã^¨}h³êkT3T#Ş=^Oæ“]|æÌ•g/Ÿİ§>öK~¼ª£şs¶î9#äW‘û»³¥X:ógV_k ÇMªÅDĞ¬>Ü¥ñôn«P2”.ŞİIT’N/{nÓáÃı^~üÕ½d¯jöªÑ«~ÜµwvÁeU— ´æƒó½ĞIœD`j‚"qˆ9Âq&2£c W’ÛCÎ®(ŸõÓo®ûR‡&ò	$¢C¥Lğ	BÉ‹ÈĞ«{RM$—ŒlâO|EóÃá«?Öñ ´”æÿWÄ90š9EI¤N¤’Z0J‚NA F'08õ¢Fƒ¤“ôNNÊ1H”PgBwM£sMr{s¸YÛ+HÚ–îü»òşù%ƒ*¿KODi>Y$=IVI¢D$I48ƒiÃtú°A—Gòô‚WO¼z’¡'t&/"ÁVä‡[I½Gz‘dšßñEG¼Í³…ÑB_L^PQ_È¦ki>Ø >kvZÌ
+£ 79Åi›ì´Ê Šl¶˜­N‹Åœ#G˜Á¢¯N(–ãŠl5$l:ÛKn„ú“Òµ#¢1"+ËöWªíêèÔE²’ˆ¡ò“² St¶hS´9É’d¤ŒQÆØ¦™yGDI,¤ke ºÎœ:jnbê¦Û
+˜1ŠO:AÆ“Q'ÈÂ•Mü¯ƒ'NÜ1³™NoÃ%ğ¿ {7g
+endstream
+endobj
+207 0 obj
+<</Type /FontDescriptor
+/FontName /DAAAAA+DejaVuSansMono
+/Flags 5
+/Ascent 928.22266
+/Descent -235.83984
+/StemV 53.222656
+/CapHeight 358.39844
+/ItalicAngle 0
+/FontBBox [-558.59375 -374.51172 717.77344 1028.32031]
+/FontFile2 206 0 R>>
+endobj
+208 0 obj
+<</Type /Font
+/FontDescriptor 207 0 R
+/BaseFont /DAAAAA+DejaVuSansMono
+/Subtype /CIDFontType2
+/CIDToGIDMap /Identity
+/CIDSystemInfo <</Registry (Adobe)
+/Ordering (Identity)
+/Supplement 0>>
+/W [0 92 602.05078]
+/DW 0>>
+endobj
+209 0 obj
+<</Filter /FlateDecode
+/Length 256>> stream
+xœ]PËjÅ Üûgyïâ¢	¹}@´†@}Ğô~€Ñ“ 4*Æ,ò÷EmSèBeÆ3”÷mot úî­0À¤ò¸ÚÍK„gmHQ‚Ò2ü ´ËE8ByßûpéÍdI]Ğœõü§'eG<úæzmf8İøp&tØœûÂM FšN„òá^Å‚@“íÒ+4A‡ırãÃŸâsweÂEş´
+W'$zaf$5cŒ5Pw]×5úw_e×8ò"Ê+x:Ê¶‰dU%Teò®Èd—Ğõ1“<‘×çLfåıCúû|œ{:ÂÉÍ{4!•™Å(ÚàÑ·³.ºâúšè~'
+endstream
+endobj
+23 0 obj
+<</Type /Font
+/Subtype /Type0
+/BaseFont /DAAAAA+DejaVuSansMono
+/Encoding /Identity-H
+/DescendantFonts [208 0 R]
+/ToUnicode 209 0 R>>
+endobj
+xref
+0 210
+0000000000 65535 f 
+0000000015 00000 n 
+0000080009 00000 n 
+0000000217 00000 n 
+0000081946 00000 n 
+0000085497 00000 n 
+0000089827 00000 n 
+0000092659 00000 n 
+0000095259 00000 n 
+0000100449 00000 n 
+0000105651 00000 n 
+0000108294 00000 n 
+0000112910 00000 n 
+0000118271 00000 n 
+0000122109 00000 n 
+0000124980 00000 n 
+0000128527 00000 n 
+0000133158 00000 n 
+0000137973 00000 n 
+0000140563 00000 n 
+0000144635 00000 n 
+0000148402 00000 n 
+0000151037 00000 n 
+0000159004 00000 n 
+0000000254 00000 n 
+0000011904 00000 n 
+0000047326 00000 n 
+0000048954 00000 n 
+0000050583 00000 n 
+0000053952 00000 n 
+0000055587 00000 n 
+0000056573 00000 n 
+0000065670 00000 n 
+0000067031 00000 n 
+0000067987 00000 n 
+0000069219 00000 n 
+0000070233 00000 n 
+0000071232 00000 n 
+0000072326 00000 n 
+0000073421 00000 n 
+0000074269 00000 n 
+0000080563 00000 n 
+0000080619 00000 n 
+0000080738 00000 n 
+0000081096 00000 n 
+0000081288 00000 n 
+0000081448 00000 n 
+0000081752 00000 n 
+0000082857 00000 n 
+0000083215 00000 n 
+0000083457 00000 n 
+0000083684 00000 n 
+0000083925 00000 n 
+0000084171 00000 n 
+0000084380 00000 n 
+0000084667 00000 n 
+0000084852 00000 n 
+0000085026 00000 n 
+0000085148 00000 n 
+0000087333 00000 n 
+0000087691 00000 n 
+0000087943 00000 n 
+0000088142 00000 n 
+0000088349 00000 n 
+0000088594 00000 n 
+0000088792 00000 n 
+0000089081 00000 n 
+0000089289 00000 n 
+0000089485 00000 n 
+0000091190 00000 n 
+0000091548 00000 n 
+0000091757 00000 n 
+0000092046 00000 n 
+0000092345 00000 n 
+0000094540 00000 n 
+0000094898 00000 n 
+0000094964 00000 n 
+0000097032 00000 n 
+0000097390 00000 n 
+0000097580 00000 n 
+0000097721 00000 n 
+0000097971 00000 n 
+0000098187 00000 n 
+0000098397 00000 n 
+0000098596 00000 n 
+0000098892 00000 n 
+0000099038 00000 n 
+0000099226 00000 n 
+0000099405 00000 n 
+0000099592 00000 n 
+0000099888 00000 n 
+0000100252 00000 n 
+0000102492 00000 n 
+0000102850 00000 n 
+0000103104 00000 n 
+0000103304 00000 n 
+0000103509 00000 n 
+0000103751 00000 n 
+0000103948 00000 n 
+0000104234 00000 n 
+0000104440 00000 n 
+0000104635 00000 n 
+0000104813 00000 n 
+0000105066 00000 n 
+0000105292 00000 n 
+0000107572 00000 n 
+0000107931 00000 n 
+0000107998 00000 n 
+0000110071 00000 n 
+0000110430 00000 n 
+0000110660 00000 n 
+0000110900 00000 n 
+0000111145 00000 n 
+0000111356 00000 n 
+0000111647 00000 n 
+0000111848 00000 n 
+0000112035 00000 n 
+0000112252 00000 n 
+0000112429 00000 n 
+0000112556 00000 n 
+0000114777 00000 n 
+0000115136 00000 n 
+0000115345 00000 n 
+0000115495 00000 n 
+0000115724 00000 n 
+0000116016 00000 n 
+0000116196 00000 n 
+0000116455 00000 n 
+0000116732 00000 n 
+0000116882 00000 n 
+0000117196 00000 n 
+0000117474 00000 n 
+0000117606 00000 n 
+0000117766 00000 n 
+0000117927 00000 n 
+0000120242 00000 n 
+0000120601 00000 n 
+0000120865 00000 n 
+0000121094 00000 n 
+0000121255 00000 n 
+0000121411 00000 n 
+0000121654 00000 n 
+0000121778 00000 n 
+0000123705 00000 n 
+0000124064 00000 n 
+0000124246 00000 n 
+0000124426 00000 n 
+0000124665 00000 n 
+0000126427 00000 n 
+0000126786 00000 n 
+0000126988 00000 n 
+0000127254 00000 n 
+0000127485 00000 n 
+0000127680 00000 n 
+0000127843 00000 n 
+0000127999 00000 n 
+0000128328 00000 n 
+0000129762 00000 n 
+0000130121 00000 n 
+0000130375 00000 n 
+0000130575 00000 n 
+0000130784 00000 n 
+0000131029 00000 n 
+0000131272 00000 n 
+0000131473 00000 n 
+0000131763 00000 n 
+0000131972 00000 n 
+0000132168 00000 n 
+0000132347 00000 n 
+0000132571 00000 n 
+0000132794 00000 n 
+0000135107 00000 n 
+0000135466 00000 n 
+0000135711 00000 n 
+0000135941 00000 n 
+0000136183 00000 n 
+0000136428 00000 n 
+0000136642 00000 n 
+0000136928 00000 n 
+0000137126 00000 n 
+0000137312 00000 n 
+0000137490 00000 n 
+0000137617 00000 n 
+0000139841 00000 n 
+0000140200 00000 n 
+0000140267 00000 n 
+0000142341 00000 n 
+0000142700 00000 n 
+0000142842 00000 n 
+0000143097 00000 n 
+0000143300 00000 n 
+0000143516 00000 n 
+0000143808 00000 n 
+0000143998 00000 n 
+0000144297 00000 n 
+0000146599 00000 n 
+0000146958 00000 n 
+0000147170 00000 n 
+0000147320 00000 n 
+0000147500 00000 n 
+0000147684 00000 n 
+0000147866 00000 n 
+0000148067 00000 n 
+0000150216 00000 n 
+0000150575 00000 n 
+0000150739 00000 n 
+0000151391 00000 n 
+0000158192 00000 n 
+0000158442 00000 n 
+0000158676 00000 n 
+trailer
+<</Size 210
+/Root 42 0 R
+/Info 1 0 R>>
+startxref
+159153
+%%EOF

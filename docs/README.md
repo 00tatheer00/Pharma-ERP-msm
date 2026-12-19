@@ -4,9 +4,10 @@
 | --- | --- |
 | `SRS-Smart-Pharmacy.pdf` / `.docx` | Software Requirements Specification (IEEE 830), with all diagrams |
 | `Smart-Pharmacy-Diagrams.pdf` | All 13 diagrams in one PDF, one per page with a heading and a short description |
+| `Editable-Diagrams.pdf` / `.html` | One clickable link per diagram that opens it, editable, in Mermaid Live, Graphviz Online or the PlantUML editor |
 | `SRS.md` | Same SRS as Markdown |
 | `diagrams/` | Every diagram as PNG (for Word / slides) and SVG (sharp at any size) |
-| `diagrams/src/` | Diagram sources (Graphviz `.dot`, Mermaid `.mmd`) |
+| `diagrams/src/` | Diagram sources (Graphviz `.dot`, Mermaid `.mmd`, PlantUML `.puml`) |
 | `diagrams/tools/` | Scripts that draw the ERD, schema, use case and DFD level 1 |
 
 | # | Diagram |
