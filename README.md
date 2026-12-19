@@ -37,8 +37,8 @@ You need Node.js 20+, Python 3.10+ and Git.
 ### 1. Database
 
 1. Open your Supabase project, then **SQL Editor**.
-2. Paste the whole of `supabase/migrations/0001_init.sql` and run it. Then do the same with `0002_operations.sql`, then `0003_fixes.sql`, and then `0004_review_fixes.sql` (in that order).
-   Already set up with the first three? Just run `0004_review_fixes.sql`.
+2. Paste the whole of `supabase/setup_all.sql` and run it (all four migrations in one file, for a new project).
+   Already ran `0001` to `0003` earlier? Then run only `supabase/migrations/0004_review_fixes.sql`.
 3. In **Authentication > Users**, add a user (email and password).
 4. In **SQL Editor**, make that user the admin:
    ```sql
