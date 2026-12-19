@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AlertTriangle, Trash2, Boxes, CalendarClock, PackagePlus, Pill, Receipt, ScanLine, ShoppingCart, Sparkles, TrendingUp, Wallet } from "lucide-react";
+import { AlertTriangle, ShieldCheck, Trash2, Boxes, CalendarClock, PackagePlus, Pill, Receipt, ScanLine, ShoppingCart, Sparkles, TrendingUp, Wallet } from "lucide-react";
 import { hasRole, requireProfile } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
 import { money, day, pkDayStart, pkToday } from "@/lib/format";
@@ -7,6 +7,7 @@ import { CAN, EXPIRY_LABELS, type ExpiryStatus } from "@/lib/types";
 import { Badge, Card, Empty, Notice, PageHeader, Stat, buttonClass, expiryColor, linkClass, tableClass, tdClass, thClass } from "@/components/ui";
 import { SubmitButton } from "@/components/submit-button";
 import { loadDemoData, removeDemoData } from "./demo-data";
+import { becomeFirstAdmin, countAdmins } from "./first-admin";
 import { ConfirmButton } from "@/components/submit-button";
 
 // Loading demo data makes about 60 database calls; give it room on slow links.
@@ -92,11 +93,41 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
   ].filter((a) => a.show);
 
   const hasDemo = (demo.count ?? 0) > 0;
+  // Non-admins: is there an admin at all? (null = cannot tell, no service key)
+  const admins = isAdmin ? 1 : await countAdmins();
 
   return (
     <>
       <PageHeader title={`Welcome, ${profile.full_name || "staff"} 👋`} subtitle={`Today at a glance · ${day(today)}`} />
       <Notice msg={msg} error={error} />
+
+      {!isAdmin && admins === 0 && (
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-teal-50 p-5 ring-1 ring-teal-200">
+          <div className="flex items-start gap-3">
+            <ShieldCheck className="mt-0.5 h-6 w-6 shrink-0 text-teal-600" />
+            <div>
+              <p className="font-bold text-slate-800">This system has no admin yet</p>
+              <p className="text-sm text-slate-600">
+                New accounts start as Cashier. Make this account the admin to load demo data, add medicines and manage staff.
+              </p>
+            </div>
+          </div>
+          <form action={becomeFirstAdmin}>
+            <SubmitButton className={buttonClass}>
+              <ShieldCheck className="h-4 w-4" /> Make me admin
+            </SubmitButton>
+          </form>
+        </div>
+      )}
+
+      {!isAdmin && admins !== 0 && (
+        <p className="mb-6 rounded-2xl bg-white/80 px-5 py-3 text-sm text-slate-600 ring-1 ring-slate-200">
+          You are signed in as <b>{profile.role.replace("_", " ")}</b>. Demo data and staff settings are for admins:{" "}
+          {admins === null
+            ? "in Supabase, open SQL Editor and run: update profiles set role = 'admin' where id = (select id from auth.users where email = 'your email');"
+            : "ask an admin to change your role in Users and roles."}
+        </p>
+      )}
 
       {isAdmin && hasDemo && (
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-white/80 px-5 py-3 text-sm ring-1 ring-amber-200">
@@ -193,7 +224,9 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
               </p>
             ))}
           </div>
-          <table className="sr-only">
+          {/* Wrapped: a table ignores the 1px size of sr-only and made the card scroll. */}
+          <div className="sr-only">
+          <table>
             <caption>Sales per day, last 7 days</caption>
             <thead><tr><th>Date</th><th>Bills</th><th>Total</th></tr></thead>
             <tbody>
@@ -202,6 +235,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
               ))}
             </tbody>
           </table>
+          </div>
         </Card>
 
         <Card className="lg:col-span-2" title="Best sellers this week">
