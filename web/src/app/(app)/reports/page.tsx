@@ -139,7 +139,7 @@ export default async function ReportsPage({ searchParams }: PageProps<"/reports"
         </form>
       )}
       <div className={`mb-6 grid grid-cols-1 gap-4 sm:grid-cols-2 ${stats.length > 3 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
-        {stats.map((s, i) => <Stat key={s.label} label={s.label} value={s.value} tone={(["gray", "green", "pink", "blue"] as const)[i % 4]} />)}
+        {stats.map((s, i) => <Stat key={s.label} label={s.label} value={s.value} tone={(["gray", "green", "indigo", "blue"] as const)[i % 4]} />)}
       </div>
       <Card title={report.title}>
         {report.body.length > 0 ? (

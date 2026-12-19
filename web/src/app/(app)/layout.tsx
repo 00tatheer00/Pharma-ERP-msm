@@ -29,9 +29,9 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   const initials = (profile.full_name || "S").split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
 
   const footer = (
-    <div className="rounded-xl bg-white/10 p-3 ring-1 ring-white/20">
+    <div className="rounded-xl bg-white/5 p-3 ring-1 ring-white/10">
       <div className="flex items-center gap-3">
-        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-amber-300 to-pink-400 text-sm font-bold text-violet-900">
+        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-teal-300 to-cyan-300 text-sm font-bold text-slate-900">
           {initials}
         </div>
         <div className="min-w-0">

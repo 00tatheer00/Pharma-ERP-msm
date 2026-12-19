@@ -90,7 +90,7 @@ export default async function MedicinePage({ params, searchParams }: PageProps<"
                     </td>
                     {canEdit && (
                       <td className={`${tdClass} whitespace-nowrap text-right`}>
-                        <Link href={`/medicines/${medicine.id}?batch=${b.id}#batch-form`} className="mr-2 font-semibold text-violet-600 transition hover:text-fuchsia-600 hover:underline">Edit</Link>
+                        <Link href={`/medicines/${medicine.id}?batch=${b.id}#batch-form`} className="mr-2 font-semibold text-teal-600 transition hover:text-teal-900 hover:underline">Edit</Link>
                         <form action={deleteBatch} className="inline">
                           <input type="hidden" name="batch_id" value={b.id} />
                           <input type="hidden" name="medicine_id" value={medicine.id} />

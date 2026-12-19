@@ -1,21 +1,21 @@
 import type { ReactNode } from "react";
 
-// Shared look: vibrant violet/fuchsia brand, white cards on a tinted background,
+// Shared look: teal brand with a navy sidebar, white cards on a tinted background,
 // smooth hover lifts. Change colours here and every page follows.
 
 export const inputClass =
-  "w-full rounded-xl border border-violet-200 bg-white/90 px-3 py-2 text-sm shadow-sm outline-none transition duration-150 placeholder:text-slate-400 hover:border-violet-400 focus:border-violet-500 focus:ring-4 focus:ring-violet-500/15";
+  "w-full rounded-xl border border-teal-200 bg-white/90 px-3 py-2 text-sm shadow-sm outline-none transition duration-150 placeholder:text-slate-400 hover:border-teal-400 focus:border-teal-500 focus:ring-4 focus:ring-teal-500/15";
 export const labelClass = "mb-1 block text-sm font-semibold text-slate-700";
 export const buttonClass =
-  "inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-600 px-4 py-2 text-sm font-semibold text-white shadow-md shadow-violet-500/25 transition duration-150 hover:-translate-y-0.5 hover:from-violet-500 hover:to-fuchsia-500 hover:shadow-lg hover:shadow-fuchsia-500/35 active:translate-y-0 disabled:pointer-events-none disabled:from-violet-300 disabled:to-fuchsia-300 disabled:shadow-none";
+  "inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-600 to-cyan-600 px-4 py-2 text-sm font-semibold text-white shadow-md shadow-teal-500/25 transition duration-150 hover:-translate-y-0.5 hover:from-teal-500 hover:to-cyan-500 hover:shadow-lg hover:shadow-cyan-500/35 active:translate-y-0 disabled:pointer-events-none disabled:from-teal-300 disabled:to-cyan-300 disabled:shadow-none";
 export const secondaryButtonClass =
-  "inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-violet-200 bg-white px-4 py-2 text-sm font-semibold text-violet-700 shadow-sm transition duration-150 hover:-translate-y-0.5 hover:border-violet-400 hover:bg-violet-50 hover:shadow-md active:translate-y-0";
+  "inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-teal-200 bg-white px-4 py-2 text-sm font-semibold text-teal-700 shadow-sm transition duration-150 hover:-translate-y-0.5 hover:border-teal-400 hover:bg-teal-50 hover:shadow-md active:translate-y-0";
 export const dangerButtonClass =
   "inline-flex cursor-pointer items-center justify-center rounded-lg px-2 py-1 text-sm font-semibold text-rose-600 transition duration-150 hover:bg-rose-50 hover:text-rose-700";
-export const linkClass = "font-semibold text-violet-700 transition hover:text-fuchsia-600 hover:underline";
-export const tableClass = "w-full text-left text-sm [&_tbody_tr]:transition-colors [&_tbody_tr:hover]:bg-violet-50/70";
+export const linkClass = "font-semibold text-teal-700 transition hover:text-teal-900 hover:underline";
+export const tableClass = "w-full text-left text-sm [&_tbody_tr]:transition-colors [&_tbody_tr:hover]:bg-teal-50/70";
 export const thClass =
-  "border-b border-violet-100 bg-violet-50/80 px-3 py-2.5 text-xs font-bold uppercase tracking-wide text-violet-900 first:rounded-tl-xl last:rounded-tr-xl";
+  "border-b border-teal-100 bg-teal-50/80 px-3 py-2.5 text-xs font-bold uppercase tracking-wide text-teal-900 first:rounded-tl-xl last:rounded-tr-xl";
 export const tdClass = "border-b border-slate-100 px-3 py-2.5";
 
 export function PageHeader({
@@ -30,7 +30,7 @@ export function PageHeader({
   return (
     <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
       <div>
-        <h1 className="bg-gradient-to-r from-violet-700 via-fuchsia-600 to-pink-500 bg-clip-text text-2xl font-extrabold tracking-tight text-transparent sm:text-3xl">
+        <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
           {title}
         </h1>
         {subtitle && <p className="mt-1 text-sm text-slate-600">{subtitle}</p>}
@@ -43,7 +43,7 @@ export function PageHeader({
 export function Card({ title, children, className = "" }: { title?: ReactNode; children: ReactNode; className?: string }) {
   return (
     <section
-      className={`overflow-x-auto rounded-2xl border border-white bg-white/90 p-5 shadow-sm shadow-violet-200/50 ring-1 ring-violet-100 backdrop-blur transition duration-200 hover:shadow-lg hover:shadow-violet-200/60 ${className}`}
+      className={`overflow-x-auto rounded-2xl border border-white bg-white/90 p-5 shadow-sm shadow-teal-200/50 ring-1 ring-teal-100 backdrop-blur transition duration-200 hover:shadow-lg hover:shadow-teal-200/60 ${className}`}
     >
       {title && <h2 className="mb-4 text-base font-bold text-slate-800">{title}</h2>}
       {children}
@@ -90,12 +90,12 @@ export function Empty({ children }: { children: ReactNode }) {
 }
 
 const STAT_TONES = {
-  gray: "from-violet-600 to-indigo-600 shadow-violet-500/30",
+  gray: "from-teal-600 to-teal-700 shadow-teal-600/30",
   blue: "from-sky-500 to-blue-600 shadow-sky-500/30",
   red: "from-rose-500 to-red-600 shadow-rose-500/30",
   orange: "from-amber-400 to-orange-500 shadow-orange-500/30",
   green: "from-emerald-500 to-teal-600 shadow-emerald-500/30",
-  pink: "from-fuchsia-500 to-pink-600 shadow-fuchsia-500/30",
+  indigo: "from-indigo-500 to-indigo-600 shadow-indigo-500/30",
 };
 
 export function Stat({
@@ -134,7 +134,7 @@ export function expiryColor(status: string): keyof typeof BADGE_COLORS {
 export function pillClass(active: boolean) {
   return `rounded-full border px-3.5 py-1.5 text-sm font-semibold transition duration-150 ${
     active
-      ? "border-transparent bg-gradient-to-r from-violet-600 to-fuchsia-600 text-white shadow-md shadow-fuchsia-500/30"
-      : "border-violet-200 bg-white text-slate-700 hover:-translate-y-0.5 hover:border-violet-400 hover:bg-violet-50 hover:text-violet-700"
+      ? "border-transparent bg-gradient-to-r from-teal-600 to-cyan-600 text-white shadow-md shadow-cyan-500/30"
+      : "border-teal-200 bg-white text-slate-700 hover:-translate-y-0.5 hover:border-teal-400 hover:bg-teal-50 hover:text-teal-700"
   }`;
 }

@@ -42,7 +42,7 @@ export default async function ExpiryPage({ searchParams }: PageProps<"/expiry">)
       <div className="mb-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
         <Stat label="Expired" value={count("expired")} tone="red" />
         <Stat label="Within 30 days" value={count("within_30_days")} tone="orange" />
-        <Stat label="Within 60 days" value={count("within_60_days")} tone="pink" />
+        <Stat label="Within 60 days" value={count("within_60_days")} tone="indigo" />
         <Stat label="Within 90 days" value={count("within_90_days")} tone="blue" />
       </div>
       <div className="no-print mb-4 flex flex-wrap gap-2">
@@ -74,7 +74,7 @@ export default async function ExpiryPage({ searchParams }: PageProps<"/expiry">)
               {rows.map((b) => (
                 <tr key={b.batch_id}>
                   <td className={tdClass}>
-                    <Link href={`/medicines/${b.medicine_id}`} className="font-semibold text-violet-700 transition hover:text-fuchsia-600 hover:underline">
+                    <Link href={`/medicines/${b.medicine_id}`} className="font-semibold text-teal-700 transition hover:text-teal-900 hover:underline">
                       {b.medicine_name} {b.strength}
                     </Link>
                   </td>

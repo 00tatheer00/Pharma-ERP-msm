@@ -9,16 +9,16 @@ body {
   color: #0f172a;
   /* Soft, colourful wash behind every page. */
   background:
-    radial-gradient(circle at 0% 0%, rgb(196 181 253 / 0.45), transparent 40%),
-    radial-gradient(circle at 100% 0%, rgb(249 168 212 / 0.4), transparent 38%),
-    radial-gradient(circle at 100% 100%, rgb(125 211 252 / 0.35), transparent 40%),
-    radial-gradient(circle at 0% 100%, rgb(110 231 183 / 0.3), transparent 40%),
-    #faf7ff;
+    radial-gradient(circle at 0% 0%, rgb(153 246 228 / 0.35), transparent 40%),
+    radial-gradient(circle at 100% 0%, rgb(186 230 253 / 0.35), transparent 38%),
+    radial-gradient(circle at 100% 100%, rgb(204 251 241 / 0.3), transparent 40%),
+    radial-gradient(circle at 0% 100%, rgb(226 232 240 / 0.5), transparent 40%),
+    #f6f8fa;
   background-attachment: fixed;
 }
 
 ::selection {
-  background: rgb(217 70 239 / 0.25);
+  background: rgb(20 184 166 / 0.25);
 }
 
 @media (prefers-reduced-motion: reduce) {

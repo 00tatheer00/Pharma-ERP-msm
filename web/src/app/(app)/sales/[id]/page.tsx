@@ -68,10 +68,10 @@ export default async function InvoicePage({ params, searchParams }: PageProps<"/
         }
       />
       <Notice msg={msg} error={error} />
-      <div className="mx-auto max-w-2xl rounded-2xl bg-white p-8 shadow-lg shadow-violet-200/60 ring-1 ring-violet-100 print:shadow-none print:ring-0">
+      <div className="mx-auto max-w-2xl rounded-2xl bg-white p-8 shadow-lg shadow-teal-200/60 ring-1 ring-teal-100 print:shadow-none print:ring-0">
         <div className="mb-6 flex justify-between gap-4">
           <div>
-            <p className="bg-gradient-to-r from-violet-700 to-fuchsia-600 bg-clip-text text-xl font-extrabold text-transparent print:text-black">
+            <p className="text-xl font-bold text-teal-800 print:text-black">
               Smart Pharmacy
             </p>
             <p className="text-sm text-slate-600">Sales invoice</p>
@@ -158,7 +158,7 @@ export default async function InvoicePage({ params, searchParams }: PageProps<"/
       {canReturn && (
         <Card
           className="no-print mx-auto mt-6 max-w-2xl"
-          title={<span className="flex items-center gap-2"><Undo2 className="h-4 w-4 text-fuchsia-600" /> Return items</span>}
+          title={<span className="flex items-center gap-2"><Undo2 className="h-4 w-4 text-cyan-600" /> Return items</span>}
         >
           <form action={returnItems} className="space-y-4">
             <input type="hidden" name="sale_id" value={saleId} />
